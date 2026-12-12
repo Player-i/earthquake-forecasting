@@ -10,7 +10,22 @@ The archived global hindcasts need a fresh evaluation. Three negative results re
 
 These experiments are retrospective. Live performance is unknown.
 
-## Latest experiment
+## Latest forecast comparison
+
+[V5.4](results/v5.4/README.md) tests sensitivity to location revisions and temporarily
+missing reports. Its fixed six-model forecast improved the retrospective likelihood per
+event over a matched V5.2 rerun on all seven California tasks. The median improvement
+was **0.38%**. Paired 95% intervals excluded a tie on five tasks. The median gain over
+adaptive ETAS reached **1.253×**. No task reached 1.5×. V3 remains the reference.
+
+The [separate release experiment](results/v5.4/RELEASES.md) used historical SCEDC files
+and fixed deadlines. The combined correction lost, as did a later check of the spatial
+correction. In an exploratory follow-up, adjusting the daily count while retaining the
+original probability map improved seven-day M≥3 likelihood by 0.86% over unmodified
+history. See the [protocol](forecast_v54/PROTOCOL.md), [score table](results/v5.4/benchmark/summary.csv)
+and [reproduction steps](results/v5.4/REPRODUCE.md).
+
+## Waveform injection experiment
 
 [V5.3](results/v5.3/README.md) tests how often small seismic signals can be detected in recorded
 background shaking. We injected scaled copies of nearby earthquake waveforms into data from 24
@@ -23,7 +38,7 @@ post-event windows. The [protocol](forecast_v53/PROTOCOL.md) and [replay instruc
 describe both detection pipelines and their limits. This detector study leaves the earthquake
 forecast scores unchanged.
 
-## Latest earthquake forecast comparison
+## Matched reporting cells
 
 [V5.2](results/v5.2/README.md) restores reported coordinates and scores earthquakes and comparison
 points on the same spatial grid. On the seven California tasks the median likelihood gain per event

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="562" viewBox="0 0 1056 562" role="img" aria-labelledby="title desc">
+<title id="title">Paired changes in earthquake forecast likelihood</title>
+<desc id="desc">V5.4 relative to V5.2. Horizontal lines give 95% intervals from 180-day block resampling. The right column uses adaptive ETAS as reference.</desc>
+<rect width="1056" height="562" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30.0" y="45" font-size="29" fill="#142f46" font-weight="700" text-anchor="start">How much did V5.4 change the forecast?</text>
+<text x="30.0" y="77" font-size="18" fill="#486176" font-weight="400" text-anchor="start">Likelihood per recorded earthquake, including the expected count penalty</text>
+<text x="30.0" y="123" font-size="16" fill="#486176" font-weight="700" text-anchor="start">California task</text>
+<text x="475.0" y="123" font-size="16" fill="#486176" font-weight="700" text-anchor="middle">Change from V5.2</text>
+<text x="826.0" y="123" font-size="16" fill="#486176" font-weight="700" text-anchor="end">Change</text>
+<text x="1025.0" y="123" font-size="16" fill="#486176" font-weight="700" text-anchor="end">vs. adaptive ETAS</text>
+<line x1="30.0" y1="137" x2="1025.0" y2="137" stroke="#9bb1bf" stroke-width="1" stroke-linecap="round"/>
+<line x1="253.0" y1="145" x2="253.0" y2="470" stroke="#d7e3eb" stroke-width="1" stroke-linecap="round"/>
+<text x="253.0" y="491" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">-0.5%</text>
+<line x1="342.6" y1="145" x2="342.6" y2="470" stroke="#657886" stroke-width="2" stroke-linecap="round"/>
+<text x="342.6" y="491" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">0%</text>
+<line x1="432.2" y1="145" x2="432.2" y2="470" stroke="#d7e3eb" stroke-width="1" stroke-linecap="round"/>
+<text x="432.2" y="491" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">0.5%</text>
+<line x1="521.8" y1="145" x2="521.8" y2="470" stroke="#d7e3eb" stroke-width="1" stroke-linecap="round"/>
+<text x="521.8" y="491" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">1%</text>
+<line x1="611.4" y1="145" x2="611.4" y2="470" stroke="#d7e3eb" stroke-width="1" stroke-linecap="round"/>
+<text x="611.4" y="491" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">1.5%</text>
+<line x1="701.0" y1="145" x2="701.0" y2="470" stroke="#d7e3eb" stroke-width="1" stroke-linecap="round"/>
+<text x="701.0" y="491" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">2%</text>
+<text x="30.0" y="171" font-size="17" fill="#142f46" font-weight="400" text-anchor="start">ComCat M2.5</text>
+<line x1="485.9" y1="165" x2="572.9" y2="165" stroke="#006f69" stroke-width="3" stroke-linecap="round"/>
+<circle cx="533.9" cy="165" r="6.5" fill="#006f69" stroke="white" stroke-width="1.4"/>
+<text x="826.0" y="171" font-size="17" fill="#006f69" font-weight="700" text-anchor="end">+1.07%</text>
+<text x="1025.0" y="171" font-size="17" fill="#142f46" font-weight="400" text-anchor="end">1.294×</text>
+<text x="30.0" y="219" font-size="17" fill="#142f46" font-weight="400" text-anchor="start">SCEDC M2.0</text>
+<line x1="396.2" y1="213" x2="449.8" y2="213" stroke="#006f69" stroke-width="3" stroke-linecap="round"/>
+<circle cx="410.4" cy="213" r="6.5" fill="#006f69" stroke="white" stroke-width="1.4"/>
+<text x="826.0" y="219" font-size="17" fill="#006f69" font-weight="700" text-anchor="end">+0.38%</text>
+<text x="1025.0" y="219" font-size="17" fill="#142f46" font-weight="400" text-anchor="end">1.253×</text>
+<text x="30.0" y="267" font-size="17" fill="#142f46" font-weight="400" text-anchor="start">SCEDC M2.5</text>
+<line x1="360.3" y1="261" x2="603.5" y2="261" stroke="#006f69" stroke-width="3" stroke-linecap="round"/>
+<circle cx="539.0" cy="261" r="6.5" fill="#006f69" stroke="white" stroke-width="1.4"/>
+<text x="826.0" y="267" font-size="17" fill="#006f69" font-weight="700" text-anchor="end">+1.10%</text>
+<text x="1025.0" y="267" font-size="17" fill="#142f46" font-weight="400" text-anchor="end">1.182×</text>
+<text x="30.0" y="315" font-size="17" fill="#142f46" font-weight="400" text-anchor="start">SCEDC M3.0</text>
+<line x1="411.4" y1="309" x2="673.9" y2="309" stroke="#006f69" stroke-width="3" stroke-linecap="round"/>
+<circle cx="620.4" cy="309" r="6.5" fill="#006f69" stroke="white" stroke-width="1.4"/>
+<text x="826.0" y="315" font-size="17" fill="#006f69" font-weight="700" text-anchor="end">+1.55%</text>
+<text x="1025.0" y="315" font-size="17" fill="#142f46" font-weight="400" text-anchor="end">1.160×</text>
+<text x="30.0" y="363" font-size="17" fill="#142f46" font-weight="400" text-anchor="start">White M0.6</text>
+<line x1="356.8" y1="357" x2="424.9" y2="357" stroke="#006f69" stroke-width="3" stroke-linecap="round"/>
+<circle cx="396.1" cy="357" r="6.5" fill="#006f69" stroke="white" stroke-width="1.4"/>
+<text x="826.0" y="363" font-size="17" fill="#006f69" font-weight="700" text-anchor="end">+0.30%</text>
+<text x="1025.0" y="363" font-size="17" fill="#142f46" font-weight="400" text-anchor="end">1.247×</text>
+<text x="30.0" y="411" font-size="17" fill="#142f46" font-weight="400" text-anchor="start">San Jacinto M1.0</text>
+<line x1="324.6" y1="405" x2="413.3" y2="405" stroke="#006f69" stroke-width="3" stroke-linecap="round"/>
+<circle cx="369.8" cy="405" r="6.5" fill="#006f69" stroke="white" stroke-width="1.4"/>
+<text x="826.0" y="411" font-size="17" fill="#006f69" font-weight="700" text-anchor="end">+0.15%</text>
+<text x="1025.0" y="411" font-size="17" fill="#142f46" font-weight="400" text-anchor="end">1.313×</text>
+<text x="30.0" y="459" font-size="17" fill="#142f46" font-weight="400" text-anchor="start">Salton Sea M1.0</text>
+<line x1="342.3" y1="453" x2="401.1" y2="453" stroke="#006f69" stroke-width="3" stroke-linecap="round"/>
+<circle cx="370.5" cy="453" r="6.5" fill="#006f69" stroke="white" stroke-width="1.4"/>
+<text x="826.0" y="459" font-size="17" fill="#006f69" font-weight="700" text-anchor="end">+0.16%</text>
+<text x="1025.0" y="459" font-size="17" fill="#142f46" font-weight="400" text-anchor="end">1.472×</text>
+<text x="30.0" y="535" font-size="16" fill="#486176" font-weight="400" text-anchor="start">Lines show pointwise 95% intervals from 180-day blocks. The seven tasks overlap.</text>
+</g>
+</svg>
