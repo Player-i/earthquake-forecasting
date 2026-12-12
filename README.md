@@ -125,10 +125,13 @@ first import.
 
 ```bash
 export QUAKE_WORKDIR=$HOME/quake-work
-git clone https://github.com/ss15859/EarthquakeNPP $QUAKE_WORKDIR/.cache/forecast_v4/npp_bench/repo  # results used commit 26d18048
+bench="$QUAKE_WORKDIR/.cache/forecast_v4/npp_bench/repo"
+git clone https://github.com/ss15859/EarthquakeNPP "$bench"
+git -C "$bench" checkout --detach 26d18048e1ca8ff2b02c7016b993de48ed0760f5
 cd forecast_v4/npp
 python run_npp.py ComCat_25        # v3's method against the benchmark's ETAS
 python run_free.py ComCat_25       # ETAS with a fixed-width background map
+python rescore_frozen.py ComCat_25 # prepare the adaptive and breakdown inputs
 python run_adaptive.py ComCat_25   # ETAS with an adaptive background map
 python breakdown.py ComCat_25      # where the gain comes from
 ```
