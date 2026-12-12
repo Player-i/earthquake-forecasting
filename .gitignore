@@ -1,0 +1,15 @@
+# data and work folders: too large for git, see README
+data/
+.cache/
+**/work/
+**/work_noto/
+
+# build products (the C libraries compile on first import)
+*.so
+*.o
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/

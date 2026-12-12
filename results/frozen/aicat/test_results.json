@@ -1,0 +1,59 @@
+{
+ "chosen": {
+  "leaves": 31,
+  "min_leaf": 200,
+  "l2": 1.0,
+  "trees": 25,
+  "alpha": 0.75,
+  "val_score_M55": 22.90686472772998,
+  "val_gain_M55": 1.0338053802054556,
+  "val_score_M6": 5.830935580384167
+ },
+ "test": {
+  "M6+": {
+   "quakes": 511,
+   "expected_strong": 524.8450113737405,
+   "expected_model": 532.6264077986887,
+   "score": 28.334593820296654,
+   "gain": 1.0570154281765962,
+   "ci": [
+    1.0116381968383024,
+    1.1102363741559698
+   ],
+   "zones_won": 27,
+   "zones_scored": 51,
+   "gain_over_map": 2.188021936325554,
+   "calibration_only_gain": 1.0000398453087767
+  },
+  "M5.5+": {
+   "quakes": 1752,
+   "expected_strong": 1911.2258271335113,
+   "expected_model": 1937.8934152968673,
+   "score": 113.28535163480127,
+   "gain": 1.0667968801553518,
+   "ci": [
+    1.0156113116088359,
+    1.1360655262555994
+   ],
+   "zones_won": 31,
+   "zones_scored": 57,
+   "gain_over_map": null,
+   "calibration_only_gain": 1.0001363582785392
+  },
+  "M7+": {
+   "quakes": 57,
+   "expected_strong": 42.45307902115737,
+   "expected_model": 43.15182868023443,
+   "score": 2.7384081928659203,
+   "gain": 1.0492149826694057,
+   "ci": [
+    1.0030668119274457,
+    1.1001181202399986
+   ],
+   "zones_won": 14,
+   "zones_scored": 21,
+   "gain_over_map": 1.5213617248706381,
+   "calibration_only_gain": 0.9996128273402707
+  }
+ }
+}

@@ -1,0 +1,18 @@
+Forecast v4 frozen artifacts, sha256, 2026-12-11T17:59Z, before any test-period score
+e31b86f6f173124fc38314634f62054c245d029fa6208c2ec853c11209d99b83  results/forecast_v4_preregistration.md
+a64891ed83eb724d6657a08f02abf8c383a30871f6f9034b96b7f478009a1eaf  <workdir>/.cache/forecast_v4/v4/final/v4_frozen.json
+bb4808ee8fd7a866c7ee70c9101a4fcdf1f145b020e77f03bc2fecb789c95257  <workdir>/.cache/forecast_v4/v4/final/G_10min.pkl
+9a7399a454dbf26975f64e5a99d072cd4db1ae6644ee89491650f887a42c7a5b  <workdir>/.cache/forecast_v4/v4/final/G_1d.pkl
+6e323d57aacb005bd8a53b9df1f14720c6c03b2d8212e520fa4621683e22a6e6  <workdir>/.cache/forecast_v4/v4/final/G_1h.pkl
+23922a30c5ad84dec714a8109afe38f3e3eb14ad1e1e73138a121a16a5a989f0  <workdir>/.cache/forecast_v4/v4/final/G_instant.pkl
+07abf7a1238efd3b95b255fdeb8377e851cac01021863ea31d9f4a2692ba7b69  <workdir>/.cache/forecast_v4/be/fit_be_2000_2019.pkl
+8c0a6042e016b7fb60d523408e001f472162543adc1a7f2141ca2baa6e0be577  <workdir>/.cache/forecast_v4/be/fit_nandan_2000_2019.pkl
+c7b0f494ae676d51910b4ddcf14a78a20fff96a05db93c951edc0726ce0de145  <workdir>/.cache/forecast_v4/be/fit_stai_2000_2019.pkl
+914d58266b3fa095ffca308233b6c52588eb259d9e514fac89b14c69be084680  <workdir>/.cache/forecast_v4/ml/recast/final_state.pt
+47b9a9cc8fc24db603c023ba0e8aaf94b75f31a28602c6b98598c3d67494f604  <workdir>/.cache/forecast_v4/ml/recast/final.json
+7347509978b8e1ceae6d227fcfcf9ffae6eb0f59ec96f707dcc4cbe0beed2cca  <workdir>/.cache/forecast_v4/ml/fern/runs/final_fern_plus/config.json
+62791e834cdbe0320a8cea7ecf5ccb2792306e412e34d82d18ca4b025214fe2f  <workdir>/.cache/forecast_v4/ml/fern/runs/final_fern_plus/history.json
+278a6812e3cdf3b58c266fee4b9c4fb16db611d45aa85aa5757d92cee7d6c994  <workdir>/.cache/forecast_v4/ml/fern/runs/final_fern_plus/scalers.npz
+6e8b1df540eab671e277be734f2ad212ddccfa4982d5bfd178c5a62cc9e136d3  <workdir>/.cache/forecast_v4/ml/fern/runs/final_fern_plus/train.log
+d2e6c7d2a9f879755c6bd6c49c910882717b813f4db926870853e7ef3804b1a6  <workdir>/.cache/forecast_v4/ml/fern/runs/final_fern_plus/weights_best.npz
+d2e6c7d2a9f879755c6bd6c49c910882717b813f4db926870853e7ef3804b1a6  <workdir>/.cache/forecast_v4/ml/fern/runs/final_fern_plus/weights_last.npz

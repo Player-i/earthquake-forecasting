@@ -1,0 +1,12 @@
+{
+ "delay": "instant",
+ "delay_days": 0.0,
+ "alpha": 0.12339255157895475,
+ "rows": 242650,
+ "targets_M5": 20645,
+ "targets_train": 5754,
+ "controls": 222005,
+ "n_features": 66,
+ "dropped_constant": [],
+ "seconds": 142
+}

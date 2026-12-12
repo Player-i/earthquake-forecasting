@@ -1,0 +1,23 @@
+{
+ "delay": "1d",
+ "delay_days": 1.0,
+ "alpha": 0.1366154869220369,
+ "rows": 227359,
+ "targets_M5": 20645,
+ "targets_train": 5754,
+ "controls": 206714,
+ "n_features": 56,
+ "dropped_constant": [
+  "log1p_n_r25_t1",
+  "log1p_n_r75_t1",
+  "log1p_n_r200_t1",
+  "mmax_r75_t1",
+  "mmax_r200_t1",
+  "log10_dist_last_1d",
+  "m40_log1p_n_r25_t1",
+  "m40_log1p_n_r75_t1",
+  "m40_log1p_n_r200_t1",
+  "m40_log10_dist_last_1d"
+ ],
+ "seconds": 138
+}

@@ -1,0 +1,22 @@
+{
+ "stations": 28,
+ "complete_in_real_window": 25,
+ "null_windows": {
+  "candidates": 1099,
+  "kept": 702
+ },
+ "median_D_noto": 43813495677020.86,
+ "median_D_sum_90": 13831269114587.186,
+ "median_D_kaikoura": 3996020002736.9404,
+ "D_real_noto": 43637939794620.66,
+ "share_of_noto_info_nearest_station": 0.9554978210040477,
+ "nearest_station": "J253",
+ "noise_rms_mm_nearest": [
+  6.91,
+  8.68
+ ],
+ "noise_rms_mm_median": [
+  8.5,
+  10.13
+ ]
+}

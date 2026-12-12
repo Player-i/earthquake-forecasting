@@ -1,0 +1,40 @@
+{
+ "final_object_2019q4": {
+  "1h": {
+   "n_targets": 23,
+   "logr_finite": true,
+   "E6_v4": 19.940561192017878,
+   "E6_BE": 18.269930782434187,
+   "mc_sd_E6_v4": 0.14811533950353828,
+   "mean_logr_v4_minus_BE": 0.21615348133934384,
+   "seconds": 24
+  },
+  "instant": {
+   "n_targets": 23,
+   "logr_finite": true,
+   "E6_v4": 20.214768549994627,
+   "E6_BE": 18.66691996534144,
+   "mc_sd_E6_v4": 0.1529417265375431,
+   "mean_logr_v4_minus_BE": 0.17575754500883956,
+   "seconds": 23
+  },
+  "10min": {
+   "n_targets": 23,
+   "logr_finite": true,
+   "E6_v4": 20.05491855548125,
+   "E6_BE": 18.332078420108235,
+   "mc_sd_E6_v4": 0.15284509168389296,
+   "mean_logr_v4_minus_BE": 0.19498009979292294,
+   "seconds": 22
+  },
+  "1d": {
+   "n_targets": 23,
+   "logr_finite": true,
+   "E6_v4": 19.76516811404488,
+   "E6_BE": 19.00826351110831,
+   "mc_sd_E6_v4": 0.12191565496540492,
+   "mean_logr_v4_minus_BE": 0.1475859295514928,
+   "seconds": 22
+  }
+ }
+}

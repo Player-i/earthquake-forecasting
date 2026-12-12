@@ -1,0 +1,812 @@
+[
+ {
+  "event": "20030122T02:06:34_MW_7.4",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20030821T12:12:49_MW_7.2",
+  "stations": 9,
+  "far": 9,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.483223347623746,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20030925T19:50:06_MW_8.1",
+  "stations": 3,
+  "far": 3,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.4727313246637525,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20031227T16:00:59_MW_7.2",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20041122T20:26:23_MW_7.1",
+  "stations": 3,
+  "far": 3,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.3004443674530382,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20050615T02:50:54_MW_7.2",
+  "stations": 28,
+  "far": 25,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.8960340493143345,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20050816T02:46:28_MW_7.2",
+  "stations": 10,
+  "far": 7,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9282937223076428,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20060503T15:26:40_MW_8.0",
+  "stations": 2,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20060717T08:19:26_MW_7.8",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20061226T12:26:21_MW_7.1",
+  "stations": 2,
+  "far": 2,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20061226T12:34:13_MW_7.3",
+  "stations": 2,
+  "far": 2,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20070325T00:40:01_MW_7.1",
+  "stations": 3,
+  "far": 3,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.41651730671546217,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20070930T05:23:34_MW_7.2",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20071114T15:40:50_MW_7.8",
+  "stations": 6,
+  "far": 3,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9960053966920231,
+  "applied_null_share": 0.3464419475655431
+ },
+ {
+  "event": "20071219T09:30:27_MW_7.1",
+  "stations": 1,
+  "far": 0,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20080225T08:36:33_MW_7.0",
+  "stations": 4,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20080409T12:46:12_MW_7.2",
+  "stations": 2,
+  "far": 2,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20080412T00:30:12_MW_7.0",
+  "stations": 1,
+  "far": 0,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20090528T08:24:46_MW_7.4",
+  "stations": 7,
+  "far": 6,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.995579891091584,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20090715T09:22:29_MW_7.7",
+  "stations": 8,
+  "far": 7,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.7374712828390806,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20090810T19:55:38_MW_7.5",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20090902T07:55:01_MW_7.1",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20090929T17:48:10_MW_8.1",
+  "stations": 2,
+  "far": 0,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20100103T22:36:25_MW_7.2",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20100112T21:53:10_MW_7.1",
+  "stations": 3,
+  "far": 3,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.8091259905910632,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20100227T06:34:11_MW_8.8",
+  "stations": 11,
+  "far": 6,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9695873081713186,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20100404T22:40:43_MW_7.1",
+  "stations": 236,
+  "far": 180,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9776579522042309,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20100406T22:15:01_MW_7.7",
+  "stations": 6,
+  "far": 5,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9612429322422181,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20100509T05:59:41_MW_7.2",
+  "stations": 6,
+  "far": 3,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9841393870239172,
+  "applied_null_share": 0.705050505050505
+ },
+ {
+  "event": "20100527T17:14:46_MW_7.1",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20100810T05:23:44_MW_7.2",
+  "stations": 1,
+  "far": 0,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20100903T16:35:47_MW_7.0",
+  "stations": 20,
+  "far": 13,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9992244246871661,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20101025T14:42:22_MW_7.8",
+  "stations": 16,
+  "far": 11,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9091827213784935,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20101225T13:16:37_MW_7.3",
+  "stations": 7,
+  "far": 7,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.36732292964885993,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20110102T20:20:17_MW_7.2",
+  "stations": 26,
+  "far": 19,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.8288049899568141,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20110309T02:45:20_MW_7.3",
+  "stations": 327,
+  "far": 285,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.8678089210674084,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20110311T05:46:24_MW_9.0",
+  "stations": 355,
+  "far": 294,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9312019462358746,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20110407T14:32:43_MW_7.1",
+  "stations": 350,
+  "far": 264,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9844294953020875,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20110624T03:09:39_MW_7.3",
+  "stations": 15,
+  "far": 15,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.2907762787817459,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20110820T16:55:02_MW_7.0",
+  "stations": 14,
+  "far": 13,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9809656298705955,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20111023T10:41:22_MW_7.1",
+  "stations": 3,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20120110T18:36:59_MW_7.1",
+  "stations": 5,
+  "far": 5,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.31197920422503733,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20120320T18:02:47_MW_7.4",
+  "stations": 12,
+  "far": 9,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.6233356088498082,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20120325T22:37:06_MW_7.1",
+  "stations": 21,
+  "far": 12,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9631855757978649,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20120411T08:38:36_MW_8.7",
+  "stations": 3,
+  "far": 3,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.21244680827097787,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20120827T04:37:19_MW_7.4",
+  "stations": 20,
+  "far": 14,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.8937932566770331,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20120905T14:42:07_MW_7.5",
+  "stations": 22,
+  "far": 12,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9974138568792331,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20121028T03:04:08_MW_7.8",
+  "stations": 10,
+  "far": 8,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9950091019078392,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20121107T16:35:46_MW_7.3",
+  "stations": 6,
+  "far": 5,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.6717985727256612,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20121207T08:18:23_MW_7.2",
+  "stations": 277,
+  "far": 277,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.292014793869155,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20130105T08:58:19_MW_7.5",
+  "stations": 16,
+  "far": 7,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9294704643651249,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20130830T16:25:02_MW_7.0",
+  "stations": 2,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20130925T16:42:43_MW_7.0",
+  "stations": 9,
+  "far": 4,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.985872017364972,
+  "applied_null_share": 0.9672955974842767
+ },
+ {
+  "event": "20131025T17:10:19_MW_7.1",
+  "stations": 210,
+  "far": 210,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.16249852458967476,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20131125T06:27:33_MW_7.0",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20140310T05:18:13_MW_7.0",
+  "stations": 246,
+  "far": 207,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9419364387241104,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20140413T12:36:19_MW_7.4",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20140418T14:27:24_MW_7.2",
+  "stations": 9,
+  "far": 7,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.973357732978944,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20140419T13:28:00_MW_7.4",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20140524T09:25:03_MW_7.0",
+  "stations": 75,
+  "far": 66,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9959972800909715,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20141014T03:51:34_MW_7.2",
+  "stations": 16,
+  "far": 10,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9930327998577729,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20141115T02:31:41_MW_7.1",
+  "stations": 1,
+  "far": 0,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20150425T06:11:25_MW_7.9",
+  "stations": 22,
+  "far": 11,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0019480332125061,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20150512T07:05:19_MW_7.3",
+  "stations": 11,
+  "far": 5,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0065683533550858,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20150916T22:54:32_MW_8.3",
+  "stations": 42,
+  "far": 28,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9961922414700346,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20151207T07:50:05_MW_7.4",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20160416T23:58:36_MW_7.8",
+  "stations": 9,
+  "far": 7,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.46947267780123475,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20160819T07:32:22_MW_7.4",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20160901T16:37:57_MW_7.1",
+  "stations": 94,
+  "far": 78,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.6563298366445509,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20161113T11:02:56_MW_7.9",
+  "stations": 97,
+  "far": 83,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9992676288750324,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20161208T17:38:46_MW_7.9",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20161225T14:22:27_MW_7.6",
+  "stations": 13,
+  "far": 10,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9935163923687982,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20170717T23:34:13_MW_8.0",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20170908T04:49:19_MW_8.1",
+  "stations": 9,
+  "far": 8,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9184738937815523,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20170919T18:14:38_MW_7.1",
+  "stations": 30,
+  "far": 17,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9929575622416273,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20171112T18:18:17_MW_7.3",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20180110T02:51:33_MW_7.4",
+  "stations": 4,
+  "far": 3,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9953630851689098,
+  "applied_null_share": 0.7962962962962963
+ },
+ {
+  "event": "20180114T09:18:45_MW_7.1",
+  "stations": 2,
+  "far": 2,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20180123T09:31:40_MW_7.9",
+  "stations": 26,
+  "far": 26,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.4920795203916969,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20180216T23:39:39_MW_7.2",
+  "stations": 26,
+  "far": 18,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9799508831942431,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20180829T03:51:56_MW_7.1",
+  "stations": 9,
+  "far": 9,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.10903847187909324,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20181130T17:29:29_MW_7.1",
+  "stations": 39,
+  "far": 23,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0015512550441614,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20181205T04:18:08_MW_7.5",
+  "stations": 15,
+  "far": 14,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.3195636066828056,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20190615T22:55:04_MW_7.3",
+  "stations": 1,
+  "far": 0,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20200128T19:10:24_MW_7.8",
+  "stations": 6,
+  "far": 4,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.979866882657816,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20200325T02:49:21_MW_7.5",
+  "stations": 1,
+  "far": 1,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 1.0,
+  "applied_null_share": 0.0
+ },
+ {
+  "event": "20200623T15:29:04_MW_7.4",
+  "stations": 17,
+  "far": 13,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9945370517520137,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20200722T06:12:44_MW_7.8",
+  "stations": 41,
+  "far": 35,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9801030153552422,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20200818T22:29:24_MW_7.0",
+  "stations": 8,
+  "far": 7,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.704207329593865,
+  "applied_null_share": 1.0
+ },
+ {
+  "event": "20201019T20:54:38_MW_7.6",
+  "stations": 39,
+  "far": 34,
+  "check_real": 0.0,
+  "check_cand": 0.0,
+  "retained": 0.9997943535508447,
+  "applied_null_share": 1.0
+ }
+]

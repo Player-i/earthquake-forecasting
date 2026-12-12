@@ -1,0 +1,9 @@
+# Round-3 new code (not frozen) behind steps 3-5 (results_frozen_*, summary_adaptive.csv, gain_breakdown.csv),
+# hashed after all three runs finished; none of these files was edited while the runs were going.
+# sha256  path
+dcd566e6d0cbb790cc7baa6df025a19c3fe83110f7c0a178b8ccc75e823443de  forecast_v4/npp/rescore_frozen.py
+eaf06b5d6b29263fdc91a61de2d0e78ab6f67be2a14ff47152672d266819bb25  forecast_v4/npp/adapt.c
+904e58abd8e3dbb58061f538c951220336133a8637821d5b292b5798a4525faf  forecast_v4/npp/libadapt.so
+851b78a5362201ed669bc9da27b352deee13054298483e5168f8687d3af4ff35  forecast_v4/npp/adaptive.py
+d5c5a516aef1e3241b9a4ff5f0e060260226c4cd1cb55d28c8b5c0dbf6c3c08c  forecast_v4/npp/run_adaptive.py
+fea679551d538cfe3127a6d6727b2b71b045fb52de5afdaea04f3207dfaf0153  forecast_v4/npp/breakdown.py

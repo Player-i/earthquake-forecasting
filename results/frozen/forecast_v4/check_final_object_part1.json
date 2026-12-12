@@ -1,0 +1,9 @@
+{
+ "dev_code_path": {
+  "max_abs_logr_diff": 3.552713678800501e-15,
+  "max_abs_E_diff": 0.0,
+  "E_total_core": 29469.53246274313,
+  "E_total_rows": 29469.53246274313,
+  "max_abs_V_diff": 0.0
+ }
+}

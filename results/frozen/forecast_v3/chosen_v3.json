@@ -1,0 +1,50 @@
+{
+ "frozen": "2026-12-11, before any test-period score",
+ "upgrades": {
+  "smaller_quakes_as_triggers": true,
+  "magnitude_dependent_omori": false,
+  "tectonic_background": false,
+  "learned_correction": {
+   "size": "tiny",
+   "params": {
+    "learning_rate": 0.05,
+    "max_iter": 100,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 300,
+    "l2_regularization": 1.0
+   },
+   "train": "2000-2019 rows, controls r=4.8 per expected quake, seed 7000, one model per delay, S as offset, M5+ targets"
+  },
+  "blend": {
+   "weights": [
+    0.7407185732297975,
+    0.20924791233618897,
+    0.05003351443401353
+   ],
+   "fit": 1.0727584685424063,
+   "check": 1.038826966386092,
+   "check_ci": [
+    0.9838776277490581,
+    1.1269038988632554
+   ],
+   "keep": true
+  }
+ },
+ "S_refit": "(s, kappa) refitted on 2000-2019 instant likelihood of M>=mc quakes with the study's full fits; saved to final/S_settings.json before scoring",
+ "tests": {
+  "1992-1999": "1992-01-01 to 2000-01-01, control seed 9000, map = 30 km smoothing of 1973-1991 M>=mc quakes",
+  "2020-2026": "2020-01-03 to 2026-12-04, control seed 11000, map = the study's 2000-2019 map"
+ },
+ "delays_days": {
+  "1h": 0.041666666666666664,
+  "instant": 0.0,
+  "10min": 0.006944444444444444,
+  "1d": 1.0
+ },
+ "primary": {
+  "delay": "1h",
+  "Mt": 6.0,
+  "period": "1992-1999"
+ },
+ "scoring": "13-week blocks, 2,000 bootstrap resamples, seed 1; B = strong ETAS, same parents, same delay"
+}

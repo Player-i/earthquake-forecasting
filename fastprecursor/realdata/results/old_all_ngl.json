@@ -1,0 +1,5265 @@
+[
+ {
+  "name": "20100404T22:40:43_MW_7.1",
+  "year": 2010,
+  "D_paper_set": 0.0009393826281768737,
+  "D_all_ngl": 0.0052255363688122345,
+  "top_missing": [
+   [
+    "DAEX",
+    15.6
+   ],
+   [
+    "QUEX",
+    30.2
+   ],
+   [
+    "NVLX",
+    13.8
+   ],
+   [
+    "NAYX",
+    3.1
+   ],
+   [
+    "MXS1",
+    42.3
+   ],
+   [
+    "MXGE",
+    42.2
+   ],
+   [
+    "MXGW",
+    42.2
+   ],
+   [
+    "MXGM",
+    42.2
+   ]
+  ],
+  "top_all": [
+   "DAEX",
+   "QUEX",
+   "NVLX",
+   "P500",
+   "NAYX",
+   "MEXI",
+   "MXS1",
+   "MXGE",
+   "MXGW",
+   "MXGM",
+   "YUMX",
+   "CAHV",
+   "CACX",
+   "P796",
+   "P501",
+   "P509",
+   "IVCO",
+   "P744",
+   "SLRC",
+   "CAEC",
+   "PJZX",
+   "PTAX",
+   "P496",
+   "CAOR",
+   "COAG"
+  ],
+  "nearest_used_km": 41.32870563152994
+ },
+ {
+  "name": "20150512T07:05:19_MW_7.3",
+  "year": 2015,
+  "D_paper_set": 6.889544178965492e-07,
+  "D_all_ngl": 0.004036532024737614,
+  "top_missing": [
+   [
+    "KLCK",
+    2.5
+   ],
+   [
+    "JIR2",
+    20.7
+   ],
+   [
+    "XBAR",
+    16.6
+   ],
+   [
+    "GUMB",
+    21.6
+   ],
+   [
+    "SLBL",
+    37.2
+   ],
+   [
+    "NAGA",
+    55.1
+   ],
+   [
+    "NAGR",
+    55.1
+   ],
+   [
+    "NAFN",
+    55.2
+   ]
+  ],
+  "top_all": [
+   "KLCK",
+   "JIR2",
+   "XBAR",
+   "GUMB",
+   "SLBL",
+   "NAGA",
+   "NAGR",
+   "NAFN",
+   "RMJT",
+   "KUGE",
+   "SNDL",
+   "XYAK",
+   "SYBC",
+   "AIRP",
+   "NAST",
+   "CHLM",
+   "KIRT",
+   "BTNI",
+   "KKN4",
+   "SIM4",
+   "SIM9",
+   "SIMP",
+   "RMTE",
+   "TSM1",
+   "BGNJ"
+  ],
+  "nearest_used_km": 63.68053272446384
+ },
+ {
+  "name": "20100903T16:35:47_MW_7.0",
+  "year": 2010,
+  "D_paper_set": 1.5476412840707972e-05,
+  "D_all_ngl": 0.0025398739918241374,
+  "top_missing": [
+   [
+    "METH",
+    22.0
+   ],
+   [
+    "DBHI",
+    48.9
+   ],
+   [
+    "IFMA",
+    83.2
+   ],
+   [
+    "MQZG",
+    69.4
+   ],
+   [
+    "YALD",
+    52.6
+   ],
+   [
+    "LYTT",
+    72.5
+   ],
+   [
+    "LY2T",
+    72.6
+   ],
+   [
+    "V47B",
+    67.3
+   ]
+  ],
+  "top_all": [
+   "METH",
+   "DBHI",
+   "IFMA",
+   "MQZG",
+   "YALD",
+   "LKTA",
+   "LYTT",
+   "LY2T",
+   "V47B",
+   "VR27",
+   "HOKI",
+   "CLSG",
+   "CLS3",
+   "BM8A",
+   "CLSK",
+   "CLS5",
+   "CLS6",
+   "MRBL",
+   "MTJO",
+   "HANM",
+   "ERWO",
+   "WAIM",
+   "MTC1",
+   "BNET",
+   "MTPR"
+  ],
+  "nearest_used_km": 89.22987594717569
+ },
+ {
+  "name": "20100112T21:53:10_MW_7.1",
+  "year": 2010,
+  "D_paper_set": 8.713722318126629e-08,
+  "D_all_ngl": 0.0024682534590464386,
+  "top_missing": [
+   [
+    "LGNE",
+    9.9
+   ],
+   [
+    "JME2",
+    23.0
+   ],
+   [
+    "JMEL",
+    23.1
+   ],
+   [
+    "GOA2",
+    30.5
+   ],
+   [
+    "GOAV",
+    31.2
+   ],
+   [
+    "VOIL",
+    29.3
+   ],
+   [
+    "RDPE",
+    98.5
+   ],
+   [
+    "CN08",
+    111.9
+   ]
+  ],
+  "top_all": [
+   "LGNE",
+   "JME2",
+   "JMEL",
+   "GOA2",
+   "GOAV",
+   "VOIL",
+   "RDPE",
+   "CN08",
+   "CN09",
+   "MAR4",
+   "RDBC",
+   "RDNE",
+   "BARA",
+   "TGDR",
+   "LCAY",
+   "RDM2",
+   "RDMC",
+   "SROD",
+   "RDAZ",
+   "RDSJ",
+   "RDMA",
+   "RDBA",
+   "CN06",
+   "RDPP",
+   "RDEG"
+  ],
+  "nearest_used_km": 364.60710706103055
+ },
+ {
+  "name": "20150425T06:11:25_MW_7.9",
+  "year": 2015,
+  "D_paper_set": 2.0368631627613072e-05,
+  "D_all_ngl": 0.0016652938296339965,
+  "top_missing": [
+   [
+    "LMJG",
+    16.6
+   ],
+   [
+    "TSM1",
+    46.5
+   ],
+   [
+    "MKLU",
+    47.9
+   ],
+   [
+    "BNDP",
+    45.4
+   ],
+   [
+    "GHER",
+    35.3
+   ],
+   [
+    "DNC4",
+    53.3
+   ],
+   [
+    "CHWN",
+    71.1
+   ],
+   [
+    "DAMA",
+    78.4
+   ]
+  ],
+  "top_all": [
+   "LMJG",
+   "TSM1",
+   "MKLU",
+   "BNDP",
+   "GHER",
+   "BESI",
+   "DMAU",
+   "KKN4",
+   "DNC4",
+   "CHWN",
+   "DAMA",
+   "KIRT",
+   "AIRP",
+   "NAST",
+   "OKR1",
+   "HETA",
+   "CHLM",
+   "NAFN",
+   "NAGR",
+   "NAGA",
+   "KAWA",
+   "MST2",
+   "KUGE",
+   "XYAK",
+   "MSTG"
+  ],
+  "nearest_used_km": 34.41998912926639
+ },
+ {
+  "name": "20200623T15:29:04_MW_7.4",
+  "year": 2020,
+  "D_paper_set": 1.7960986296446357e-05,
+  "D_all_ngl": 0.0015067062342629565,
+  "top_missing": [
+   [
+    "HUAT",
+    16.9
+   ],
+   [
+    "HUA1",
+    19.7
+   ],
+   [
+    "OXEC",
+    70.7
+   ],
+   [
+    "PUAN",
+    57.3
+   ],
+   [
+    "OXTE",
+    74.8
+   ],
+   [
+    "OXTH",
+    93.3
+   ],
+   [
+    "SLCR",
+    92.2
+   ],
+   [
+    "OXMC",
+    81.1
+   ]
+  ],
+  "top_all": [
+   "HUAT",
+   "HUA1",
+   "OXEC",
+   "PUAN",
+   "OXUM",
+   "OXTE",
+   "OXTH",
+   "SLCR",
+   "TNSJ",
+   "OXMC",
+   "OXPE",
+   "MARO",
+   "OXLP",
+   "TNNP",
+   "OAX2",
+   "OAXA",
+   "OXTU",
+   "TNCY",
+   "TNNX",
+   "OXGU",
+   "UVER",
+   "VRCX",
+   "SMGT",
+   "UXAL",
+   "PINO"
+  ],
+  "nearest_used_km": 58.13655192956245
+ },
+ {
+  "name": "20180216T23:39:39_MW_7.2",
+  "year": 2018,
+  "D_paper_set": 3.234993963750144e-05,
+  "D_all_ngl": 0.0009370400672733615,
+  "top_missing": [
+   [
+    "PINO",
+    15.8
+   ],
+   [
+    "OXP2",
+    67.8
+   ],
+   [
+    "OXPL",
+    73.0
+   ],
+   [
+    "OXTU",
+    43.4
+   ],
+   [
+    "OXGU",
+    117.1
+   ],
+   [
+    "OAXA",
+    153.1
+   ],
+   [
+    "TLIG",
+    145.1
+   ],
+   [
+    "OXLP",
+    102.7
+   ]
+  ],
+  "top_all": [
+   "PINO",
+   "TNCY",
+   "OXP2",
+   "OXPL",
+   "OXTU",
+   "TNNX",
+   "OXGU",
+   "OAXA",
+   "OAX2",
+   "TNMQ",
+   "TNAT",
+   "TLIG",
+   "OXLP",
+   "OXMC",
+   "TNNP",
+   "OXEC",
+   "TNSJ",
+   "PUPB",
+   "ICEP",
+   "UVER",
+   "VRCX",
+   "UTON",
+   "UXAL",
+   "ITLA",
+   "POSW"
+  ],
+  "nearest_used_km": 43.22866682022935
+ },
+ {
+  "name": "20120325T22:37:06_MW_7.1",
+  "year": 2012,
+  "D_paper_set": 3.594678882018964e-06,
+  "D_all_ngl": 0.0006726135487289265,
+  "top_missing": [
+   [
+    "CONS",
+    22.9
+   ],
+   [
+    "PLLN",
+    42.0
+   ],
+   [
+    "HLNE",
+    48.1
+   ],
+   [
+    "TLCR",
+    55.4
+   ],
+   [
+    "BN07",
+    56.1
+   ],
+   [
+    "HLN2",
+    33.6
+   ],
+   [
+    "SJAV",
+    62.1
+   ],
+   [
+    "ILOC",
+    28.1
+   ]
+  ],
+  "top_all": [
+   "CONS",
+   "PLLN",
+   "HLNE",
+   "TLCR",
+   "BN07",
+   "HLN2",
+   "SJAV",
+   "ILOC",
+   "CURI",
+   "PAN2",
+   "PELL",
+   "DUAO",
+   "LNRS",
+   "NRVL",
+   "SBLL",
+   "MAUL",
+   "PMQE",
+   "CAUQ",
+   "LDMP",
+   "PUEL",
+   "CAB4",
+   "CBQC",
+   "ELA2",
+   "BAVE",
+   "BN06"
+  ],
+  "nearest_used_km": 39.772726368373895
+ },
+ {
+  "name": "20050816T02:46:28_MW_7.2",
+  "year": 2005,
+  "D_paper_set": 6.579500228208104e-06,
+  "D_all_ngl": 0.0004859232442795728,
+  "top_missing": [
+   [
+    "S057",
+    50.4
+   ],
+   [
+    "X071",
+    46.0
+   ],
+   [
+    "J036",
+    55.5
+   ],
+   [
+    "S056",
+    58.9
+   ],
+   [
+    "S058",
+    53.6
+   ],
+   [
+    "J550",
+    47.1
+   ],
+   [
+    "J918",
+    69.0
+   ],
+   [
+    "J175",
+    68.2
+   ]
+  ],
+  "top_all": [
+   "S057",
+   "X071",
+   "J036",
+   "S056",
+   "S058",
+   "J550",
+   "J918",
+   "J175",
+   "S054",
+   "J549",
+   "S055",
+   "J176",
+   "J914",
+   "J916",
+   "S059",
+   "J172",
+   "J915",
+   "G145",
+   "J545",
+   "J037",
+   "J173",
+   "G195",
+   "J548",
+   "Z201",
+   "J177"
+  ],
+  "nearest_used_km": 85.94611140111681
+ },
+ {
+  "name": "20120905T14:42:07_MW_7.5",
+  "year": 2012,
+  "D_paper_set": 0.00038125867834103616,
+  "D_all_ngl": 0.000836282391714643,
+  "top_missing": [
+   [
+    "HUA2",
+    8.5
+   ],
+   [
+    "IND1",
+    31.9
+   ],
+   [
+    "BON2",
+    37.7
+   ],
+   [
+    "GRZA",
+    39.8
+   ],
+   [
+    "SAJU",
+    43.4
+   ],
+   [
+    "LEPA",
+    34.7
+   ],
+   [
+    "LOLA",
+    79.7
+   ],
+   [
+    "LOL2",
+    79.7
+   ]
+  ],
+  "top_all": [
+   "QSEC",
+   "HUA2",
+   "EPZA",
+   "IND1",
+   "LMNL",
+   "BON2",
+   "GRZA",
+   "SAJU",
+   "LEPA",
+   "PUJE",
+   "LOLA",
+   "LOL2",
+   "AROL",
+   "VERA",
+   "LAFE",
+   "HATI",
+   "PNE2",
+   "PNEG",
+   "ELVI",
+   "CABA",
+   "PUMO",
+   "JACO",
+   "RIFO",
+   "OVSI",
+   "ETCG"
+  ],
+  "nearest_used_km": 5.661334963219236
+ },
+ {
+  "name": "20111023T10:41:22_MW_7.1",
+  "year": 2011,
+  "D_paper_set": 7.279652075654429e-07,
+  "D_all_ngl": 0.00037781304567396484,
+  "top_missing": [
+   [
+    "VAAN",
+    26.2
+   ],
+   [
+    "MRD1",
+    37.3
+   ],
+   [
+    "MRDY",
+    37.2
+   ],
+   [
+    "VANA",
+    31.3
+   ],
+   [
+    "VAN2",
+    27.0
+   ],
+   [
+    "BASK",
+    87.3
+   ],
+   [
+    "CAT9",
+    88.4
+   ],
+   [
+    "HAK1",
+    128.7
+   ]
+  ],
+  "top_all": [
+   "VAAN",
+   "MRD1",
+   "MRDY",
+   "VANA",
+   "VAN2",
+   "BASK",
+   "CAT9",
+   "HAK1",
+   "HAKK",
+   "AGID",
+   "IGIR",
+   "IGR1",
+   "BZGN",
+   "ARMV",
+   "TVA1",
+   "TVAN",
+   "ARUC",
+   "TVA3",
+   "SEM1",
+   "SEMD",
+   "ART3",
+   "OZAL",
+   "BRKN",
+   "KRS1",
+   "SIRN"
+  ],
+  "nearest_used_km": 105.71678574917436
+ },
+ {
+  "name": "20030821T12:12:49_MW_7.2",
+  "year": 2003,
+  "D_paper_set": 1.1593818811038946e-07,
+  "D_all_ngl": 0.00035455916210702567,
+  "top_missing": [
+   [
+    "SCTY",
+    23.6
+   ],
+   [
+    "MAVL",
+    82.1
+   ],
+   [
+    "RLTN",
+    74.4
+   ],
+   [
+    "LEXA",
+    170.6
+   ],
+   [
+    "BLUF",
+    187.7
+   ],
+   [
+    "SSFT",
+    190.1
+   ],
+   [
+    "LDRZ",
+    199.9
+   ],
+   [
+    "SUTT",
+    241.7
+   ]
+  ],
+  "top_all": [
+   "SCTY",
+   "MAVL",
+   "RLTN",
+   "LEXA",
+   "BLUF",
+   "SSFT",
+   "LDRZ",
+   "SUTT",
+   "OUS3",
+   "OUSD",
+   "OUS2",
+   "DUND",
+   "DUNT",
+   "WAIM",
+   "PYGR",
+   "MTC1",
+   "MTJO",
+   "HAAS",
+   "BNET",
+   "HORN",
+   "NETT",
+   "MCKE",
+   "MKTR",
+   "MAKA",
+   "REDD"
+  ],
+  "nearest_used_km": 262.3691767557147
+ },
+ {
+  "name": "20120320T18:02:47_MW_7.4",
+  "year": 2012,
+  "D_paper_set": 2.7421355941164167e-07,
+  "D_all_ngl": 0.0003294437366513888,
+  "top_missing": [
+   [
+    "PINO",
+    15.7
+   ],
+   [
+    "OXP2",
+    64.0
+   ],
+   [
+    "OXPL",
+    71.7
+   ],
+   [
+    "TNMQ",
+    47.2
+   ],
+   [
+    "TNCY",
+    69.8
+   ],
+   [
+    "TLIG",
+    124.2
+   ],
+   [
+    "TNNX",
+    147.7
+   ],
+   [
+    "OXTU",
+    72.4
+   ]
+  ],
+  "top_all": [
+   "PINO",
+   "OXP2",
+   "OXPL",
+   "TNMQ",
+   "TNCY",
+   "TLIG",
+   "TNNX",
+   "OXTU",
+   "TNAT",
+   "OAXA",
+   "OAX2",
+   "OXGU",
+   "PUPB",
+   "ICEP",
+   "UTON",
+   "POSW",
+   "POPN",
+   "POP1",
+   "ITLA",
+   "TNAL",
+   "UCOC",
+   "MXAJ",
+   "YAIG",
+   "UXAL",
+   "MRCU"
+  ],
+  "nearest_used_km": 140.52214521215578
+ },
+ {
+  "name": "20100227T06:34:11_MW_8.8",
+  "year": 2010,
+  "D_paper_set": 1.928196289248617e-06,
+  "D_all_ngl": 0.00027250342236411536,
+  "top_missing": [
+   [
+    "CAUQ",
+    53.0
+   ],
+   [
+    "NIHU",
+    54.4
+   ],
+   [
+    "PELL",
+    41.9
+   ],
+   [
+    "QLAP",
+    69.7
+   ],
+   [
+    "VITA",
+    33.9
+   ],
+   [
+    "CLL1",
+    90.5
+   ],
+   [
+    "B916",
+    89.5
+   ],
+   [
+    "BN16",
+    90.3
+   ]
+  ],
+  "top_all": [
+   "CAUQ",
+   "NIHU",
+   "PELL",
+   "QLAP",
+   "VITA",
+   "CLL1",
+   "B916",
+   "BN16",
+   "SOLD",
+   "HLPN",
+   "LNRS",
+   "CBQC",
+   "NRVL",
+   "RANC",
+   "SJAV",
+   "BN98",
+   "BN08",
+   "CONT",
+   "CONX",
+   "CONZ",
+   "PLLN",
+   "BN07",
+   "TLCR",
+   "PAN2",
+   "CRNL"
+  ],
+  "nearest_used_km": 81.25928074230106
+ },
+ {
+  "name": "20121028T03:04:08_MW_7.8",
+  "year": 2012,
+  "D_paper_set": 8.139223777440261e-05,
+  "D_all_ngl": 0.0003337091003178392,
+  "top_missing": [
+   [
+    "BAIB",
+    33.3
+   ],
+   [
+    "SDPT",
+    55.6
+   ],
+   [
+    "BNAB",
+    125.2
+   ],
+   [
+    "JEDY",
+    82.2
+   ],
+   [
+    "BNKB",
+    159.0
+   ],
+   [
+    "PCLB",
+    106.8
+   ],
+   [
+    "GRNB",
+    184.7
+   ],
+   [
+    "BCPT",
+    206.1
+   ]
+  ],
+  "top_all": [
+   "BAIB",
+   "BCSS",
+   "SDPT",
+   "BNAB",
+   "JEDY",
+   "BNKB",
+   "PCLB",
+   "GRNB",
+   "BCPR",
+   "BCPT",
+   "HWKB",
+   "KTMT",
+   "BCTE",
+   "AIS6",
+   "AIS5",
+   "BUTB",
+   "LANI",
+   "SMTH",
+   "SMT1",
+   "AB49",
+   "BCDI",
+   "AB53",
+   "BLCL",
+   "LEV6",
+   "LEV5"
+  ],
+  "nearest_used_km": 55.38179632054679
+ },
+ {
+  "name": "20061226T12:34:13_MW_7.3",
+  "year": 2006,
+  "D_paper_set": 1.8779166761725315e-11,
+  "D_all_ngl": 0.00023976524463374842,
+  "top_missing": [
+   [
+    "LIU2",
+    43.7
+   ],
+   [
+    "LIUC",
+    43.7
+   ],
+   [
+    "HENC",
+    26.7
+   ],
+   [
+    "DANL",
+    37.5
+   ],
+   [
+    "SOUB",
+    27.8
+   ],
+   [
+    "MUDA",
+    42.5
+   ],
+   [
+    "DAJN",
+    54.1
+   ],
+   [
+    "QJIN",
+    74.9
+   ]
+  ],
+  "top_all": [
+   "LIU2",
+   "LIUC",
+   "HENC",
+   "DANL",
+   "SOUB",
+   "MUDA",
+   "DAJN",
+   "QJIN",
+   "PTDG",
+   "SGAN",
+   "LAOL",
+   "DAS1",
+   "BIMO",
+   "TMAL",
+   "BANP",
+   "CTOU",
+   "TTUN",
+   "TTSH",
+   "JLUT",
+   "PEIN",
+   "S104",
+   "SNDI",
+   "CLO1",
+   "S23R",
+   "LONT"
+  ],
+  "nearest_used_km": 318.52809746663917
+ },
+ {
+  "name": "20140524T09:25:03_MW_7.0",
+  "year": 2014,
+  "D_paper_set": 0.00010732688964923703,
+  "D_all_ngl": 0.00030795151126455467,
+  "top_missing": [
+   [
+    "GODA",
+    45.7
+   ],
+   [
+    "MOUD",
+    48.4
+   ],
+   [
+    "CAN1",
+    89.0
+   ],
+   [
+    "ALE3",
+    72.9
+   ],
+   [
+    "KAV1",
+    109.6
+   ],
+   [
+    "KOMO",
+    91.2
+   ],
+   [
+    "KOM1",
+    91.5
+   ],
+   [
+    "DRAM",
+    146.7
+   ]
+  ],
+  "top_all": [
+   "LEMN",
+   "GODA",
+   "MOUD",
+   "CANA",
+   "CAN1",
+   "ALE3",
+   "KAV1",
+   "KOMO",
+   "KOM1",
+   "DRAM",
+   "IPSA",
+   "IPS4",
+   "IPS1",
+   "YENC",
+   "AYVL",
+   "STRA",
+   "SKYR",
+   "YEN1",
+   "KRU1",
+   "DUTH",
+   "ORE1",
+   "TEIS",
+   "PRKV",
+   "NVRK",
+   "SVIL"
+  ],
+  "nearest_used_km": 47.95228177531801
+ },
+ {
+  "name": "20080225T08:36:33_MW_7.0",
+  "year": 2008,
+  "D_paper_set": 0.0001067724686619935,
+  "D_all_ngl": 0.00028987981406259765,
+  "top_missing": [
+   [
+    "SLBU",
+    31.0
+   ],
+   [
+    "TAR5",
+    47.6
+   ],
+   [
+    "MLBU",
+    123.9
+   ],
+   [
+    "BSAT",
+    74.0
+   ],
+   [
+    "TRTK",
+    130.0
+   ],
+   [
+    "PRKB",
+    71.3
+   ],
+   [
+    "TLOK",
+    144.8
+   ],
+   [
+    "LNNG",
+    133.8
+   ]
+  ],
+  "top_all": [
+   "SLBU",
+   "SMGY",
+   "KTET",
+   "TAR5",
+   "MLBU",
+   "BSAT",
+   "TRTK",
+   "PRKB",
+   "TLOK",
+   "LNNG",
+   "PKRT",
+   "MKMK",
+   "PSKI",
+   "SIOB",
+   "CPDG",
+   "IPA0",
+   "PAR5",
+   "CPA1",
+   "SCCN",
+   "PANJ",
+   "PPNJ",
+   "BUKT",
+   "TIK1",
+   "S1PO",
+   "KAND"
+  ],
+  "nearest_used_km": 20.177955494166493
+ },
+ {
+  "name": "20030122T02:06:34_MW_7.4",
+  "year": 2003,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 0.00016215709318585165,
+  "top_missing": [
+   [
+    "TECO",
+    34.7
+   ],
+   [
+    "COL2",
+    67.3
+   ],
+   [
+    "PEN4",
+    69.0
+   ],
+   [
+    "TNPC",
+    69.0
+   ],
+   [
+    "COO4",
+    81.4
+   ],
+   [
+    "COLS",
+    94.6
+   ],
+   [
+    "NVDO",
+    102.0
+   ],
+   [
+    "TNMT",
+    92.5
+   ]
+  ],
+  "top_all": [
+   "TECO",
+   "COL2",
+   "PEN4",
+   "TNPC",
+   "COO4",
+   "COLS",
+   "NVDO",
+   "TNMT",
+   "FARO",
+   "MNZO",
+   "MANZ",
+   "TNLC",
+   "TNCC",
+   "PURI",
+   "TJZA",
+   "TNAM",
+   "CRIP",
+   "UCOM",
+   "TNMZ",
+   "TNMR",
+   "IIEG",
+   "UGEO",
+   "JAGU",
+   "ZPTJ",
+   "TNCS"
+  ],
+  "nearest_used_km": 306.93315635279816
+ },
+ {
+  "name": "20030925T19:50:06_MW_8.1",
+  "year": 2003,
+  "D_paper_set": 8.901513642703998e-09,
+  "D_all_ngl": 0.0001573280260414183,
+  "top_missing": [
+   [
+    "J532",
+    60.4
+   ],
+   [
+    "J019",
+    66.0
+   ],
+   [
+    "J015",
+    74.3
+   ],
+   [
+    "S047",
+    90.5
+   ],
+   [
+    "J144",
+    88.1
+   ],
+   [
+    "J793",
+    97.8
+   ],
+   [
+    "J138",
+    90.4
+   ],
+   [
+    "J891",
+    107.7
+   ]
+  ],
+  "top_all": [
+   "J532",
+   "J019",
+   "J015",
+   "S047",
+   "J144",
+   "J793",
+   "J138",
+   "J891",
+   "J889",
+   "J134",
+   "S053",
+   "J142",
+   "J791",
+   "J887",
+   "J886",
+   "J521",
+   "J016",
+   "J890",
+   "J011",
+   "J789",
+   "J885",
+   "J133",
+   "J879",
+   "J141",
+   "J012"
+  ],
+  "nearest_used_km": 274.0930775115019
+ },
+ {
+  "name": "20100810T05:23:44_MW_7.2",
+  "year": 2010,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 0.0001469391938267494,
+  "top_missing": [
+   [
+    "PTVL",
+    34.9
+   ],
+   [
+    "VILA",
+    33.8
+   ],
+   [
+    "PVVU",
+    34.4
+   ],
+   [
+    "IAAI",
+    372.6
+   ],
+   [
+    "PEBO",
+    484.9
+   ],
+   [
+    "HGHN",
+    480.1
+   ],
+   [
+    "PDMA",
+    473.5
+   ],
+   [
+    "PDME",
+    473.5
+   ]
+  ],
+  "top_all": [
+   "PTVL",
+   "VANU",
+   "VILA",
+   "PVVU",
+   "IAAI",
+   "PEBO",
+   "HGHN",
+   "PDMA",
+   "PDME",
+   "HLOB",
+   "HLOU",
+   "LPIL",
+   "LPI1",
+   "THIO",
+   "MRTG",
+   "ESP2",
+   "SAN7",
+   "SNC1",
+   "SSAN",
+   "AVUN"
+  ],
+  "nearest_used_km": 34.48515352547743
+ },
+ {
+  "name": "20110407T14:32:43_MW_7.1",
+  "year": 2011,
+  "D_paper_set": 5.5868545218974075e-05,
+  "D_all_ngl": 0.00019474166119054514,
+  "top_missing": [
+   [
+    "S056",
+    35.1
+   ],
+   [
+    "S057",
+    24.5
+   ],
+   [
+    "J036",
+    22.9
+   ],
+   [
+    "J175",
+    46.4
+   ],
+   [
+    "S058",
+    16.5
+   ],
+   [
+    "S055",
+    57.5
+   ],
+   [
+    "X071",
+    14.0
+   ],
+   [
+    "S059",
+    46.0
+   ]
+  ],
+  "top_all": [
+   "S056",
+   "S057",
+   "J036",
+   "J918",
+   "J175",
+   "J549",
+   "S058",
+   "S055",
+   "X071",
+   "S059",
+   "J176",
+   "J914",
+   "J172",
+   "J916",
+   "J919",
+   "G234",
+   "S054",
+   "J037",
+   "S066",
+   "G185",
+   "R013",
+   "G205",
+   "J171",
+   "G145",
+   "J550"
+  ],
+  "nearest_used_km": 35.67432389326883
+ },
+ {
+  "name": "20110102T20:20:17_MW_7.2",
+  "year": 2011,
+  "D_paper_set": 1.7377016909038027e-06,
+  "D_all_ngl": 0.00013461978607545144,
+  "top_missing": [
+   [
+    "TRGN",
+    58.8
+   ],
+   [
+    "BN99",
+    76.2
+   ],
+   [
+    "IMCH",
+    48.9
+   ],
+   [
+    "BN79",
+    77.5
+   ],
+   [
+    "BN89",
+    77.5
+   ],
+   [
+    "TMCO",
+    77.5
+   ],
+   [
+    "SAAV",
+    49.3
+   ],
+   [
+    "ANG8",
+    83.2
+   ]
+  ],
+  "top_all": [
+   "TRGN",
+   "BN99",
+   "IMCH",
+   "BN79",
+   "BN89",
+   "TMCO",
+   "SAAV",
+   "ANG8",
+   "MCTE",
+   "LNQM",
+   "PECL",
+   "UDEC",
+   "LLFN",
+   "ESCA",
+   "VCOP",
+   "ANTC",
+   "LAJA",
+   "CRRH",
+   "PLAJ",
+   "VLAN",
+   "PGLL",
+   "CBRO",
+   "ZPLA",
+   "YANI",
+   "CHMA"
+  ],
+  "nearest_used_km": 78.89363714131501
+ },
+ {
+  "name": "20110311T05:46:24_MW_9.0",
+  "year": 2011,
+  "D_paper_set": 8.053371694666089e-05,
+  "D_all_ngl": 0.00021015809919042717,
+  "top_missing": [
+   [
+    "X071",
+    73.7
+   ],
+   [
+    "S057",
+    76.3
+   ],
+   [
+    "S054",
+    78.0
+   ],
+   [
+    "S056",
+    83.2
+   ],
+   [
+    "J036",
+    82.7
+   ],
+   [
+    "S058",
+    81.9
+   ],
+   [
+    "S055",
+    93.8
+   ],
+   [
+    "S066",
+    97.6
+   ]
+  ],
+  "top_all": [
+   "X071",
+   "S057",
+   "J550",
+   "S054",
+   "S056",
+   "J036",
+   "S058",
+   "J175",
+   "S055",
+   "J918",
+   "J172",
+   "J549",
+   "J914",
+   "S066",
+   "J176",
+   "G205",
+   "J171",
+   "J916",
+   "G145",
+   "J545",
+   "S059",
+   "J911",
+   "J915",
+   "J037",
+   "J546"
+  ],
+  "nearest_used_km": 75.8579435084891
+ },
+ {
+  "name": "20071114T15:40:50_MW_7.8",
+  "year": 2007,
+  "D_paper_set": 8.04741380723591e-06,
+  "D_all_ngl": 0.0001224020390208133,
+  "top_missing": [
+   [
+    "PB04",
+    28.3
+   ],
+   [
+    "CTLR",
+    38.3
+   ],
+   [
+    "RAD1",
+    100.9
+   ],
+   [
+    "PB09",
+    83.9
+   ],
+   [
+    "PCAL",
+    101.4
+   ],
+   [
+    "BN18",
+    101.4
+   ],
+   [
+    "PB05",
+    74.4
+   ],
+   [
+    "URCU",
+    60.5
+   ]
+  ],
+  "top_all": [
+   "PB04",
+   "CTLR",
+   "MCL1",
+   "RAD1",
+   "PB09",
+   "PCAL",
+   "BN18",
+   "PB05",
+   "URCU",
+   "CDLC",
+   "PB03",
+   "VLZL",
+   "PB07",
+   "CBAA",
+   "CENG",
+   "PMEJ",
+   "COLO",
+   "MICA",
+   "SPAT",
+   "SRGD",
+   "ELOA",
+   "PB06",
+   "CJNT",
+   "QUET",
+   "BMWS"
+  ],
+  "nearest_used_km": 66.24448701886443
+ },
+ {
+  "name": "20181130T17:29:29_MW_7.1",
+  "year": 2018,
+  "D_paper_set": 2.0112821834336146e-05,
+  "D_all_ngl": 0.0001307452476855148,
+  "top_missing": [
+   [
+    "AC32",
+    43.9
+   ],
+   [
+    "AC53",
+    47.4
+   ],
+   [
+    "FS82",
+    23.7
+   ],
+   [
+    "QAKP",
+    21.2
+   ],
+   [
+    "AKBG",
+    25.3
+   ],
+   [
+    "ANC1",
+    18.3
+   ],
+   [
+    "BATC",
+    97.9
+   ],
+   [
+    "KNKG",
+    80.1
+   ]
+  ],
+  "top_all": [
+   "AC32",
+   "AC36",
+   "AC53",
+   "FS82",
+   "QAKP",
+   "AKBG",
+   "ANC2",
+   "ANC1",
+   "BATC",
+   "KNKG",
+   "AKAG",
+   "AKAC",
+   "TSEA",
+   "PMA1",
+   "FS63",
+   "UAAG",
+   "TBON",
+   "AC14",
+   "WAAK",
+   "ZAN1",
+   "CGNN",
+   "AC16",
+   "CBIA",
+   "AC48",
+   "PMKZ"
+  ],
+  "nearest_used_km": 19.050648886032
+ },
+ {
+  "name": "20061226T12:26:21_MW_7.1",
+  "year": 2006,
+  "D_paper_set": 2.0573844856939812e-12,
+  "D_all_ngl": 9.974972763423213e-05,
+  "top_missing": [
+   [
+    "SOUB",
+    27.9
+   ],
+   [
+    "HENC",
+    30.4
+   ],
+   [
+    "MUDA",
+    51.2
+   ],
+   [
+    "DAJN",
+    65.5
+   ],
+   [
+    "DAS1",
+    85.5
+   ],
+   [
+    "DANL",
+    49.5
+   ],
+   [
+    "BIMO",
+    92.1
+   ],
+   [
+    "LANY",
+    107.3
+   ]
+  ],
+  "top_all": [
+   "SOUB",
+   "HENC",
+   "MUDA",
+   "DAJN",
+   "DAS1",
+   "DANL",
+   "BIMO",
+   "LANY",
+   "LANB",
+   "TMAL",
+   "LAOL",
+   "TTSH",
+   "TTUN",
+   "JLUT",
+   "PEIN",
+   "S104",
+   "LIU2",
+   "LIUC",
+   "SINL",
+   "LONT",
+   "CLO1",
+   "ERPN",
+   "S105",
+   "DULI",
+   "NJOU"
+  ],
+  "nearest_used_km": 336.3397005729107
+ },
+ {
+  "name": "20101025T14:42:22_MW_7.8",
+  "year": 2010,
+  "D_paper_set": 3.4095696637187694e-06,
+  "D_all_ngl": 9.166604092546896e-05,
+  "top_missing": [
+   [
+    "BSAT",
+    51.3
+   ],
+   [
+    "PRKB",
+    68.2
+   ],
+   [
+    "SEBL",
+    171.2
+   ],
+   [
+    "MLBU",
+    205.9
+   ],
+   [
+    "SIOB",
+    151.5
+   ],
+   [
+    "TAR5",
+    147.5
+   ],
+   [
+    "MEG1",
+    120.5
+   ],
+   [
+    "PMGT",
+    120.6
+   ]
+  ],
+  "top_all": [
+   "BSAT",
+   "PRKB",
+   "SLBU",
+   "SMGY",
+   "MKMK",
+   "LNNG",
+   "KTET",
+   "SEBL",
+   "MLBU",
+   "SIOB",
+   "TRTK",
+   "TAR5",
+   "MEG1",
+   "PMGT",
+   "LAIS",
+   "TLOK",
+   "PPNJ",
+   "S1PO",
+   "PKRT",
+   "PSKI",
+   "CPDG",
+   "IPA0",
+   "CBKL",
+   "PAR5",
+   "SCCN"
+  ],
+  "nearest_used_km": 80.83813532164041
+ },
+ {
+  "name": "20140310T05:18:13_MW_7.0",
+  "year": 2014,
+  "D_paper_set": 0.00018194699589835803,
+  "D_all_ngl": 0.0002661422994766521,
+  "top_missing": [
+   [
+    "CAEU",
+    84.0
+   ],
+   [
+    "BCUT",
+    88.5
+   ],
+   [
+    "CME5",
+    75.7
+   ],
+   [
+    "CME6",
+    75.7
+   ]
+  ],
+  "top_all": [
+   "P162",
+   "P161",
+   "CAEU",
+   "BCUT",
+   "P159",
+   "P058",
+   "P160",
+   "CME5",
+   "CME6",
+   "P169",
+   "TRND",
+   "P168",
+   "P170",
+   "P158",
+   "P167",
+   "P166",
+   "P326",
+   "P325",
+   "P327",
+   "P793",
+   "P157",
+   "P163",
+   "P165",
+   "P331",
+   "P343"
+  ],
+  "nearest_used_km": 77.08645004320674
+ },
+ {
+  "name": "20161113T11:02:56_MW_7.9",
+  "year": 2016,
+  "D_paper_set": 0.0005254822080311088,
+  "D_all_ngl": 0.0006082588088452882,
+  "top_missing": [
+   [
+    "KAIK",
+    52.4
+   ],
+   [
+    "MUL1",
+    80.8
+   ],
+   [
+    "LOOK",
+    88.0
+   ],
+   [
+    "CLRR",
+    90.8
+   ],
+   [
+    "LRR1",
+    90.8
+   ],
+   [
+    "GDS1",
+    100.5
+   ],
+   [
+    "LOK1",
+    116.1
+   ],
+   [
+    "GLOK",
+    116.4
+   ]
+  ],
+  "top_all": [
+   "MRBL",
+   "HANM",
+   "LKTA",
+   "KAIK",
+   "MUL1",
+   "LOOK",
+   "CLRR",
+   "LRR1",
+   "GDS1",
+   "LOK1",
+   "GLOK",
+   "TEN2",
+   "TENN",
+   "HOKI",
+   "WRA1",
+   "WRAU",
+   "IFMA",
+   "DBHI",
+   "MRL2",
+   "MRL1",
+   "RCHD",
+   "WEST",
+   "WITH",
+   "SEDD",
+   "CMBL"
+  ],
+  "nearest_used_km": 24.270942601532813
+ },
+ {
+  "name": "20201019T20:54:38_MW_7.6",
+  "year": 2020,
+  "D_paper_set": 4.1779156554375266e-05,
+  "D_all_ngl": 0.00012204119486401771,
+  "top_missing": [
+   [
+    "LKON",
+    48.3
+   ],
+   [
+    "BKON",
+    62.1
+   ],
+   [
+    "NGNE",
+    75.1
+   ],
+   [
+    "KUPR",
+    110.1
+   ],
+   [
+    "NGSW",
+    49.1
+   ],
+   [
+    "ANDC",
+    85.5
+   ],
+   [
+    "AGHI",
+    251.3
+   ],
+   [
+    "CHWT",
+    245.5
+   ]
+  ],
+  "top_all": [
+   "LKON",
+   "AC12",
+   "BKON",
+   "NGNE",
+   "KUPR",
+   "NGSW",
+   "AC21",
+   "AC28",
+   "ANDC",
+   "AB13",
+   "AB07",
+   "AC25",
+   "AGHI",
+   "CHWT",
+   "SUTW",
+   "ANVM",
+   "ANNQ",
+   "AC40",
+   "CDB8",
+   "BAY6",
+   "BAY5",
+   "CDB7",
+   "UGAI",
+   "AC41",
+   "AC52"
+  ],
+  "nearest_used_km": 25.566545359186748
+ },
+ {
+  "name": "20100406T22:15:01_MW_7.7",
+  "year": 2010,
+  "D_paper_set": 3.151792019692294e-08,
+  "D_all_ngl": 5.2754727265339866e-05,
+  "top_missing": [
+   [
+    "PBLI",
+    40.3
+   ],
+   [
+    "BAB1",
+    51.3
+   ],
+   [
+    "RNDG",
+    95.1
+   ],
+   [
+    "BSIM",
+    80.5
+   ],
+   [
+    "SDKL",
+    135.1
+   ],
+   [
+    "BNON",
+    101.1
+   ],
+   [
+    "MREK",
+    177.8
+   ],
+   [
+    "SAMP",
+    230.7
+   ]
+  ],
+  "top_all": [
+   "PBLI",
+   "BAB1",
+   "RNDG",
+   "BSIM",
+   "SDKL",
+   "BNON",
+   "MREK",
+   "SAMP",
+   "LEWK",
+   "LHW2",
+   "LHWA",
+   "NIAS",
+   "LHMI",
+   "MEUL",
+   "HNKO",
+   "USMP",
+   "EUSM",
+   "BIT2",
+   "BITI",
+   "BTHL",
+   "TDAL",
+   "PSMK",
+   "TKLB",
+   "DOP1",
+   "ANMG"
+  ],
+  "nearest_used_km": 151.01735970219076
+ },
+ {
+  "name": "20090715T09:22:29_MW_7.7",
+  "year": 2009,
+  "D_paper_set": 1.9801413821916254e-06,
+  "D_all_ngl": 4.704539998870753e-05,
+  "top_missing": [
+   [
+    "PYGR",
+    46.1
+   ],
+   [
+    "RLTN",
+    12.7
+   ],
+   [
+    "SCTY",
+    62.9
+   ],
+   [
+    "BLUF",
+    161.9
+   ],
+   [
+    "SSFT",
+    165.0
+   ],
+   [
+    "SUTT",
+    278.3
+   ],
+   [
+    "LDRZ",
+    256.8
+   ],
+   [
+    "OUS3",
+    306.4
+   ]
+  ],
+  "top_all": [
+   "PYGR",
+   "RLTN",
+   "SCTY",
+   "MAVL",
+   "BLUF",
+   "SSFT",
+   "LEXA",
+   "SUTT",
+   "LDRZ",
+   "OUS3",
+   "OUSD",
+   "OUS2",
+   "DUND",
+   "DUNT",
+   "WAIM",
+   "HAAS",
+   "MTC1",
+   "MTJO",
+   "BNET",
+   "MKTR",
+   "JTGT",
+   "HORN",
+   "NETT",
+   "MCKE",
+   "MAKA"
+  ],
+  "nearest_used_km": 128.95310481787465
+ },
+ {
+  "name": "20110309T02:45:20_MW_7.3",
+  "year": 2011,
+  "D_paper_set": 3.714381703058184e-05,
+  "D_all_ngl": 7.612999783412716e-05,
+  "top_missing": [
+   [
+    "G205",
+    114.2
+   ],
+   [
+    "S057",
+    114.1
+   ],
+   [
+    "S066",
+    118.3
+   ],
+   [
+    "X071",
+    113.8
+   ],
+   [
+    "S056",
+    118.8
+   ],
+   [
+    "S055",
+    123.3
+   ],
+   [
+    "S065",
+    118.1
+   ],
+   [
+    "J036",
+    121.8
+   ]
+  ],
+  "top_all": [
+   "G205",
+   "J171",
+   "S057",
+   "S066",
+   "X071",
+   "S056",
+   "J172",
+   "S055",
+   "S065",
+   "J175",
+   "J036",
+   "J550",
+   "S058",
+   "S054",
+   "J170",
+   "J914",
+   "J546",
+   "J918",
+   "J911",
+   "G145",
+   "J545",
+   "J549",
+   "J916",
+   "J176",
+   "J167"
+  ],
+  "nearest_used_km": 115.41217708917563
+ },
+ {
+  "name": "20200818T22:29:24_MW_7.0",
+  "year": 2020,
+  "D_paper_set": 2.489135419234731e-07,
+  "D_all_ngl": 3.617290907424878e-05,
+  "top_missing": [
+   [
+    "PMGT",
+    31.7
+   ],
+   [
+    "MEG1",
+    31.8
+   ],
+   [
+    "SEBL",
+    116.3
+   ],
+   [
+    "LAIS",
+    115.8
+   ],
+   [
+    "CBKL",
+    122.5
+   ],
+   [
+    "MLBU",
+    270.6
+   ],
+   [
+    "MNNA",
+    184.9
+   ],
+   [
+    "PRKB",
+    166.6
+   ]
+  ],
+  "top_all": [
+   "PMGT",
+   "MEG1",
+   "SEBL",
+   "LAIS",
+   "CBKL",
+   "MKMK",
+   "LNNG",
+   "MLBU",
+   "MNNA",
+   "PRKB",
+   "JMBI",
+   "TRTK",
+   "TLOK",
+   "BSAT",
+   "PAL8",
+   "SMGY",
+   "PSKI",
+   "CPDG",
+   "IPA0",
+   "PAR5",
+   "PANJ",
+   "SCCN",
+   "GANO",
+   "MLKN",
+   "CPA1"
+  ],
+  "nearest_used_km": 185.80833294124554
+ },
+ {
+  "name": "20160416T23:58:36_MW_7.8",
+  "year": 2016,
+  "D_paper_set": 8.291362261725826e-07,
+  "D_all_ngl": 3.668314838606268e-05,
+  "top_missing": [
+   [
+    "LCEC",
+    73.6
+   ],
+   [
+    "PBLR",
+    87.6
+   ],
+   [
+    "SDEC",
+    99.4
+   ],
+   [
+    "APEC",
+    153.1
+   ],
+   [
+    "PLHA",
+    162.9
+   ],
+   [
+    "GGPA",
+    160.4
+   ],
+   [
+    "QUI3",
+    171.8
+   ],
+   [
+    "QUI4",
+    171.8
+   ]
+  ],
+  "top_all": [
+   "LCEC",
+   "PBLR",
+   "SDEC",
+   "APEC",
+   "PLHA",
+   "GGPA",
+   "QUI3",
+   "QUI4",
+   "QUI2",
+   "S061",
+   "PPEC",
+   "QUEM",
+   "ESMR",
+   "LIEC",
+   "IBEC",
+   "SALF",
+   "SNLR",
+   "CYRF",
+   "SHEC",
+   "CONE",
+   "ASEC",
+   "VCES",
+   "COEC",
+   "VORI",
+   "TUMC"
+  ],
+  "nearest_used_km": 65.26244052203397
+ },
+ {
+  "name": "20150916T22:54:32_MW_8.3",
+  "year": 2015,
+  "D_paper_set": 0.0003878601125360463,
+  "D_all_ngl": 0.0004208214224185656,
+  "top_missing": [
+   [
+    "CMB2",
+    76.0
+   ],
+   [
+    "SLM1",
+    84.3
+   ],
+   [
+    "RDLP",
+    190.0
+   ],
+   [
+    "CSPS",
+    197.6
+   ],
+   [
+    "CGSJ",
+    215.2
+   ],
+   [
+    "LLEO",
+    226.7
+   ]
+  ],
+  "top_all": [
+   "CNBA",
+   "SLMC",
+   "CMB2",
+   "CMBA",
+   "SLM1",
+   "PEDR",
+   "LVI1",
+   "RDLP",
+   "CSPS",
+   "CGSJ",
+   "CER1",
+   "CSLO",
+   "LLEO",
+   "BN17",
+   "OVLL",
+   "TOCA",
+   "RDCM",
+   "POR2",
+   "LNDS",
+   "OAFA",
+   "UNSJ",
+   "CSJ1",
+   "VLDR",
+   "EMAT",
+   "GRLS"
+  ],
+  "nearest_used_km": 28.23774936527085
+ },
+ {
+  "name": "20200722T06:12:44_MW_7.8",
+  "year": 2020,
+  "D_paper_set": 1.3596933711445058e-05,
+  "D_all_ngl": 3.628926647427296e-05,
+  "top_missing": [
+   [
+    "KUPR",
+    90.1
+   ],
+   [
+    "BKON",
+    62.7
+   ],
+   [
+    "NGNE",
+    85.6
+   ],
+   [
+    "ANDC",
+    98.8
+   ],
+   [
+    "LKON",
+    52.2
+   ],
+   [
+    "ANVM",
+    203.5
+   ],
+   [
+    "ANNQ",
+    209.2
+   ],
+   [
+    "SUTW",
+    191.4
+   ]
+  ],
+  "top_all": [
+   "KUPR",
+   "AC21",
+   "BKON",
+   "NGNE",
+   "ANDC",
+   "AB13",
+   "AC41",
+   "AB07",
+   "AC28",
+   "LKON",
+   "AC12",
+   "AC40",
+   "ANVM",
+   "ANNQ",
+   "SUTW",
+   "NGSW",
+   "AC52",
+   "UGAI",
+   "AGHI",
+   "AC25",
+   "CDB7",
+   "CDB8",
+   "BAY6",
+   "BAY5",
+   "AB12"
+  ],
+  "nearest_used_km": 68.83050621329578
+ },
+ {
+  "name": "20170919T18:14:38_MW_7.1",
+  "year": 2017,
+  "D_paper_set": 6.191782683364685e-06,
+  "D_all_ngl": 2.6986031235802216e-05,
+  "top_missing": [
+   [
+    "UCOC",
+    61.4
+   ],
+   [
+    "POSW",
+    54.1
+   ],
+   [
+    "YAIG",
+    70.1
+   ],
+   [
+    "POPN",
+    58.5
+   ],
+   [
+    "POP1",
+    59.3
+   ],
+   [
+    "MRCU",
+    84.5
+   ],
+   [
+    "TLIG",
+    110.1
+   ],
+   [
+    "PUPB",
+    58.6
+   ]
+  ],
+  "top_all": [
+   "UCOC",
+   "POSW",
+   "YAIG",
+   "TNAT",
+   "POPN",
+   "POP1",
+   "MRCU",
+   "TLIG",
+   "UTON",
+   "PUPB",
+   "TNAL",
+   "MXAJ",
+   "ICEP",
+   "HGCS",
+   "TNMQ",
+   "DOAR",
+   "CPDP",
+   "UFXN",
+   "ITLA",
+   "IHID",
+   "ACAP",
+   "HGPA",
+   "IHGO",
+   "UTUL",
+   "ACYA"
+  ],
+  "nearest_used_km": 56.750024557859376
+ },
+ {
+  "name": "20130830T16:25:02_MW_7.0",
+  "year": 2013,
+  "D_paper_set": 1.6808019963865997e-07,
+  "D_all_ngl": 2.074542525483351e-05,
+  "top_missing": [
+   [
+    "GSTR",
+    84.2
+   ],
+   [
+    "GSSC",
+    89.8
+   ],
+   [
+    "AB21",
+    105.2
+   ],
+   [
+    "TASE",
+    196.3
+   ],
+   [
+    "AC66",
+    379.2
+   ],
+   [
+    "CLSF",
+    387.6
+   ],
+   [
+    "CLCO",
+    400.4
+   ],
+   [
+    "CLNE",
+    389.7
+   ]
+  ],
+  "top_all": [
+   "GSTR",
+   "GSSC",
+   "AB21",
+   "AB01",
+   "TASE",
+   "AC66",
+   "CLSF",
+   "CLCO",
+   "CLNE",
+   "AB02"
+  ],
+  "nearest_used_km": 102.69186247145309
+ },
+ {
+  "name": "20050615T02:50:54_MW_7.2",
+  "year": 2005,
+  "D_paper_set": 2.166954180538227e-06,
+  "D_all_ngl": 1.8161829389767163e-05,
+  "top_missing": [
+   [
+    "P316",
+    158.3
+   ],
+   [
+    "P058",
+    163.7
+   ],
+   [
+    "P325",
+    173.6
+   ],
+   [
+    "CAEU",
+    161.4
+   ],
+   [
+    "BCUT",
+    164.8
+   ],
+   [
+    "CACC",
+    155.5
+   ],
+   [
+    "P162",
+    158.4
+   ],
+   [
+    "PTSG",
+    151.3
+   ]
+  ],
+  "top_all": [
+   "TRND",
+   "P316",
+   "P058",
+   "P325",
+   "CAEU",
+   "BCUT",
+   "CACC",
+   "P162",
+   "PTSG",
+   "CACY",
+   "P170",
+   "P169",
+   "P161",
+   "P168",
+   "P786",
+   "P160",
+   "P159",
+   "P167",
+   "CME5",
+   "CME6",
+   "P343",
+   "P326",
+   "P155",
+   "P158",
+   "P331"
+  ],
+  "nearest_used_km": 152.85673585495752
+ },
+ {
+  "name": "20121107T16:35:46_MW_7.3",
+  "year": 2012,
+  "D_paper_set": 1.1146552240429311e-07,
+  "D_all_ngl": 1.4854368285483106e-05,
+  "top_missing": [
+   [
+    "COA2",
+    82.2
+   ],
+   [
+    "COTZ",
+    95.2
+   ],
+   [
+    "HUEH",
+    155.4
+   ],
+   [
+    "PVOE",
+    139.4
+   ],
+   [
+    "GUAT",
+    159.8
+   ],
+   [
+    "CHQG",
+    194.5
+   ],
+   [
+    "PVSU",
+    141.5
+   ],
+   [
+    "BARI",
+    212.5
+   ]
+  ],
+  "top_all": [
+   "COA2",
+   "COTZ",
+   "HUEH",
+   "PVOE",
+   "GUAT",
+   "CHQG",
+   "PVSU",
+   "BARI",
+   "MTP1",
+   "CHIS",
+   "PTCH",
+   "TAXI",
+   "TIN2",
+   "CN25",
+   "SAYA",
+   "CATR",
+   "ZACA",
+   "POPT",
+   "NAR1",
+   "ELEN",
+   "MRLS",
+   "TIKA",
+   "CN23",
+   "SNJE",
+   "ITUX"
+  ],
+  "nearest_used_km": 150.04471776987026
+ },
+ {
+  "name": "20100509T05:59:41_MW_7.2",
+  "year": 2010,
+  "D_paper_set": 6.654612178485536e-07,
+  "D_all_ngl": 1.5164602453283797e-05,
+  "top_missing": [
+   [
+    "MEUL",
+    43.8
+   ],
+   [
+    "LHMI",
+    193.9
+   ],
+   [
+    "BNON",
+    137.4
+   ],
+   [
+    "TDMR",
+    216.4
+   ],
+   [
+    "CSAB",
+    250.8
+   ],
+   [
+    "SAMP",
+    299.4
+   ],
+   [
+    "BAB1",
+    195.5
+   ],
+   [
+    "MREK",
+    292.7
+   ]
+  ],
+  "top_all": [
+   "MEUL",
+   "LEWK",
+   "LHMI",
+   "BNON",
+   "BSIM",
+   "UMLH",
+   "TDMR",
+   "CSAB",
+   "SAMP",
+   "BAB1",
+   "MREK",
+   "PBLI",
+   "SDKL",
+   "LHWA",
+   "LHW2",
+   "NIAS",
+   "HNKO",
+   "RNDG",
+   "BIT2",
+   "BITI",
+   "BTHL",
+   "TDAL",
+   "PSMK",
+   "PTLO"
+  ],
+  "nearest_used_km": 94.96754908864904
+ },
+ {
+  "name": "20180114T09:18:45_MW_7.1",
+  "year": 2018,
+  "D_paper_set": 3.176165839868209e-17,
+  "D_all_ngl": 9.299898176458388e-06,
+  "top_missing": [
+   [
+    "SJUA",
+    68.2
+   ],
+   [
+    "GLRV",
+    126.3
+   ],
+   [
+    "LAYA",
+    295.6
+   ],
+   [
+    "LAY1",
+    296.0
+   ],
+   [
+    "NZCA",
+    104.9
+   ],
+   [
+    "LCUZ",
+    387.2
+   ],
+   [
+    "ATIC",
+    119.8
+   ],
+   [
+    "LHYO",
+    419.4
+   ]
+  ],
+  "top_all": [
+   "SJUA",
+   "GLRV",
+   "LAYA",
+   "LAY1",
+   "NZCA",
+   "LCUZ",
+   "ATIC",
+   "LHYO",
+   "AREG",
+   "AREQ",
+   "AREV",
+   "CHRA",
+   "CRBR",
+   "LJI_",
+   "TQPL",
+   "CAL3",
+   "PTCL"
+  ],
+  "nearest_used_km": 352.2221698275046
+ },
+ {
+  "name": "20141014T03:51:34_MW_7.2",
+  "year": 2014,
+  "D_paper_set": 1.315772322756242e-06,
+  "D_all_ngl": 1.0102206610333704e-05,
+  "top_missing": [
+   [
+    "CGUI",
+    79.0
+   ],
+   [
+    "VMIG",
+    98.8
+   ],
+   [
+    "SCW2",
+    121.0
+   ],
+   [
+    "SLOR",
+    124.4
+   ],
+   [
+    "LEME",
+    132.1
+   ],
+   [
+    "SALN",
+    137.8
+   ],
+   [
+    "QUEN",
+    138.0
+   ],
+   [
+    "TECF",
+    139.6
+   ]
+  ],
+  "top_all": [
+   "CGUI",
+   "VMIG",
+   "SCW2",
+   "CN22",
+   "CN21",
+   "SLOR",
+   "LEME",
+   "SALN",
+   "QUEN",
+   "TECF",
+   "TELN",
+   "HERH",
+   "HOYN",
+   "JCFI",
+   "POLS",
+   "AIES",
+   "KIOS",
+   "CNG2",
+   "ELMA",
+   "SSIA",
+   "MOM0",
+   "MOMI",
+   "SSSV",
+   "CNR1",
+   "NKRG"
+  ],
+  "nearest_used_km": 118.03161406447371
+ },
+ {
+  "name": "20090902T07:55:01_MW_7.1",
+  "year": 2009,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 7.40654914067756e-06,
+  "top_missing": [
+   [
+    "PAN5",
+    132.4
+   ],
+   [
+    "CUJG",
+    108.1
+   ],
+   [
+    "CTVI",
+    106.7
+   ],
+   [
+    "CPTN",
+    133.8
+   ],
+   [
+    "CLCP",
+    189.3
+   ],
+   [
+    "CSGT",
+    72.8
+   ],
+   [
+    "TJLS",
+    231.9
+   ],
+   [
+    "CPMK",
+    45.2
+   ]
+  ],
+  "top_all": [
+   "PAN5",
+   "CUJG",
+   "CTVI",
+   "CPTN",
+   "CLCP",
+   "CSGT",
+   "TJLS",
+   "CPMK",
+   "CLDO",
+   "CPSR",
+   "JOGS",
+   "JOG2",
+   "JOGJ",
+   "CSBK",
+   "BAKO",
+   "LAB9",
+   "BAK2",
+   "CIBG",
+   "CLGI",
+   "SADE",
+   "CTCN",
+   "ITB1",
+   "PTBN",
+   "CLBG",
+   "TJKG"
+  ],
+  "nearest_used_km": 345.5998853941821
+ },
+ {
+  "name": "20200128T19:10:24_MW_7.8",
+  "year": 2020,
+  "D_paper_set": 6.634652256273036e-06,
+  "D_all_ngl": 1.3557015018735895e-05,
+  "top_missing": [
+   [
+    "CBSB",
+    117.5
+   ],
+   [
+    "PRML",
+    260.3
+   ],
+   [
+    "PRCG",
+    260.3
+   ],
+   [
+    "JAMA",
+    265.3
+   ],
+   [
+    "CN10",
+    368.8
+   ],
+   [
+    "GCGT",
+    275.6
+   ],
+   [
+    "CN11",
+    285.7
+   ],
+   [
+    "SCUB",
+    320.2
+   ]
+  ],
+  "top_all": [
+   "CBMD",
+   "CBSB",
+   "LCSB",
+   "CN16",
+   "PRML",
+   "PRCG",
+   "CN12",
+   "JAMA",
+   "GCFS",
+   "CN10",
+   "GCEA",
+   "GCGT",
+   "CN11",
+   "SCUB"
+  ],
+  "nearest_used_km": 110.83121934344092
+ },
+ {
+  "name": "20090528T08:24:46_MW_7.4",
+  "year": 2009,
+  "D_paper_set": 4.5870104269114074e-05,
+  "D_all_ngl": 5.2262179662805116e-05,
+  "top_missing": [
+   [
+    "CN23",
+    278.4
+   ],
+   [
+    "TEGU",
+    311.9
+   ],
+   [
+    "TEG2",
+    312.0
+   ],
+   [
+    "TIKA",
+    364.9
+   ],
+   [
+    "SLOR",
+    390.1
+   ],
+   [
+    "CN21",
+    392.0
+   ],
+   [
+    "CN18",
+    253.4
+   ],
+   [
+    "ELEN",
+    388.8
+   ]
+  ],
+  "top_all": [
+   "ROA0",
+   "CN23",
+   "TEGU",
+   "TEG2",
+   "CHET",
+   "TIKA",
+   "SLOR",
+   "CN21",
+   "CN18",
+   "ELEN",
+   "POPT",
+   "CGUI",
+   "ESTI",
+   "VMIG",
+   "SCW2",
+   "JCFI",
+   "POLS",
+   "SALN",
+   "HERH",
+   "TELN",
+   "TECF",
+   "HOYN",
+   "QUEN",
+   "CNG2",
+   "SAYA"
+  ],
+  "nearest_used_km": 56.27765322269902
+ },
+ {
+  "name": "20151207T07:50:05_MW_7.4",
+  "year": 2015,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 3.9863863145692415e-06,
+  "top_missing": [
+   [
+    "MANM",
+    121.8
+   ],
+   [
+    "XJBL",
+    197.0
+   ],
+   [
+    "TASM",
+    220.4
+   ],
+   [
+    "OSHK",
+    257.9
+   ],
+   [
+    "OSH_",
+    261.3
+   ],
+   [
+    "GARM",
+    231.6
+   ],
+   [
+    "UZGE",
+    286.6
+   ],
+   [
+    "JALA",
+    303.0
+   ]
+  ],
+  "top_all": [
+   "MANM",
+   "XJBL",
+   "TASM",
+   "OSHK",
+   "OSH_",
+   "GARM",
+   "UZGE",
+   "JALA",
+   "XJWU",
+   "ARSL",
+   "TKUM",
+   "BATK",
+   "ALAB",
+   "SHTZ",
+   "XJYC",
+   "KAZA",
+   "KURA",
+   "TALA",
+   "FANA",
+   "TASH"
+  ],
+  "nearest_used_km": 366.64608246027353
+ },
+ {
+  "name": "20110820T16:55:02_MW_7.0",
+  "year": 2011,
+  "D_paper_set": 1.2717888634788883e-06,
+  "D_all_ngl": 4.872830855326741e-06,
+  "top_missing": [
+   [
+    "PVVU",
+    72.4
+   ],
+   [
+    "VILA",
+    72.7
+   ],
+   [
+    "PTVL",
+    70.4
+   ],
+   [
+    "IAAI",
+    296.4
+   ],
+   [
+    "HGHN",
+    423.4
+   ],
+   [
+    "PDMA",
+    409.2
+   ],
+   [
+    "HLOB",
+    417.5
+   ],
+   [
+    "POUE",
+    479.5
+   ]
+  ],
+  "top_all": [
+   "PVVU",
+   "VILA",
+   "PTVL",
+   "VANU",
+   "IAAI",
+   "HGHN",
+   "PDMA",
+   "PDME",
+   "PEBO",
+   "HLOB",
+   "HLOU",
+   "KOUC",
+   "POUE",
+   "POUM",
+   "PMBT",
+   "UACO",
+   "LPIL",
+   "LPI1",
+   "LCAP",
+   "THIO",
+   "LFOA",
+   "TTTA",
+   "NBTG",
+   "NRMG",
+   "NRMD"
+  ],
+  "nearest_used_km": 70.95807388448358
+ },
+ {
+  "name": "20161225T14:22:27_MW_7.6",
+  "year": 2016,
+  "D_paper_set": 2.061906986773903e-05,
+  "D_all_ngl": 2.416776353392422e-05,
+  "top_missing": [
+   [
+    "MELK",
+    56.7
+   ],
+   [
+    "GUAF",
+    73.7
+   ],
+   [
+    "ESQU",
+    219.1
+   ],
+   [
+    "TPYU",
+    153.2
+   ],
+   [
+    "BOLS",
+    253.9
+   ],
+   [
+    "SNJV",
+    245.0
+   ],
+   [
+    "LNCM",
+    134.9
+   ],
+   [
+    "BCHE",
+    332.2
+   ]
+  ],
+  "top_all": [
+   "QLLN",
+   "RMBA",
+   "FUTF",
+   "MELK",
+   "GUAF",
+   "ESQU",
+   "TPYU",
+   "BOLS",
+   "SNJV",
+   "LNCM",
+   "BCHE",
+   "BCH1",
+   "ALT1",
+   "PMO1",
+   "BN10",
+   "BN20",
+   "PTR2",
+   "COYQ",
+   "BN11",
+   "SARM",
+   "AYSE",
+   "PAJA",
+   "BBAF",
+   "SMAN",
+   "CURR"
+  ],
+  "nearest_used_km": 39.435534867610926
+ },
+ {
+  "name": "20130105T08:58:19_MW_7.5",
+  "year": 2013,
+  "D_paper_set": 1.348651164977807e-05,
+  "D_all_ngl": 1.698482238978362e-05,
+  "top_missing": [
+   [
+    "AB53",
+    172.7
+   ],
+   [
+    "LANI",
+    170.1
+   ],
+   [
+    "AKSI",
+    188.9
+   ],
+   [
+    "BCPT",
+    301.7
+   ],
+   [
+    "PCLB",
+    231.7
+   ]
+  ],
+  "top_all": [
+   "AB48",
+   "AB49",
+   "LEV5",
+   "LEV6",
+   "AB53",
+   "AIS5",
+   "AIS6",
+   "AB51",
+   "LANI",
+   "AKSI",
+   "BIS5",
+   "BIS6",
+   "BCPR",
+   "BCPT",
+   "PCLB",
+   "EDEC",
+   "EDCR",
+   "EDSO",
+   "EDNW",
+   "GRNB",
+   "BNAB",
+   "JNU1",
+   "AB50",
+   "BCTE",
+   "SDPT"
+  ],
+  "nearest_used_km": 94.63373981228347
+ },
+ {
+  "name": "20140418T14:27:24_MW_7.2",
+  "year": 2014,
+  "D_paper_set": 3.1789191034267108e-06,
+  "D_all_ngl": 6.028272096176478e-06,
+  "top_missing": [
+   [
+    "IGUA",
+    190.8
+   ],
+   [
+    "MXTO",
+    254.1
+   ],
+   [
+    "UNTO",
+    258.3
+   ],
+   [
+    "CAYA",
+    84.3
+   ],
+   [
+    "MRCU",
+    251.4
+   ],
+   [
+    "YAIG",
+    259.0
+   ],
+   [
+    "UJAL",
+    281.7
+   ],
+   [
+    "FDMC",
+    283.7
+   ]
+  ],
+  "top_all": [
+   "ZIHU",
+   "IGUA",
+   "TOL2",
+   "MXTO",
+   "UNTO",
+   "CAYA",
+   "MRCU",
+   "YAIG",
+   "UJAL",
+   "FDMC",
+   "MXAT",
+   "UNIP",
+   "UTIC",
+   "LPIG",
+   "SSNX",
+   "IGCU",
+   "TNGF",
+   "UIGF",
+   "UCOC",
+   "MXAS",
+   "UTAC",
+   "TNMO",
+   "ICMX",
+   "MXMX",
+   "UTUL"
+  ],
+  "nearest_used_km": 57.25013211825909
+ },
+ {
+  "name": "20121207T08:18:23_MW_7.2",
+  "year": 2012,
+  "D_paper_set": 2.9439318308447226e-06,
+  "D_all_ngl": 5.0188642652589835e-06,
+  "top_missing": [
+   [
+    "S054",
+    220.3
+   ],
+   [
+    "X071",
+    218.6
+   ],
+   [
+    "S058",
+    226.1
+   ],
+   [
+    "S057",
+    221.8
+   ],
+   [
+    "S056",
+    228.5
+   ],
+   [
+    "J549",
+    246.5
+   ],
+   [
+    "G106",
+    262.3
+   ],
+   [
+    "S059",
+    256.6
+   ]
+  ],
+  "top_all": [
+   "J550",
+   "S054",
+   "X071",
+   "S058",
+   "S057",
+   "J036",
+   "S056",
+   "J918",
+   "J549",
+   "J175",
+   "G106",
+   "S059",
+   "S070",
+   "J558",
+   "J203",
+   "J038",
+   "J919",
+   "G234",
+   "S055",
+   "J176",
+   "G185",
+   "J037",
+   "R013",
+   "J179",
+   "J914"
+  ],
+  "nearest_used_km": 219.06491432361733
+ },
+ {
+  "name": "20180110T02:51:33_MW_7.4",
+  "year": 2018,
+  "D_paper_set": 9.056344679542738e-06,
+  "D_all_ngl": 1.0651592633784105e-05,
+  "top_missing": [
+   [
+    "GCGT",
+    302.5
+   ],
+   [
+    "GCFS",
+    319.6
+   ],
+   [
+    "ROA0",
+    345.1
+   ],
+   [
+    "CBSB",
+    460.8
+   ],
+   [
+    "CN29",
+    382.2
+   ]
+  ],
+  "top_all": [
+   "CN18",
+   "GCGT",
+   "GCEA",
+   "GCFS",
+   "ROA0",
+   "LCSB",
+   "CBSB",
+   "CN29",
+   "CBMD"
+  ],
+  "nearest_used_km": 45.783697428549274
+ },
+ {
+  "name": "20101225T13:16:37_MW_7.3",
+  "year": 2010,
+  "D_paper_set": 1.1123431379258386e-07,
+  "D_all_ngl": 1.6607412736462503e-06,
+  "top_missing": [
+   [
+    "IAAI",
+    174.2
+   ],
+   [
+    "LPIL",
+    153.2
+   ],
+   [
+    "LPI1",
+    153.2
+   ],
+   [
+    "THIO",
+    278.6
+   ],
+   [
+    "HLOB",
+    298.8
+   ],
+   [
+    "PDMA",
+    303.9
+   ],
+   [
+    "PDME",
+    303.9
+   ],
+   [
+    "LCAP",
+    333.2
+   ]
+  ],
+  "top_all": [
+   "IAAI",
+   "LPIL",
+   "LPI1",
+   "THIO",
+   "HLOB",
+   "HLOU",
+   "PDMA",
+   "PDME",
+   "LFOA",
+   "HGHN",
+   "LCAP",
+   "PMBT",
+   "TTTA",
+   "PEBO",
+   "UACO",
+   "NRMG",
+   "NRMD",
+   "NBTG",
+   "NMEA",
+   "NOUM",
+   "YATE",
+   "KOUC",
+   "PTVL",
+   "VANU",
+   "PVVU"
+  ],
+  "nearest_used_km": 220.87341392285262
+ },
+ {
+  "name": "20120827T04:37:19_MW_7.4",
+  "year": 2012,
+  "D_paper_set": 1.3545265389571667e-06,
+  "D_all_ngl": 2.769584929984075e-06,
+  "top_missing": [
+   [
+    "CGUI",
+    145.6
+   ],
+   [
+    "CN21",
+    188.8
+   ],
+   [
+    "SLOR",
+    189.9
+   ],
+   [
+    "SSSV",
+    185.7
+   ],
+   [
+    "CNR1",
+    186.4
+   ],
+   [
+    "SCW2",
+    181.3
+   ],
+   [
+    "TEGU",
+    263.7
+   ],
+   [
+    "CN22",
+    170.1
+   ]
+  ],
+  "top_all": [
+   "VMIG",
+   "CGUI",
+   "AIES",
+   "CN21",
+   "SLOR",
+   "SSIA",
+   "SSSV",
+   "CNR1",
+   "SCW2",
+   "TEG2",
+   "TEGU",
+   "CN22",
+   "JCFI",
+   "SALN",
+   "QUEN",
+   "POLS",
+   "TECF",
+   "TELN",
+   "HERH",
+   "HOYN",
+   "LEME",
+   "SNJE",
+   "CNG2",
+   "KIOS",
+   "ESTI"
+  ],
+  "nearest_used_km": 143.1729502624067
+ },
+ {
+  "name": "20090929T17:48:10_MW_8.1",
+  "year": 2009,
+  "D_paper_set": 5.053567381095687e-08,
+  "D_all_ngl": 1.2431175184077945e-06,
+  "top_missing": [
+   [
+    "AOBS",
+    189.4
+   ],
+   [
+    "FALE",
+    184.7
+   ],
+   [
+    "WSAM",
+    184.7
+   ],
+   [
+    "TAU1",
+    311.2
+   ],
+   [
+    "TAU2",
+    320.7
+   ],
+   [
+    "VAVS",
+    404.4
+   ],
+   [
+    "NIUC",
+    459.1
+   ],
+   [
+    "NUE1",
+    460.7
+   ]
+  ],
+  "top_all": [
+   "ASPA",
+   "SAMO",
+   "AOBS",
+   "FALE",
+   "WSAM",
+   "TAU1",
+   "TAU2",
+   "VAVS",
+   "NIUC",
+   "NUE1",
+   "NIUM",
+   "NIUT"
+  ],
+  "nearest_used_km": 186.54708158721465
+ },
+ {
+  "name": "20080409T12:46:12_MW_7.2",
+  "year": 2008,
+  "D_paper_set": 5.917394237751493e-10,
+  "D_all_ngl": 7.131679282395548e-07,
+  "top_missing": [
+   [
+    "LPI1",
+    193.8
+   ],
+   [
+    "LPIL",
+    193.9
+   ],
+   [
+    "MRTG",
+    195.2
+   ],
+   [
+    "IAAI",
+    248.8
+   ],
+   [
+    "YATE",
+    307.7
+   ],
+   [
+    "THIO",
+    326.4
+   ],
+   [
+    "GORO",
+    323.5
+   ],
+   [
+    "NRMG",
+    346.1
+   ]
+  ],
+  "top_all": [
+   "LPI1",
+   "LPIL",
+   "MRTG",
+   "IAAI",
+   "YATE",
+   "THIO",
+   "GORO",
+   "NRMG",
+   "NRMD",
+   "TTTA",
+   "NBTG",
+   "NMEA",
+   "NOUM",
+   "LFOA",
+   "HLOU",
+   "HLOB",
+   "LCAP",
+   "PDMA",
+   "PDME",
+   "PMBT",
+   "HGHN",
+   "UACO",
+   "PEBO",
+   "KOUC",
+   "PVVU"
+  ],
+  "nearest_used_km": 352.0717391018179
+ },
+ {
+  "name": "20131025T17:10:19_MW_7.1",
+  "year": 2013,
+  "D_paper_set": 9.878212328727133e-07,
+  "D_all_ngl": 1.4437163780832391e-06,
+  "top_missing": [
+   [
+    "J208",
+    325.0
+   ],
+   [
+    "J203",
+    325.7
+   ],
+   [
+    "X071",
+    307.5
+   ],
+   [
+    "J562",
+    339.3
+   ],
+   [
+    "G106",
+    334.8
+   ],
+   [
+    "S058",
+    313.8
+   ],
+   [
+    "J558",
+    335.9
+   ]
+  ],
+  "top_all": [
+   "G181",
+   "J208",
+   "J203",
+   "S054",
+   "J550",
+   "S070",
+   "J041",
+   "X071",
+   "J562",
+   "J800",
+   "G176",
+   "G106",
+   "S058",
+   "J558",
+   "J038",
+   "S057",
+   "J944",
+   "J201",
+   "J036",
+   "J214",
+   "J946",
+   "J205",
+   "S069",
+   "J920",
+   "J179"
+  ],
+  "nearest_used_km": 305.69545425086557
+ },
+ {
+  "name": "20060717T08:19:26_MW_7.8",
+  "year": 2006,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 4.4367725285508124e-07,
+  "top_missing": [
+   [
+    "CPMK",
+    183.1
+   ],
+   [
+    "PAN5",
+    207.7
+   ],
+   [
+    "CSGT",
+    232.1
+   ],
+   [
+    "CLCP",
+    244.4
+   ],
+   [
+    "ITB1",
+    266.4
+   ],
+   [
+    "CLBG",
+    273.9
+   ],
+   [
+    "CUJG",
+    238.7
+   ],
+   [
+    "CTVI",
+    256.6
+   ]
+  ],
+  "top_all": [
+   "CPMK",
+   "PAN5",
+   "CSGT",
+   "CLCP",
+   "ITB1",
+   "CLBG",
+   "CUJG",
+   "CTVI",
+   "CLDO",
+   "QJKP",
+   "CPTN",
+   "BAKO",
+   "BAK2",
+   "LAB9",
+   "CIBG",
+   "JOGS",
+   "JOG2",
+   "JOGJ",
+   "CPSR",
+   "TJLS",
+   "CSBK",
+   "SADE",
+   "CLGI",
+   "XMIS",
+   "PTBN"
+  ],
+  "nearest_used_km": 230.00966603843216
+ },
+ {
+  "name": "20180123T09:31:40_MW_7.9",
+  "year": 2018,
+  "D_paper_set": 2.903994651753422e-07,
+  "D_all_ngl": 7.098259382586928e-07,
+  "top_missing": [
+   [
+    "KOD5",
+    257.2
+   ],
+   [
+    "KOD6",
+    257.2
+   ],
+   [
+    "KODK",
+    279.5
+   ],
+   [
+    "AC26",
+    388.4
+   ],
+   [
+    "AC30",
+    436.5
+   ],
+   [
+    "AC18",
+    373.5
+   ]
+  ],
+  "top_all": [
+   "KOD5",
+   "KOD6",
+   "KODK",
+   "AC34",
+   "AC67",
+   "AC38",
+   "AC02",
+   "AC45",
+   "AC29",
+   "AC26",
+   "AC39",
+   "AC30",
+   "AC79",
+   "AC08",
+   "AC18",
+   "CHI2",
+   "CHI1",
+   "CHI5",
+   "CHI6",
+   "PCHL",
+   "AC27",
+   "AV02",
+   "AV20",
+   "AV19",
+   "AV01"
+  ],
+  "nearest_used_km": 280.3894277495619
+ },
+ {
+  "name": "20140419T13:28:00_MW_7.4",
+  "year": 2014,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 3.6288671419096266e-07,
+  "top_missing": [
+   [
+    "BUKA",
+    152.9
+   ],
+   [
+    "RVO2",
+    426.0
+   ],
+   [
+    "SDA2",
+    419.9
+   ]
+  ],
+  "top_all": [
+   "BUKA",
+   "RVO2",
+   "RVO_",
+   "SDA2"
+  ],
+  "nearest_used_km": 426.0348960216996
+ },
+ {
+  "name": "20110624T03:09:39_MW_7.3",
+  "year": 2011,
+  "D_paper_set": 1.5882851344945545e-08,
+  "D_all_ngl": 3.5399538540171343e-07,
+  "top_missing": [
+   [
+    "CLNE",
+    157.0
+   ],
+   [
+    "CLSF",
+    153.8
+   ],
+   [
+    "CLCO",
+    165.3
+   ],
+   [
+    "AB01",
+    162.4
+   ],
+   [
+    "OKCF",
+    290.6
+   ],
+   [
+    "OKCD",
+    293.9
+   ],
+   [
+    "OKBR",
+    295.7
+   ],
+   [
+    "MAPS",
+    382.1
+   ]
+  ],
+  "top_all": [
+   "CLNE",
+   "CLSF",
+   "CLCO",
+   "AB01",
+   "AB02",
+   "OKCE",
+   "OKNC",
+   "OKCF",
+   "OKSO",
+   "OKCD",
+   "OKBR",
+   "OKFG",
+   "MAPS",
+   "MSWB",
+   "MREP",
+   "DUTC",
+   "AV09",
+   "AKRB",
+   "AV07",
+   "AKGG",
+   "AV08",
+   "AKMO",
+   "AKLV",
+   "AV12",
+   "AV13"
+  ],
+  "nearest_used_km": 226.4624893959134
+ },
+ {
+  "name": "20170908T04:49:19_MW_8.1",
+  "year": 2017,
+  "D_paper_set": 8.337171072749436e-07,
+  "D_all_ngl": 1.1700106216772957e-06,
+  "top_missing": [
+   [
+    "HUA1",
+    252.6
+   ],
+   [
+    "HUAT",
+    251.0
+   ],
+   [
+    "PUAN",
+    287.1
+   ],
+   [
+    "ICHS",
+    208.6
+   ],
+   [
+    "PTCH",
+    164.6
+   ],
+   [
+    "MARO",
+    253.0
+   ],
+   [
+    "OXTE",
+    313.7
+   ],
+   [
+    "ITUX",
+    209.3
+   ]
+  ],
+  "top_all": [
+   "TNPJ",
+   "HUA1",
+   "HUAT",
+   "PUAN",
+   "OXUM",
+   "ICHS",
+   "PTCH",
+   "MARO",
+   "OXTE",
+   "ITUX",
+   "MTP1",
+   "OXPE",
+   "BARI",
+   "TNSJ",
+   "HUEH",
+   "OXMC",
+   "OXLP",
+   "TNNP",
+   "OXTH",
+   "CN25",
+   "SLCR",
+   "CHQG",
+   "TNCY",
+   "CHIS",
+   "OXTU"
+  ],
+  "nearest_used_km": 105.25442127716582
+ },
+ {
+  "name": "20070325T00:40:01_MW_7.1",
+  "year": 2007,
+  "D_paper_set": 6.787295132367973e-08,
+  "D_all_ngl": 3.659397371173028e-07,
+  "top_missing": [
+   [
+    "MRTG",
+    185.3
+   ],
+   [
+    "LPI1",
+    220.4
+   ],
+   [
+    "YATE",
+    303.1
+   ],
+   [
+    "GORO",
+    316.3
+   ],
+   [
+    "NRMG",
+    347.2
+   ],
+   [
+    "THIO",
+    344.2
+   ],
+   [
+    "NMEA",
+    353.0
+   ],
+   [
+    "NBTG",
+    354.1
+   ]
+  ],
+  "top_all": [
+   "MRTG",
+   "LPI1",
+   "LPIL",
+   "YATE",
+   "GORO",
+   "NRMG",
+   "NRMD",
+   "THIO",
+   "NMEA",
+   "NBTG",
+   "IAAI",
+   "NOUM",
+   "TTTA",
+   "LFOA",
+   "HLOU",
+   "HLOB",
+   "LCAP",
+   "PDME",
+   "PDMA",
+   "PMBT",
+   "HGHN",
+   "PEBO",
+   "PTVL",
+   "VANU",
+   "PVVU"
+  ],
+  "nearest_used_km": 220.44496595230157
+ },
+ {
+  "name": "20060503T15:26:40_MW_8.0",
+  "year": 2006,
+  "D_paper_set": 4.357152618550569e-08,
+  "D_all_ngl": 2.7760654402823364e-07,
+  "top_missing": [
+   [
+    "T00B",
+    163.1
+   ],
+   [
+    "TTY3",
+    163.1
+   ],
+   [
+    "TOGT",
+    153.2
+   ],
+   [
+    "TON1",
+    152.6
+   ],
+   [
+    "TNGA",
+    153.5
+   ],
+   [
+    "TGPU",
+    165.1
+   ],
+   [
+    "HMGA",
+    142.8
+   ],
+   [
+    "T002",
+    142.6
+   ]
+  ],
+  "top_all": [
+   "T00B",
+   "TTY3",
+   "TOGT",
+   "TON1",
+   "TONG",
+   "TNGA",
+   "TGPU",
+   "HMGA",
+   "T002",
+   "T001",
+   "VAVS",
+   "NIUM",
+   "NUE1",
+   "NIUC",
+   "NIUT"
+  ],
+  "nearest_used_km": 153.01497545647678
+ },
+ {
+  "name": "20171112T18:18:17_MW_7.3",
+  "year": 2017,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 2.295304531257116e-07,
+  "top_missing": [
+   [
+    "HAMD",
+    234.9
+   ],
+   [
+    "IZBL",
+    180.9
+   ],
+   [
+    "ISSD",
+    211.7
+   ],
+   [
+    "MIAN",
+    222.8
+   ],
+   [
+    "IZBD",
+    238.5
+   ],
+   [
+    "IZAD",
+    346.1
+   ],
+   [
+    "ISKU",
+    268.2
+   ],
+   [
+    "M022",
+    485.1
+   ]
+  ],
+  "top_all": [
+   "HAMD",
+   "IZBL",
+   "ISSD",
+   "MIAN",
+   "IZBD",
+   "ISBA",
+   "IZAD",
+   "ISKU",
+   "M022",
+   "M318",
+   "TEHN",
+   "IZQW",
+   "ISER",
+   "NILO",
+   "ISNA",
+   "AHVA",
+   "AHVZ",
+   "IZTL",
+   "MGHR",
+   "SEM1",
+   "SEMD",
+   "HAKK",
+   "HAK1",
+   "ZAXO",
+   "BASK"
+  ],
+  "nearest_used_km": 223.71526226921353
+ },
+ {
+  "name": "20041122T20:26:23_MW_7.1",
+  "year": 2004,
+  "D_paper_set": 3.628342501745302e-08,
+  "D_all_ngl": 2.3670625783068257e-07,
+  "top_missing": [
+   [
+    "PYGR",
+    160.8
+   ],
+   [
+    "SSFT",
+    276.0
+   ],
+   [
+    "RLTN",
+    187.3
+   ],
+   [
+    "MAVL",
+    300.2
+   ],
+   [
+    "OUS3",
+    454.0
+   ],
+   [
+    "OUS2",
+    454.0
+   ],
+   [
+    "DUND",
+    460.1
+   ],
+   [
+    "SUTT",
+    433.2
+   ]
+  ],
+  "top_all": [
+   "PYGR",
+   "BLUF",
+   "SSFT",
+   "RLTN",
+   "MAVL",
+   "OUS3",
+   "OUSD",
+   "OUS2",
+   "DUND",
+   "SUTT",
+   "DUNT",
+   "LEXA",
+   "LDRZ",
+   "SCTY",
+   "HAAS",
+   "MKTR",
+   "JTGT"
+  ],
+  "nearest_used_km": 272.9260863742633
+ },
+ {
+  "name": "20130925T16:42:43_MW_7.0",
+  "year": 2013,
+  "D_paper_set": 2.601403499203492e-06,
+  "D_all_ngl": 2.7464049102199333e-06,
+  "top_missing": [
+   [
+    "LCUZ",
+    376.6
+   ],
+   [
+    "LAYA",
+    300.4
+   ],
+   [
+    "LAY1",
+    300.9
+   ],
+   [
+    "AREG",
+    329.8
+   ],
+   [
+    "AREQ",
+    329.8
+   ],
+   [
+    "AREV",
+    329.8
+   ],
+   [
+    "LHYO",
+    431.1
+   ]
+  ],
+  "top_all": [
+   "SJUA",
+   "GLRV",
+   "LCUZ",
+   "LAYA",
+   "LAY1",
+   "NZCA",
+   "ATIC",
+   "CHRA",
+   "AREG",
+   "AREQ",
+   "AREV",
+   "LHYO",
+   "CRBR",
+   "TQPL",
+   "PTCL",
+   "LYAR"
+  ],
+  "nearest_used_km": 89.76086853244443
+ },
+ {
+  "name": "20160901T16:37:57_MW_7.1",
+  "year": 2016,
+  "D_paper_set": 5.108234614140942e-07,
+  "D_all_ngl": 6.472066467252271e-07,
+  "top_missing": [
+   [
+    "RGWC",
+    173.4
+   ],
+   [
+    "RGOP",
+    234.5
+   ],
+   [
+    "TRNG",
+    257.7
+   ]
+  ],
+  "top_all": [
+   "WMAT",
+   "HIKB",
+   "RGWC",
+   "RGWI",
+   "PAKI",
+   "RAUM",
+   "PUKE",
+   "WHKT",
+   "OPTK",
+   "RGMT",
+   "RGAW",
+   "RGOP",
+   "TRNG",
+   "RGKW",
+   "TAUW",
+   "RGRE",
+   "RGLI",
+   "CORM",
+   "ANAU",
+   "RGKA",
+   "RGHD",
+   "RGMK",
+   "RGCR",
+   "RGTA",
+   "MATW"
+  ],
+  "nearest_used_km": 77.69433119214764
+ },
+ {
+  "name": "20170717T23:34:13_MW_8.0",
+  "year": 2017,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 1.2087380937183097e-07,
+  "top_missing": [
+   [
+    "NIK2",
+    202.0
+   ]
+  ],
+  "top_all": [
+   "NIK2",
+   "AC60"
+  ],
+  "nearest_used_km": 394.3990692223659
+ },
+ {
+  "name": "20181205T04:18:08_MW_7.5",
+  "year": 2018,
+  "D_paper_set": 1.1586521058593072e-07,
+  "D_all_ngl": 2.301871246749964e-07,
+  "top_missing": [
+   [
+    "NOUM",
+    312.8
+   ],
+   [
+    "NBTG",
+    311.9
+   ],
+   [
+    "HLOU",
+    399.8
+   ],
+   [
+    "LPI1",
+    251.5
+   ]
+  ],
+  "top_all": [
+   "GORO",
+   "YATE",
+   "MRTG",
+   "NRMD",
+   "NRMG",
+   "NMEA",
+   "NOUM",
+   "NBTG",
+   "TTTA",
+   "THIO",
+   "LFOA",
+   "LCAP",
+   "HLOU",
+   "HLOB",
+   "LPI1",
+   "LPIL",
+   "PMBT",
+   "PDME",
+   "PDMA",
+   "PVVU",
+   "PTVL",
+   "VANU",
+   "VILA",
+   "IAAI",
+   "HGHN"
+  ],
+  "nearest_used_km": 166.33882457769394
+ },
+ {
+  "name": "20200325T02:49:21_MW_7.5",
+  "year": 2020,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 1.0854837987123294e-07,
+  "top_missing": [
+   [
+    "SKUR",
+    220.8
+   ],
+   [
+    "PETR",
+    460.6
+   ],
+   [
+    "PETP",
+    460.6
+   ],
+   [
+    "KAMC",
+    460.5
+   ],
+   [
+    "PPKK",
+    462.4
+   ],
+   [
+    "PETT",
+    462.5
+   ]
+  ],
+  "top_all": [
+   "SKUR",
+   "PETR",
+   "PETP",
+   "KAMC",
+   "PETS",
+   "PPKK",
+   "PETT"
+  ],
+  "nearest_used_km": 456.2850736874099
+ },
+ {
+  "name": "20071219T09:30:27_MW_7.1",
+  "year": 2007,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 8.709621536874491e-08,
+  "top_missing": [
+   [
+    "TASE",
+    114.6
+   ],
+   [
+    "AB21",
+    204.4
+   ],
+   [
+    "GSSC",
+    243.6
+   ],
+   [
+    "GSTR",
+    251.3
+   ],
+   [
+    "AC60",
+    463.7
+   ],
+   [
+    "AB01",
+    376.9
+   ]
+  ],
+  "top_all": [
+   "TASE",
+   "AC66",
+   "AB21",
+   "GSSC",
+   "GSTR",
+   "AC60",
+   "AB01"
+  ],
+  "nearest_used_km": 82.54018498175589
+ },
+ {
+  "name": "20120110T18:36:59_MW_7.1",
+  "year": 2012,
+  "D_paper_set": 4.576130237736114e-08,
+  "D_all_ngl": 1.0140358844201684e-07,
+  "top_missing": [
+   [
+    "MEUL",
+    374.3
+   ],
+   [
+    "BNON",
+    325.7
+   ],
+   [
+    "TDMR",
+    416.1
+   ],
+   [
+    "CSAB",
+    449.9
+   ],
+   [
+    "BAB1",
+    385.0
+   ],
+   [
+    "HNKO",
+    489.8
+   ],
+   [
+    "LHWA",
+    450.3
+   ],
+   [
+    "NIAS",
+    500.0
+   ]
+  ],
+  "top_all": [
+   "LEWK",
+   "MEUL",
+   "UMLH",
+   "BNON",
+   "TDMR",
+   "BSIM",
+   "CSAB",
+   "BAB1",
+   "PBLI",
+   "HNKO",
+   "LHWA",
+   "LHW2",
+   "NIAS"
+  ],
+  "nearest_used_km": 292.22038249162966
+ },
+ {
+  "name": "20031227T16:00:59_MW_7.2",
+  "year": 2003,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 5.2558452730269685e-08,
+  "top_missing": [
+   [
+    "GORO",
+    297.0
+   ],
+   [
+    "YATE",
+    291.6
+   ],
+   [
+    "NRMD",
+    339.3
+   ],
+   [
+    "NRMG",
+    339.3
+   ],
+   [
+    "NMEA",
+    343.9
+   ],
+   [
+    "NOUM",
+    347.2
+   ],
+   [
+    "NBTG",
+    346.4
+   ],
+   [
+    "MRTG",
+    202.2
+   ]
+  ],
+  "top_all": [
+   "GORO",
+   "YATE",
+   "NRMD",
+   "NRMG",
+   "NMEA",
+   "NOUM",
+   "NBTG",
+   "MRTG",
+   "TTTA",
+   "THIO",
+   "LFOA",
+   "LCAP",
+   "LPI1",
+   "LPIL",
+   "HLOU",
+   "HLOB",
+   "PDME",
+   "PDMA",
+   "IAAI",
+   "PVVU",
+   "VILA",
+   "PTVL",
+   "VANU"
+  ],
+  "nearest_used_km": 498.14463950898806
+ },
+ {
+  "name": "20141115T02:31:41_MW_7.1",
+  "year": 2014,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 4.7314973823095636e-08,
+  "top_missing": [
+   [
+    "WINA",
+    193.6
+   ],
+   [
+    "PMIN",
+    488.8
+   ],
+   [
+    "PGEN",
+    488.8
+   ]
+  ],
+  "top_all": [
+   "WINA",
+   "BTNG",
+   "PMIN",
+   "PGEN"
+  ],
+  "nearest_used_km": 156.3765740300231
+ },
+ {
+  "name": "20090810T19:55:38_MW_7.5",
+  "year": 2009,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 4.482463668331994e-08,
+  "top_missing": [
+   [
+    "RNGT",
+    176.4
+   ],
+   [
+    "PBR4",
+    274.6
+   ],
+   [
+    "PBR2",
+    274.5
+   ],
+   [
+    "PBRI",
+    274.5
+   ],
+   [
+    "CARI",
+    277.1
+   ],
+   [
+    "HUTB",
+    390.2
+   ],
+   [
+    "NGYA",
+    470.5
+   ],
+   [
+    "YANG",
+    470.5
+   ]
+  ],
+  "top_all": [
+   "RNGT",
+   "HAV2",
+   "PBR4",
+   "PBR2",
+   "PBRI",
+   "CARI",
+   "HUTB",
+   "NGYA",
+   "YANG",
+   "GYBU",
+   "GYB2"
+  ],
+  "nearest_used_km": 229.7572343077287
+ },
+ {
+  "name": "20120411T08:38:36_MW_8.7",
+  "year": 2012,
+  "D_paper_set": 2.745836205497861e-08,
+  "D_all_ngl": 6.759908773758132e-08,
+  "top_missing": [
+   [
+    "BNON",
+    343.7
+   ],
+   [
+    "MEUL",
+    395.2
+   ],
+   [
+    "BSIM",
+    362.7
+   ],
+   [
+    "BAB1",
+    401.6
+   ],
+   [
+    "TDMR",
+    435.3
+   ],
+   [
+    "CSAB",
+    468.8
+   ],
+   [
+    "LHWA",
+    464.5
+   ],
+   [
+    "LHW2",
+    468.3
+   ]
+  ],
+  "top_all": [
+   "LEWK",
+   "BNON",
+   "MEUL",
+   "BSIM",
+   "UMLH",
+   "BAB1",
+   "TDMR",
+   "PBLI",
+   "CSAB",
+   "LHWA",
+   "LHW2"
+  ],
+  "nearest_used_km": 311.61364309535685
+ },
+ {
+  "name": "20100527T17:14:46_MW_7.1",
+  "year": 2010,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 1.6031305425857297e-08,
+  "top_missing": [
+   [
+    "SNC1",
+    203.5
+   ],
+   [
+    "SAN7",
+    203.5
+   ],
+   [
+    "AVUN",
+    221.5
+   ],
+   [
+    "SSAN",
+    217.3
+   ],
+   [
+    "ESP2",
+    259.7
+   ],
+   [
+    "VILA",
+    482.7
+   ],
+   [
+    "PVVU",
+    483.3
+   ],
+   [
+    "PTVL",
+    484.6
+   ]
+  ],
+  "top_all": [
+   "SNC1",
+   "SAN7",
+   "AVUN",
+   "SSAN",
+   "ESP2",
+   "VILA",
+   "PVVU",
+   "VANU",
+   "PTVL"
+  ],
+  "nearest_used_km": 484.08034343919826
+ },
+ {
+  "name": "20180829T03:51:56_MW_7.1",
+  "year": 2018,
+  "D_paper_set": 4.236105289946251e-09,
+  "D_all_ngl": 1.4477286121130807e-08,
+  "top_missing": [
+   [
+    "GORO",
+    333.2
+   ],
+   [
+    "YATE",
+    328.1
+   ],
+   [
+    "MRTG",
+    238.4
+   ],
+   [
+    "NOUM",
+    383.6
+   ],
+   [
+    "NBTG",
+    382.8
+   ],
+   [
+    "LPI1",
+    320.8
+   ],
+   [
+    "HLOU",
+    472.4
+   ]
+  ],
+  "top_all": [
+   "GORO",
+   "YATE",
+   "MRTG",
+   "NRMD",
+   "NRMG",
+   "NMEA",
+   "NOUM",
+   "NBTG",
+   "TTTA",
+   "THIO",
+   "LFOA",
+   "LCAP",
+   "LPI1",
+   "LPIL",
+   "HLOU",
+   "HLOB",
+   "IAAI"
+  ],
+  "nearest_used_km": 320.8949693011501
+ },
+ {
+  "name": "20070930T05:23:34_MW_7.2",
+  "year": 2007,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 3.092969462698697e-09,
+  "top_missing": [
+   [
+    "SSFT",
+    432.3
+   ],
+   [
+    "PYGR",
+    394.7
+   ],
+   [
+    "RLTN",
+    442.5
+   ],
+   [
+    "SCTY",
+    493.8
+   ]
+  ],
+  "top_all": [
+   "SSFT",
+   "BLUF",
+   "PYGR",
+   "RLTN",
+   "SCTY"
+  ],
+  "nearest_used_km": 430.8800338343788
+ },
+ {
+  "name": "20100103T22:36:25_MW_7.2",
+  "year": 2010,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 2.5762541497254233e-09,
+  "top_missing": [
+   [
+    "BUKA",
+    476.0
+   ]
+  ],
+  "top_all": [
+   "SOLO",
+   "BUKA"
+  ],
+  "nearest_used_km": 295.0652522951363
+ },
+ {
+  "name": "20160819T07:32:22_MW_7.4",
+  "year": 2016,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 1.7911577049175171e-09,
+  "top_missing": [
+   [
+    "SOG1",
+    269.1
+   ],
+   [
+    "SOG3",
+    341.5
+   ],
+   [
+    "SOG2",
+    421.7
+   ]
+  ],
+  "top_all": [
+   "SOG1",
+   "SOG3",
+   "KEPA",
+   "SOG2"
+  ],
+  "nearest_used_km": 316.9468970416741
+ },
+ {
+  "name": "20131125T06:27:33_MW_7.0",
+  "year": 2013,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 2.0932249232732304e-13,
+  "top_missing": [
+   [
+    "LKTH",
+    314.6
+   ]
+  ],
+  "top_all": [
+   "LKTH",
+   "FALK"
+  ],
+  "nearest_used_km": 316.00210758413874
+ },
+ {
+  "name": "20080412T00:30:12_MW_7.0",
+  "year": 2008,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 2.700590170198214e-15,
+  "top_missing": [
+   [
+    "MACI",
+    132.7
+   ]
+  ],
+  "top_all": [
+   "MACI",
+   "MAC1"
+  ],
+  "nearest_used_km": 132.6912184170783
+ },
+ {
+  "name": "20140413T12:36:19_MW_7.4",
+  "year": 2014,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 0.0,
+  "top_missing": [],
+  "top_all": [
+   "SOLO"
+  ],
+  "nearest_used_km": 321.5813554801932
+ },
+ {
+  "name": "20161208T17:38:46_MW_7.9",
+  "year": 2016,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 0.0,
+  "top_missing": [],
+  "top_all": [
+   "SOLO"
+  ],
+  "nearest_used_km": 204.4092318172714
+ },
+ {
+  "name": "20190615T22:55:04_MW_7.3",
+  "year": 2019,
+  "D_paper_set": 0.0,
+  "D_all_ngl": 0.0,
+  "top_missing": [],
+  "top_all": [
+   "RAUL"
+  ],
+  "nearest_used_km": 156.46870450515866
+ }
+]

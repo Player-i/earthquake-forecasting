@@ -1,0 +1,44 @@
+{
+ "implied_precursor": {
+  "slip_m_on_1km2": 131.72540162530245,
+  "Mw": 6.324881350644419
+ },
+ "paper_if_real": {
+  "P(SNR >= observed)": 0.17075,
+  "P(detected at p<0.05, SNR)": 0.57935,
+  "P(detected at p<0.001, SNR)": 0.02745
+ },
+ "PMF if real": {
+  "observed_Z": 0.25025676114331474,
+  "P(Z <= observed)": 0.00185,
+  "P(detected at p<0.05)": 0.94035,
+  "P(detected at p<0.001)": 0.02755,
+  "median_Z": 3.457019662468473
+ },
+ "PMF, no common-mode term if real": {
+  "observed_Z": 1.5058485959290115,
+  "P(Z <= observed)": 0.083,
+  "P(detected at p<0.05)": 0.80825,
+  "P(detected at p<0.001)": 0.02905,
+  "median_Z": 2.7322421029017327
+ },
+ "paper on earthquakes PMF can use": {
+  "events": 55,
+  "stations": 2692,
+  "share_of_paper_weight": 0.8971432189118622,
+  "snr": 2.7391894370852157,
+  "r": 1.210752269939831,
+  "rising_points": 22,
+  "p_value_snr": 0.02872485637571812
+ },
+ "paper on earthquakes PMF cannot use": {
+  "events": 35,
+  "stations": 334,
+  "share_of_paper_weight": 0.1028567810881378,
+  "snr": 1.9318366236279236,
+  "r": 0.8873143335919286,
+  "rising_points": 12,
+  "p_value_snr": 0.04356978215108925
+ },
+ "single_station_events_among_unusable": 22
+}

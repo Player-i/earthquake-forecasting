@@ -1,0 +1,95 @@
+id,time,mag,magtype,lat,lon,depth,place,mechanism,t-axis-plunge,d_sub_km,n_gps_200km,gps_covered,region,period
+usp000h5np,2010-01-03 22:36:25.640,7.1,mwc,-8.783,157.354,10.0,"94 km SE of Gizo, Solomon Islands",reverse,59.0,6.016667057878318,0,False,46,train 2010-2019
+official20100227063411530_30,2010-02-27 06:34:11.530,8.8,mww,-36.122,-72.898,22.9,"2010 Maule, Chile Earthquake",reverse,58.0,107.5302954729457,6,True,1,train 2010-2019
+usp000hat0,2010-04-06 22:15:01.580,7.8,mwc,2.383,97.048,31.0,"75 km E of Sinabang, Indonesia",reverse,54.0,145.89137284899394,4,False,10,train 2010-2019
+usp000hchk,2010-05-09 05:59:41.620,7.2,mwc,3.748,96.018,38.0,"45 km SSW of Meulaboh, Indonesia",reverse,60.0,212.40149735238728,3,False,38,train 2010-2019
+usp000hd84,2010-05-27 17:14:46.570,7.2,mwc,-13.698,166.643,31.0,"100 km WNW of Sola, Vanuatu",reverse,80.0,53.58107161250361,0,False,39,train 2010-2019
+usp000hfku,2010-07-18 13:34:59.360,7.3,mwc,-5.931,150.59,35.0,"New Britain region, Papua New Guinea",reverse,64.0,78.98960790248553,0,False,34,train 2010-2019
+usp000hhhx,2010-08-04 22:01:43.620,7.0,mww,-5.746,150.765,44.0,"72 km ESE of Kimbe, Papua New Guinea",reverse,64.0,88.14441270021423,0,False,25,train 2010-2019
+usp000hhuc,2010-08-10 05:23:44.980,7.3,mwc,-17.541,168.069,25.0,"33 km NW of Port-Vila, Vanuatu",reverse,68.0,87.42136375858584,1,False,36,train 2010-2019
+usp000hnj4,2010-10-25 14:42:22.460,7.8,mwc,-3.487,100.082,20.1,"215 km SW of Sungai Penuh, Indonesia",reverse,53.0,52.34163956133439,9,True,12,train 2010-2019
+usp000hsfq,2011-01-02 20:20:17.780,7.2,mww,-38.355,-73.326,24.0,"42 km NNW of Carahue, Chile",reverse,57.0,118.53881684004148,7,True,40,train 2010-2019
+usp000hvhj,2011-03-09 02:45:20.330,7.3,mww,38.435,142.842,32.0,"120 km SE of ?funato, Japan",reverse,59.0,98.5262099893626,49,True,0,train 2010-2019
+official20110311054624120_30,2011-03-11 05:46:24.120,9.1,mww,38.297,142.373,29.0,"2011 Great Tohoku Earthquake, Japan",reverse,53.0,136.58095367530615,77,True,0,train 2010-2019
+usp000hvpa,2011-03-11 06:15:40.280,7.9,mwc,36.281,141.111,42.6,"47 km E of ?arai, Japan",reverse,62.0,135.01723598968826,144,True,9,train 2010-2019
+usp000hzf6,2011-04-07 14:32:43.290,7.1,mww,38.276,141.588,42.0,"29 km ESE of Ishinomaki, Japan",reverse,80.0,204.4167719851635,126,True,0,train 2010-2019
+usp000j6r4,2011-08-20 16:55:02.810,7.2,mww,-18.365,168.143,32.0,"71 km SSW of Port-Vila, Vanuatu",reverse,71.0,70.60371611593183,1,False,36,train 2010-2019
+usp000j6rj,2011-08-20 18:19:23.550,7.1,mww,-18.311,168.218,28.0,"64 km S of Port-Vila, Vanuatu",reverse,69.0,79.63869213528635,1,False,36,train 2010-2019
+usp000j9nm,2011-10-21 17:57:16.100,7.4,mww,-28.993,-176.238,33.0,Kermadec Islands region,reverse,76.0,16.818141971159566,1,False,6,train 2010-2019
+usp000jghj,2012-03-20 18:02:47.440,7.4,mww,16.493,-98.231,20.0,"6 km E of Santiago Llano Grande, Mexico",reverse,60.0,88.1099869037322,6,True,27,train 2010-2019
+usp000jgsw,2012-03-25 22:37:06.000,7.1,mww,-35.2,-72.217,40.7,"23 km NE of Constitución, Chile",reverse,61.0,132.12050324017636,32,True,1,train 2010-2019
+usp000jqvm,2012-08-27 04:37:19.430,7.3,mww,12.139,-88.59,28.0,"126 km S of Puerto El Triunfo, El Salvador",reverse,57.0,30.22609255114559,11,True,37,train 2010-2019
+usp000jr83,2012-08-31 12:47:33.380,7.6,mww,10.811,126.638,28.0,"89 km E of Sulangan, Philippines",reverse,71.0,30.42517677405699,1,False,21,train 2010-2019
+usp000jrsw,2012-09-05 14:42:07.800,7.6,mww,10.085,-85.315,35.0,"11 km ENE of Hojancha, Costa Rica",reverse,62.0,98.00522228639909,26,True,22,train 2010-2019
+usp000juhz,2012-10-28 03:04:08.820,7.8,mww,52.788,-132.101,14.0,"206 km SW of Prince Rupert, Canada",reverse,65.0,156.098763519975,3,False,11,train 2010-2019
+usp000jv5f,2012-11-07 16:35:46.930,7.4,mww,13.988,-91.895,24.0,"33 km S of Champerico, Guatemala",reverse,65.0,81.76762495199443,7,True,28,train 2010-2019
+usp000jwjn,2012-12-07 08:18:23.130,7.3,mww,37.89,143.949,31.0,"234 km SE of ?funato, Japan",reverse,48.0,5.974517559318314,0,False,0,train 2010-2019
+usc000f1s0,2013-02-06 01:12:25.830,8.0,mww,-10.799,165.114,24.0,2013 Santa Cruz Islands Earthquake,reverse,,50.286441081585686,0,False,8,train 2010-2019
+usb000jdt7,2013-08-30 16:25:02.300,7.0,mww,51.537,-175.2297,29.0,"101 km SW of Atka, Alaska",reverse,69.0,81.751257477146,2,False,51,train 2010-2019
+usb000jzma,2013-09-25 16:42:43.170,7.1,mww,-15.8385,-74.5112,40.0,"16 km WSW of Atiquipa, Peru",reverse,67.0,93.83536610632146,5,True,41,train 2010-2019
+usb000kdb4,2013-10-15 00:12:32.050,7.1,mww,9.8796,124.1167,19.04,"4 km SE of Sagbayan, Philippines",reverse,80.0,263.3110585377211,3,False,45,train 2010-2019
+usc000nzvd,2014-04-01 23:46:47.260,8.2,mww,-19.6097,-70.7691,25.0,"2014 Iquique, Chile Earthquake",reverse,56.0,78.41232004879058,20,True,4,train 2010-2019
+usc000p27i,2014-04-03 02:43:13.110,7.7,mww,-20.5709,-70.4931,22.4,"53 km SW of Iquique, Chile",reverse,60.0,87.65081227347456,21,True,4,train 2010-2019
+usc000pft9,2014-04-11 07:07:23.130,7.1,mww,-6.5858,155.0485,60.53,"56 km WSW of Panguna, Papua New Guinea",reverse,84.0,59.900398324824614,0,False,26,train 2010-2019
+usc000piqj,2014-04-13 12:36:19.230,7.4,mww,-11.4633,162.0511,39.0,"112 km S of Kirakira, Solomon Islands",reverse,87.0,4.0859220797715565,0,False,13,train 2010-2019
+usb000pq41,2014-04-18 14:27:24.920,7.2,mww,17.397,-100.9723,24.0,"9 km ENE of Coyuquilla Norte, Mexico",reverse,65.0,71.07323786673571,3,False,43,train 2010-2019
+usb000pr89,2014-04-19 13:28:00.810,7.5,mww,-6.7547,155.0241,43.37,"70 km SW of Panguna, Papua New Guinea",reverse,73.0,45.98818450211556,0,False,26,train 2010-2019
+usc000sxh8,2014-11-15 02:31:41.720,7.1,mww,1.8929,126.5217,45.0,"155 km NW of Ternate, Indonesia",reverse,71.0,3.1533241738560593,1,False,31,train 2010-2019
+us10001rvu,2015-03-29 23:48:31.010,7.5,mww,-4.7294,152.5623,41.0,"53 km SE of Kokopo, Papua New Guinea",reverse,65.0,101.7510437360894,1,False,25,train 2010-2019
+us20002bnf,2015-05-05 01:44:06.380,7.5,mww,-5.4624,151.8751,55.0,"131 km SSW of Kokopo, Papua New Guinea",reverse,72.0,47.039214971780964,1,False,25,train 2010-2019
+us200030kn,2015-07-27 21:41:21.710,7.0,mww,-2.6286,138.5277,48.0,"234 km W of Abepura, Indonesia",reverse,76.0,159.41281739787863,0,False,52,train 2010-2019
+us20003k7a,2015-09-16 22:54:32.860,8.3,mww,-31.5729,-71.6744,22.44,"2015 Illapel Earthquake, Chile",reverse,64.0,95.14671643253858,18,True,3,train 2010-2019
+us20003k7w,2015-09-16 23:18:41.850,7.0,mww,-31.5622,-71.4262,28.41,"25 km WNW of Illapel, Chile",reverse,81.0,118.48937100891212,19,True,3,train 2010-2019
+us20005j32,2016-04-16 23:58:36.980,7.8,mww,0.3819,-79.9218,20.59,"27 km SSE of Muisne, Ecuador",reverse,60.0,98.34443171032898,6,True,14,train 2010-2019
+us10005c88,2016-04-28 19:33:24.070,7.0,mww,-16.0429,167.3786,24.0,"3 km NW of Norsup, Vanuatu",reverse,82.0,97.19803365319508,0,False,53,train 2010-2019
+us10006exl,2016-08-19 07:32:22.710,7.4,mww,-55.2852,-31.8766,10.0,South Georgia Island region,reverse,73.0,207.56630111641007,0,False,32,train 2010-2019
+us1000778i,2016-11-13 11:02:56.340,7.8,mww,-42.7373,173.054,15.11,"53 km NNE of Amberley, New Zealand",reverse,64.0,214.76784431823816,20,True,15,train 2010-2019
+us20007z80,2016-12-08 17:38:46.280,7.8,mww,-10.6812,161.3273,40.0,"69 km WSW of Kirakira, Solomon Islands",reverse,74.0,50.69915828623725,0,False,13,train 2010-2019
+us10007mn3,2016-12-25 14:22:27.010,7.6,mww,-43.4064,-73.9413,38.0,"41 km SW of Quellón, Chile",reverse,61.0,134.10035284345517,6,True,18,train 2010-2019
+us2000cjfy,2018-01-14 09:18:45.540,7.1,mww,-15.7675,-74.7092,39.0,"37 km W of Atiquipa, Peru",reverse,84.0,87.43271941186042,0,False,41,train 2010-2019
+us2000d3km,2018-02-16 23:39:39.280,7.2,mww,16.3855,-97.9787,22.0,"4 km S of Pinotepa de Don Luis, Mexico",reverse,57.0,85.03071043670535,10,True,27,train 2010-2019
+us1000gjaz,2018-08-29 03:51:56.100,7.1,mww,-22.0295,170.1262,21.43,"238 km ESE of Tadine, New Caledonia",reverse,69.0,46.116768376225906,0,False,49,train 2010-2019
+us1000haa3,2018-10-10 20:48:20.100,7.0,mww,-5.7012,151.2046,39.0,"119 km E of Kimbe, Papua New Guinea",reverse,74.0,65.90506827314752,0,False,25,train 2010-2019
+us2000iyta,2018-12-29 03:39:09.740,7.0,mww,5.8983,126.9209,60.21,"96 km ESE of Pondaguitan, Philippines",reverse,67.0,55.62040496691629,4,False,47,train 2010-2019
+us6000417i,2019-06-15 22:55:04.130,7.3,mww,-30.6441,-178.0995,46.0,"Kermadec Islands, New Zealand",reverse,81.0,120.87298251298837,1,False,6,train 2010-2019
+us60006bjl,2019-11-14 16:17:40.578,7.1,mww,1.6213,126.4156,33.0,"141 km NW of Ternate, Indonesia",reverse,80.0,2.4355544034517513,1,False,31,train 2010-2019
+us70008fi4,2020-03-25 02:49:21.160,7.5,mww,48.9638,157.6955,57.8,"221 km SSE of Severo-Kuril’sk, Russia",reverse,88.0,17.232913010905758,0,False,24,test 2020-2026
+us6000ah9t,2020-06-23 15:29:04.350,7.4,mww,15.8861,-96.0077,20.0,"9 km SE of Santa María Xadani, Mexico",reverse,60.0,61.78711189774858,7,True,33,test 2020-2026
+us7000asvb,2020-07-22 06:12:44.810,7.8,mww,55.0715,-158.596,28.0,"2020 Perryville, Alaska Earthquake",reverse,64.0,114.67102858190411,6,True,5,test 2020-2026
+us6000dg77,2021-02-10 13:19:55.530,7.7,mww,-23.0511,171.6566,10.0,southeast of the Loyalty Islands,reverse,60.0,9.101135455233177,0,False,17,test 2020-2026
+us6000dher,2021-02-13 14:07:49.797,7.1,mww,37.7265,141.7751,43.98,"73 km ENE of Namie, Japan",reverse,78.0,170.5124744407525,121,True,0,test 2020-2026
+us7000dfk3,2021-03-04 17:41:23.370,7.4,mww,-29.6768,-177.8398,43.0,"Kermadec Islands, New Zealand",reverse,77.0,142.4956475069224,1,False,6,test 2020-2026
+us7000dflf,2021-03-04 19:28:33.178,8.1,mww,-29.7228,-177.2794,28.93,"2021 Kermadec Islands, New Zealand Earthquake",reverse,60.0,90.60196720992829,1,False,6,test 2020-2026
+us7000dl6y,2021-03-20 09:09:43.966,7.0,mww,38.4515,141.6477,43.0,"30 km E of Ishinomaki, Japan",reverse,68.0,201.4733642921522,143,True,0,test 2020-2026
+ak0219neiszm,2021-07-29 06:15:49.188,8.2,mww,55.3635,-157.8876,35.0,"2021 Chignik, Alaska Earthquake",reverse,59.0,127.46601582181691,8,True,5,test 2020-2026
+us6000f48v,2021-08-11 17:46:13.143,7.1,mww,6.4748,126.7151,55.14,"60 km ENE of Pondaguitan, Philippines",reverse,60.0,59.03014804349912,6,True,47,test 2020-2026
+us6000f4ly,2021-08-12 18:32:52.464,7.5,mww,-57.5674,-25.0316,47.23,South Sandwich Islands region,reverse,63.0,55.95829764994161,0,False,7,test 2020-2026
+us6000f53e,2021-08-12 18:35:17.231,8.1,mww,-58.3753,-25.2637,22.79,2021 South Sandwich Islands Earthquake,reverse,52.0,81.06180839041146,0,False,7,test 2020-2026
+us7000f93v,2021-09-08 01:47:47.437,7.0,mww,16.9465,-99.753,20.0,"Acapulco, Mexico",reverse,65.0,70.90071712745446,1,False,43,test 2020-2026
+us6000h519,2022-03-16 14:36:30.997,7.3,mww,37.7132,141.5793,41.0,"57 km ENE of Namie, Japan",reverse,82.0,186.03939715807795,134,True,0,test 2020-2026
+us7000gymk,2022-03-31 05:44:01.146,7.0,mww,-22.586,170.3744,10.0,southeast of the Loyalty Islands,reverse,69.0,13.842423726801398,0,False,17,test 2020-2026
+us6000i5rd,2022-07-27 00:43:26.871,7.0,mww,17.5207,120.8181,33.729,"11 km NE of Bantay, Philippines",reverse,57.0,173.5567356428453,8,True,54,test 2020-2026
+us7000i9bw,2022-09-19 18:05:08.217,7.6,mww,18.4552,-102.9561,26.943,"35 km SSW of Aguililla, Mexico",reverse,63.0,94.39322834653545,8,True,23,test 2020-2026
+us7000ip0l,2022-11-11 10:48:46.710,7.3,mww,-19.2881,-172.1471,37.0,"205 km ESE of Neiafu, Tonga",reverse,73.0,79.8103571522582,0,False,35,test 2020-2026
+us7000j2yw,2023-01-08 12:32:42.372,7.0,mww,-14.9467,166.8791,29.0,"23 km WNW of Port-Olry, Vanuatu",reverse,75.0,66.61533586101953,0,False,39,test 2020-2026
+us6000k6mg,2023-04-24 00:41:55.894,7.1,mww,-29.9574,-177.8386,46.755,"Kermadec Islands, New Zealand",reverse,69.0,130.61704549928436,1,False,6,test 2020-2026
+us7000jvl3,2023-04-24 20:00:57.265,7.1,mww,-0.8082,98.5112,34.0,"171 km SSE of Teluk Dalam, Indonesia",reverse,52.0,95.5595326463592,0,False,50,test 2020-2026
+us7000kg30,2023-07-16 06:48:21.158,7.2,mww,54.3926,-160.762,25.0,"2023 Sand Point, Alaska Earthquake",reverse,65.0,80.48204251155087,17,True,42,test 2020-2026
+us7000lff4,2023-12-02 14:37:04.454,7.6,mww,8.5266,126.4161,40.0,"19 km E of Gamut, Philippines",reverse,59.0,74.06365202225693,4,False,19,test 2020-2026
+us7000lgwp,2023-12-07 12:56:30.184,7.1,mww,-20.6152,169.3089,48.0,"118 km S of Isangel, Vanuatu",reverse,87.0,75.62597424086515,1,False,48,test 2020-2026
+us7000m9g4,2024-04-02 23:58:12.173,7.4,mww,23.8356,121.5976,40.0,"15 km S of Hualien City, Taiwan",reverse,74.0,271.7354218396181,157,True,30,test 2020-2026
+us6000n8tq,2024-06-28 05:36:36.902,7.2,mww,-15.8277,-74.454,24.0,"10 km WSW of Atiquipa, Peru",reverse,57.0,98.46688674376159,0,False,41,test 2020-2026
+us6000nith,2024-08-08 07:42:55.206,7.1,mww,31.7599,131.5021,24.0,"2024 Hyuganada Sea, Japan Earthquake",reverse,63.0,164.33471315006219,142,True,44,test 2020-2026
+us7000n7n8,2024-08-17 19:10:26.820,7.0,mww,52.9308,160.1331,29.0,"102 km E of Petropavlovsk-Kamchatsky, Russia",reverse,70.0,95.88752127083782,3,False,2,test 2020-2026
+us7000pntq,2025-03-30 12:18:50.362,7.0,mww,-20.3036,-174.0718,29.0,"61 km SSE of Pangai, Tonga",reverse,66.0,76.43108757957795,1,False,55,test 2020-2026
+us7000pwkn,2025-05-02 12:58:26.014,7.4,mww,-56.8094,-68.1019,10.0,2025 Drake Passage Earthquake,reverse,78.0,27.562486913822976,0,False,29,test 2020-2026
+us7000qdyl,2025-07-20 06:49:04.327,7.4,mww,52.8301,160.6816,34.0,"2025 Eastern Kamchatka, Russia Earthquake",reverse,69.0,59.881169233387475,3,False,2,test 2020-2026
+us6000qw60,2025-07-29 23:24:52.483,8.8,mww,52.4948,160.2395,35.0,"2025 Kamchatka Peninsula, Russia Earthquake",reverse,58.0,60.76827701721738,3,False,2,test 2020-2026
+us7000qvw5,2025-09-13 02:37:56.761,7.4,mww,53.1969,160.1901,58.0,"105 km E of Petropavlovsk-Kamchatsky, Russia",reverse,68.0,110.80766585039356,3,False,2,test 2020-2026
+us7000qx2g,2025-09-18 18:58:14.939,7.8,mww,53.1426,160.7206,27.0,"140 km E of Petropavlovsk-Kamchatsky, Russia",reverse,63.0,79.40754569388733,3,False,2,test 2020-2026
+us6000rfwz,2025-10-10 01:43:59.585,7.4,mww,7.2866,126.6902,59.425,"12 km E of Santiago, Philippines",reverse,69.0,59.982111543011904,0,False,19,test 2020-2026
+us6000rtdt,2025-12-08 14:15:09.896,7.6,mww,40.9984,142.1836,40.72,"2025 Aomori Prefecture, Japan Earthquake",reverse,61.0,191.4908870350185,99,True,20,test 2020-2026
+us6000slss,2026-04-01 22:48:13.063,7.4,mww,1.0931,126.2354,35.0,"129 km ESE of Bitung, Indonesia",reverse,74.0,5.645266253558987,0,False,31,test 2020-2026
+us6000sri7,2026-04-20 07:52:58.908,7.4,mww,39.971,143.0592,25.0,"102 km ENE of Miyako, Japan",reverse,61.0,101.60065011644105,52,True,20,test 2020-2026
+us7000srb1,2026-06-07 23:37:41.970,7.8,mww,5.5994,125.056,56.991,"25 km SW of Kablalan, Philippines",reverse,81.0,260.2696594276677,1,False,16,test 2020-2026
+us7000t1bu,2026-07-17 14:48:39.881,7.3,mww,14.571,-92.9624,22.0,"60 km WSW of Puerto Madero, Mexico",reverse,70.0,92.35406479773225,1,False,28,test 2020-2026

@@ -1,0 +1,74 @@
+{
+ "frozen": "2026-12-11, from development data only (fit 2000-2009, score 2010-2019, 1-hour delay), before any test-period score",
+ "base": "be",
+ "base_fit": "forecast_v4/be BE refitted on 2000-2019 (fit_be_2000_2019.pkl; be_model.build_be(g, z, A, '2000_2019'), parents: zone_m40 ComCat quakes from 1973)",
+ "G": {
+  "size": "tiny",
+  "params": {
+   "learning_rate": 0.05,
+   "max_iter": 100,
+   "max_leaf_nodes": 7,
+   "min_samples_leaf": 300,
+   "l2_regularization": 1.0
+  },
+  "features": "forecast_v4/corr baseline set (groups=(), drop=None): forecast_v3 step 6's catalog features with the base's rate, background share and background density",
+  "mt_train": 5.5,
+  "stack": [],
+  "controls": "drawn from BE's own intensity at the delay, r = 4.8 per expected quake, seed 7000 + zone index",
+  "train_window_days": [
+   3652.0,
+   10957.0
+  ],
+  "targets": "zone_m40 quakes at or above completeness; G fitted on M5.5+ targets (controls weighted for M5.5+)",
+  "delays_days": {
+   "1h": 0.041666666666666664,
+   "instant": 0.0,
+   "10min": 0.006944444444444444,
+   "1d": 1.0
+  },
+  "constant_features": "dropped before fitting (corr.fit keeps a column only if it takes at least two values)"
+ },
+ "blend": {
+  "parts": [
+   "BE x G",
+   "basic ETAS",
+   "map"
+  ],
+  "weights": [
+   0.8310959751172516,
+   0.16415297296180534,
+   0.004751051920943052
+  ],
+  "keep": true,
+  "fit_2010_2016": 1.032233113596699,
+  "check_2017_2019": 1.0301688935978794,
+  "check_ci": [
+   0.986905667853299,
+   1.0936291122390702
+  ],
+  "final_parts": "h2h.BasicETAS (study's 2000-2019 'full' basic ETAS, parents = forecast_v3 final ETAS parents from 1973) spread by h2h.PastMap (30 km smoothing of M >= mc quakes from 1973 to the period start)"
+ },
+ "scoring_object": {
+  "controls_per_expected_quake": 9.6,
+  "seed": 31000,
+  "expected_counts": "BE exact + control-variate Monte Carlo term with its variance"
+ },
+ "development_choice": {
+  "S": {
+   "base_x_G_over_B": 1.192576913487415,
+   "lo": 1.0825874732708214,
+   "hi": 1.3182229816505444
+  },
+  "nandan": {
+   "base_x_G_over_B": 1.231157800285269,
+   "lo": 1.082430773998006,
+   "hi": 1.429482003300234
+  },
+  "be": {
+   "base_x_G_over_B": 1.2435486150569626,
+   "lo": 1.0935743369693325,
+   "hi": 1.4411128593161249
+  }
+ },
+ "revision": "2026-12-11, before any test-period score: G switched from M5+ to M5.5+ training targets because the M5.5+ version scored higher on development against every challenger (v4 over BE 1.105 vs 1.092; paired BE x G(M5.5+) over BE x G(M5+) 1.029, 1.014 to 1.044, and 1.032, 1.016 to 1.046 on a second control-seed set); blend weights refitted on 2010-2016 for it and checked on 2017-2019 (1.030, 0.987 to 1.094). Previous frozen files kept in final_mt50/."
+}

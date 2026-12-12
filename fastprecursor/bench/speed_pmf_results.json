@@ -1,0 +1,18 @@
+{
+ "paper_loop_s": 4927.672171728963,
+ "paper_vectorized_numpy_s": 1479.9153300053085,
+ "paper_fast_engine_s": 11.34591241399994,
+ "pmf_build_s": 11.428970263999872,
+ "pmf_calibration_s": 1.4288772159998189,
+ "pmf_test_s": 0.34285780300001534,
+ "pmf_total_s": 13.200705282999706,
+ "speedup_vs_paper_loop": 373.2885528529281,
+ "speedup_vs_paper_vectorized": 112.10880769463061,
+ "speedup_vs_paper_fast_engine": 0.8594928960812095,
+ "pmf_10M_null_windows_s": 45.68887904600001,
+ "pmf_us_per_null_window": 4.568887904600001,
+ "paper_vectorized_us_per_window": 14799.005309999984,
+ "pmf_memory_gb": 2.628398536,
+ "real_event_Z": 0.08373003577326973,
+ "real_event_p": 0.6725332746672533
+}

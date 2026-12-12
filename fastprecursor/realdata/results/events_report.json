@@ -1,0 +1,812 @@
+[
+ {
+  "event": "20030122T02:06:34_MW_7.4",
+  "stations": 1,
+  "max_abs_diff_m": 6.961822507367543e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 9.768415074301867e-08,
+  "candidates": 1064,
+  "kept": 166
+ },
+ {
+  "event": "20030821T12:12:49_MW_7.2",
+  "stations": 9,
+  "max_abs_diff_m": 7.435798643484759e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.846536029975286e-07,
+  "candidates": 1064,
+  "kept": 63
+ },
+ {
+  "event": "20030925T19:50:06_MW_8.1",
+  "stations": 3,
+  "max_abs_diff_m": 1.6534328489692385e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 4.519441634454046e-08,
+  "candidates": 1064,
+  "kept": 159
+ },
+ {
+  "event": "20031227T16:00:59_MW_7.2",
+  "stations": 1,
+  "max_abs_diff_m": 7.443428040598832e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.20547467017141e-07,
+  "candidates": 1404,
+  "kept": 660
+ },
+ {
+  "event": "20041122T20:26:23_MW_7.1",
+  "stations": 3,
+  "max_abs_diff_m": 3.7112236062064596e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.0507817444043654e-07,
+  "candidates": 1268,
+  "kept": 190
+ },
+ {
+  "event": "20050615T02:50:54_MW_7.2",
+  "stations": 28,
+  "max_abs_diff_m": 7.450103756134752e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.339305758216328e-08,
+  "candidates": 1064,
+  "kept": 321
+ },
+ {
+  "event": "20050816T02:46:28_MW_7.2",
+  "stations": 10,
+  "max_abs_diff_m": 0.029282999795913697,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 0.1435895990666439,
+  "candidates": 1064,
+  "kept": 175
+ },
+ {
+  "event": "20060503T15:26:40_MW_8.0",
+  "stations": 2,
+  "max_abs_diff_m": 1.4818191507171008e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.6005136945737343e-07,
+  "candidates": 1064,
+  "kept": 262
+ },
+ {
+  "event": "20060717T08:19:26_MW_7.8",
+  "stations": 1,
+  "max_abs_diff_m": 1.8563270573479507e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 5.966719400082053e-08,
+  "candidates": 1064,
+  "kept": 608
+ },
+ {
+  "event": "20061226T12:26:21_MW_7.1",
+  "stations": 2,
+  "max_abs_diff_m": 7.4319839449277225e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.9832993463421354e-07,
+  "candidates": 1400,
+  "kept": 798
+ },
+ {
+  "event": "20061226T12:34:13_MW_7.3",
+  "stations": 2,
+  "max_abs_diff_m": 7.4319839449277225e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.1845218386042335e-07,
+  "candidates": 1400,
+  "kept": 791
+ },
+ {
+  "event": "20070325T00:40:01_MW_7.1",
+  "stations": 3,
+  "max_abs_diff_m": 4.137039183449431e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.923518382500469e-08,
+  "candidates": 1064,
+  "kept": 287
+ },
+ {
+  "event": "20070930T05:23:34_MW_7.2",
+  "stations": 1,
+  "max_abs_diff_m": 3.725051878067376e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.4458266920162604e-07,
+  "candidates": 1064,
+  "kept": 1002
+ },
+ {
+  "event": "20071114T15:40:50_MW_7.8",
+  "stations": 6,
+  "max_abs_diff_m": 3.6821365401173978e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 6.197886378455816e-08,
+  "candidates": 1232,
+  "kept": 534
+ },
+ {
+  "event": "20071219T09:30:27_MW_7.1",
+  "stations": 1,
+  "max_abs_diff_m": 3.70645522607127e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.7891068758823045e-08,
+  "candidates": 1372,
+  "kept": 1289
+ },
+ {
+  "event": "20080225T08:36:33_MW_7.0",
+  "stations": 4,
+  "max_abs_diff_m": 7.441520677442526e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.9929395763766727e-07,
+  "candidates": 1064,
+  "kept": 28
+ },
+ {
+  "event": "20080409T12:46:12_MW_7.2",
+  "stations": 2,
+  "max_abs_diff_m": 7.228851323093366e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.3718865159799497e-07,
+  "candidates": 1064,
+  "kept": 302
+ },
+ {
+  "event": "20080412T00:30:12_MW_7.0",
+  "stations": 1,
+  "max_abs_diff_m": 1.860857010149708e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.4232309150451388e-07,
+  "candidates": 1064,
+  "kept": 535
+ },
+ {
+  "event": "20090528T08:24:46_MW_7.4",
+  "stations": 7,
+  "max_abs_diff_m": 3.719329830231821e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 5.5773883899721036e-08,
+  "candidates": 1064,
+  "kept": 324
+ },
+ {
+  "event": "20090715T09:22:29_MW_7.7",
+  "stations": 8,
+  "max_abs_diff_m": 1.4867782616168057e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.0049288767478264e-07,
+  "candidates": 1064,
+  "kept": 248
+ },
+ {
+  "event": "20090810T19:55:38_MW_7.5",
+  "stations": 1,
+  "max_abs_diff_m": 1.8613338439998905e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 7.040021404490956e-08,
+  "candidates": 1064,
+  "kept": 30
+ },
+ {
+  "event": "20090902T07:55:01_MW_7.1",
+  "stations": 1,
+  "max_abs_diff_m": 7.425308229391803e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.72117548439796e-07,
+  "candidates": 1064,
+  "kept": 182
+ },
+ {
+  "event": "20090929T17:48:10_MW_8.1",
+  "stations": 2,
+  "max_abs_diff_m": 2.9628753672739094e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.1524792825334465e-06,
+  "candidates": 1064,
+  "kept": 510
+ },
+ {
+  "event": "20100103T22:36:25_MW_7.2",
+  "stations": 1,
+  "max_abs_diff_m": 3.699302669746274e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.0214126616938095e-07,
+  "candidates": 1092,
+  "kept": 783
+ },
+ {
+  "event": "20100112T21:53:10_MW_7.1",
+  "stations": 3,
+  "max_abs_diff_m": 3.583431246179103e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.1102512437358404e-07,
+  "candidates": 1064,
+  "kept": 167
+ },
+ {
+  "event": "20100227T06:34:11_MW_8.8",
+  "stations": 11,
+  "max_abs_diff_m": 1.1917114273174434e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.574538030794839e-06,
+  "candidates": 1064,
+  "kept": 201
+ },
+ {
+  "event": "20100404T22:40:43_MW_7.1",
+  "stations": 236,
+  "max_abs_diff_m": 1.4896392841468042e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 4.701360554700593e-08,
+  "candidates": 1064,
+  "kept": 759
+ },
+ {
+  "event": "20100406T22:15:01_MW_7.7",
+  "stations": 6,
+  "max_abs_diff_m": 2.9743194573939036e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 6.489902809280333e-07,
+  "candidates": 1064,
+  "kept": 535
+ },
+ {
+  "event": "20100509T05:59:41_MW_7.2",
+  "stations": 6,
+  "max_abs_diff_m": 1.1915588382649389e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.024811310484677e-06,
+  "candidates": 1064,
+  "kept": 495
+ },
+ {
+  "event": "20100527T17:14:46_MW_7.1",
+  "stations": 1,
+  "max_abs_diff_m": 9.201049810947382e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.94708589273668e-08,
+  "candidates": 1064,
+  "kept": 711
+ },
+ {
+  "event": "20100810T05:23:44_MW_7.2",
+  "stations": 1,
+  "max_abs_diff_m": 1.4411926263502295e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.1856460379888128e-07,
+  "candidates": 1064,
+  "kept": 731
+ },
+ {
+  "event": "20100903T16:35:47_MW_7.0",
+  "stations": 20,
+  "max_abs_diff_m": 1.4896392841468042e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 6.383734788345381e-07,
+  "candidates": 1064,
+  "kept": 754
+ },
+ {
+  "event": "20101025T14:42:22_MW_7.8",
+  "stations": 16,
+  "max_abs_diff_m": 2.9800415024539006e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.2007890784105605e-06,
+  "candidates": 1152,
+  "kept": 538
+ },
+ {
+  "event": "20101225T13:16:37_MW_7.3",
+  "stations": 7,
+  "max_abs_diff_m": 1.4881134047239897e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 8.641839561821764e-08,
+  "candidates": 1396,
+  "kept": 271
+ },
+ {
+  "event": "20110102T20:20:17_MW_7.2",
+  "stations": 26,
+  "max_abs_diff_m": 1.1915588382649389e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.6143664558961616e-06,
+  "candidates": 1428,
+  "kept": 547
+ },
+ {
+  "event": "20110309T02:45:20_MW_7.3",
+  "stations": 327,
+  "max_abs_diff_m": 1.1909484864958131e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 5.2193780372451524e-08,
+  "candidates": 1064,
+  "kept": 851
+ },
+ {
+  "event": "20110311T05:46:24_MW_9.0",
+  "stations": 355,
+  "max_abs_diff_m": 1.1865234395003199e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.773143804328264e-08,
+  "candidates": 1064,
+  "kept": 812
+ },
+ {
+  "event": "20110407T14:32:43_MW_7.1",
+  "stations": 350,
+  "max_abs_diff_m": 2.3834228546348868e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.0367619477037623e-05,
+  "candidates": 1064,
+  "kept": 820
+ },
+ {
+  "event": "20110624T03:09:39_MW_7.3",
+  "stations": 15,
+  "max_abs_diff_m": 5.947875969525285e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 4.939327436059951e-07,
+  "candidates": 1064,
+  "kept": 956
+ },
+ {
+  "event": "20110820T16:55:02_MW_7.0",
+  "stations": 14,
+  "max_abs_diff_m": 1.487541201328213e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.584166439893654e-07,
+  "candidates": 1064,
+  "kept": 281
+ },
+ {
+  "event": "20111023T10:41:22_MW_7.1",
+  "stations": 3,
+  "max_abs_diff_m": 3.7245750372782993e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.620798356315808e-08,
+  "candidates": 1144,
+  "kept": 286
+ },
+ {
+  "event": "20120110T18:36:59_MW_7.1",
+  "stations": 5,
+  "max_abs_diff_m": 1.19125366015993e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.6738732042107894e-06,
+  "candidates": 1064,
+  "kept": 557
+ },
+ {
+  "event": "20120320T18:02:47_MW_7.4",
+  "stations": 12,
+  "max_abs_diff_m": 3.722667687999781e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.112136772550928e-08,
+  "candidates": 1064,
+  "kept": 352
+ },
+ {
+  "event": "20120325T22:37:06_MW_7.1",
+  "stations": 21,
+  "max_abs_diff_m": 1.1903381347266873e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.0893627836781772e-07,
+  "candidates": 1064,
+  "kept": 393
+ },
+ {
+  "event": "20120411T08:38:36_MW_8.7",
+  "stations": 3,
+  "max_abs_diff_m": 2.9792785682936085e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.2364269484045523e-06,
+  "candidates": 1064,
+  "kept": 503
+ },
+ {
+  "event": "20120827T04:37:19_MW_7.4",
+  "stations": 20,
+  "max_abs_diff_m": 1.0046005249897405e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 6.5188822784206e-08,
+  "candidates": 1064,
+  "kept": 320
+ },
+ {
+  "event": "20120905T14:42:07_MW_7.5",
+  "stations": 22,
+  "max_abs_diff_m": 7.450103756134752e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.0258509454371776e-07,
+  "candidates": 1064,
+  "kept": 305
+ },
+ {
+  "event": "20121028T03:04:08_MW_7.8",
+  "stations": 10,
+  "max_abs_diff_m": 7.448196420734021e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 9.507313252859408e-08,
+  "candidates": 1168,
+  "kept": 906
+ },
+ {
+  "event": "20121107T16:35:46_MW_7.3",
+  "stations": 6,
+  "max_abs_diff_m": 7.0257187012590094e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 4.523249454497331e-08,
+  "candidates": 1208,
+  "kept": 231
+ },
+ {
+  "event": "20121207T08:18:23_MW_7.2",
+  "stations": 277,
+  "max_abs_diff_m": 2.3840332019631205e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 5.600622215233648e-07,
+  "candidates": 1328,
+  "kept": 1188
+ },
+ {
+  "event": "20130105T08:58:19_MW_7.5",
+  "stations": 16,
+  "max_abs_diff_m": 1.4797210678985095e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.57465054211552e-07,
+  "candidates": 1084,
+  "kept": 191
+ },
+ {
+  "event": "20130830T16:25:02_MW_7.0",
+  "stations": 2,
+  "max_abs_diff_m": 7.449150074556599e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.637326453467903e-07,
+  "candidates": 1064,
+  "kept": 996
+ },
+ {
+  "event": "20130925T16:42:43_MW_7.0",
+  "stations": 9,
+  "max_abs_diff_m": 3.6621093796318505e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 8.072506915021834e-08,
+  "candidates": 1064,
+  "kept": 795
+ },
+ {
+  "event": "20131025T17:10:19_MW_7.1",
+  "stations": 210,
+  "max_abs_diff_m": 2.3837280238581116e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.618827236343701e-06,
+  "candidates": 1152,
+  "kept": 768
+ },
+ {
+  "event": "20131125T06:27:33_MW_7.0",
+  "stations": 1,
+  "max_abs_diff_m": 3.7212371795103394e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 8.340845703319427e-08,
+  "candidates": 1276,
+  "kept": 717
+ },
+ {
+  "event": "20140310T05:18:13_MW_7.0",
+  "stations": 246,
+  "max_abs_diff_m": 4.768066403926241e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.5095355052265704e-07,
+  "candidates": 1064,
+  "kept": 974
+ },
+ {
+  "event": "20140413T12:36:19_MW_7.4",
+  "stations": 1,
+  "max_abs_diff_m": 1.4713287366241445e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.446873505932756e-07,
+  "candidates": 1064,
+  "kept": 650
+ },
+ {
+  "event": "20140418T14:27:24_MW_7.2",
+  "stations": 9,
+  "max_abs_diff_m": 3.7112236062064596e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 6.40244502965705e-08,
+  "candidates": 1064,
+  "kept": 210
+ },
+ {
+  "event": "20140419T13:28:00_MW_7.4",
+  "stations": 1,
+  "max_abs_diff_m": 7.445335375999562e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.861959685135077e-07,
+  "candidates": 1064,
+  "kept": 649
+ },
+ {
+  "event": "20140524T09:25:03_MW_7.0",
+  "stations": 75,
+  "max_abs_diff_m": 1.0036849975580964e-06,
+  "missing_in_grid": 2,
+  "stack_rel_diff": 9.032901393408391e-07,
+  "candidates": 1064,
+  "kept": 50
+ },
+ {
+  "event": "20141014T03:51:34_MW_7.2",
+  "stations": 16,
+  "max_abs_diff_m": 1.4898300149113197e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 6.062284207474478e-08,
+  "candidates": 1108,
+  "kept": 137
+ },
+ {
+  "event": "20141115T02:31:41_MW_7.1",
+  "stations": 1,
+  "max_abs_diff_m": 2.4714469915032566e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 5.965679322358536e-08,
+  "candidates": 1236,
+  "kept": 433
+ },
+ {
+  "event": "20150425T06:11:25_MW_7.9",
+  "stations": 22,
+  "max_abs_diff_m": 1.4900207512269503e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 7.398409596605266e-07,
+  "candidates": 1064,
+  "kept": 350
+ },
+ {
+  "event": "20150512T07:05:19_MW_7.3",
+  "stations": 11,
+  "max_abs_diff_m": 5.955505377741588e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.6729456712307823e-06,
+  "candidates": 1064,
+  "kept": 472
+ },
+ {
+  "event": "20150916T22:54:32_MW_8.3",
+  "stations": 42,
+  "max_abs_diff_m": 0.02283399954557419,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 0.0002557255153306257,
+  "candidates": 1064,
+  "kept": 338
+ },
+ {
+  "event": "20151207T07:50:05_MW_7.4",
+  "stations": 1,
+  "max_abs_diff_m": 2.920532227168593e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 6.860668026324935e-07,
+  "candidates": 1324,
+  "kept": 1304
+ },
+ {
+  "event": "20160416T23:58:36_MW_7.8",
+  "stations": 9,
+  "max_abs_diff_m": 7.445335375999562e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.253118907096812e-07,
+  "candidates": 1064,
+  "kept": 696
+ },
+ {
+  "event": "20160819T07:32:22_MW_7.4",
+  "stations": 1,
+  "max_abs_diff_m": 1.8503665891178578e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.0722207216008061e-07,
+  "candidates": 1064,
+  "kept": 1005
+ },
+ {
+  "event": "20160901T16:37:57_MW_7.1",
+  "stations": 94,
+  "max_abs_diff_m": 2.964401246696724e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.1036916967866915e-07,
+  "candidates": 1064,
+  "kept": 1008
+ },
+ {
+  "event": "20161113T11:02:56_MW_7.9",
+  "stations": 97,
+  "max_abs_diff_m": 2.9792785682936085e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.0951527234297294e-07,
+  "candidates": 1232,
+  "kept": 1141
+ },
+ {
+  "event": "20161208T17:38:46_MW_7.9",
+  "stations": 1,
+  "max_abs_diff_m": 1.4894485478311736e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.5720011845342275e-06,
+  "candidates": 1332,
+  "kept": 1106
+ },
+ {
+  "event": "20161225T14:22:27_MW_7.6",
+  "stations": 13,
+  "max_abs_diff_m": 7.444381722176985e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.9449719638014507e-07,
+  "candidates": 1400,
+  "kept": 515
+ },
+ {
+  "event": "20170717T23:34:13_MW_8.0",
+  "stations": 1,
+  "max_abs_diff_m": 7.444381722176985e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 4.3383794235879127e-07,
+  "candidates": 1064,
+  "kept": 1032
+ },
+ {
+  "event": "20170908T04:49:19_MW_8.1",
+  "stations": 9,
+  "max_abs_diff_m": 3.7231445287888576e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 5.1129422053666574e-08,
+  "candidates": 1064,
+  "kept": 571
+ },
+ {
+  "event": "20170919T18:14:38_MW_7.1",
+  "stations": 30,
+  "max_abs_diff_m": 1.1816406253473133e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 6.115220835146696e-07,
+  "candidates": 1064,
+  "kept": 434
+ },
+ {
+  "event": "20171112T18:18:17_MW_7.3",
+  "stations": 1,
+  "max_abs_diff_m": 1.487541201328213e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 7.566450539285396e-07,
+  "candidates": 1224,
+  "kept": 1054
+ },
+ {
+  "event": "20180110T02:51:33_MW_7.4",
+  "stations": 4,
+  "max_abs_diff_m": 3.6683082543786938e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 4.697588276141233e-08,
+  "candidates": 1064,
+  "kept": 702
+ },
+ {
+  "event": "20180114T09:18:45_MW_7.1",
+  "stations": 2,
+  "max_abs_diff_m": 2.9773712162395327e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.1586245233670108e-06,
+  "candidates": 1064,
+  "kept": 554
+ },
+ {
+  "event": "20180123T09:31:40_MW_7.9",
+  "stations": 26,
+  "max_abs_diff_m": 1.4900207512269503e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.16625508291738e-07,
+  "candidates": 1064,
+  "kept": 591
+ },
+ {
+  "event": "20180216T23:39:39_MW_7.2",
+  "stations": 26,
+  "max_abs_diff_m": 1.1813354472423043e-07,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 7.407546308970467e-08,
+  "candidates": 1064,
+  "kept": 596
+ },
+ {
+  "event": "20180829T03:51:56_MW_7.1",
+  "stations": 9,
+  "max_abs_diff_m": 2.975845336816718e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.3012392412571323e-07,
+  "candidates": 1064,
+  "kept": 507
+ },
+ {
+  "event": "20181130T17:29:29_MW_7.1",
+  "stations": 39,
+  "max_abs_diff_m": 1.4900207512269503e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.573041393801935e-07,
+  "candidates": 1296,
+  "kept": 394
+ },
+ {
+  "event": "20181205T04:18:08_MW_7.5",
+  "stations": 15,
+  "max_abs_diff_m": 2.978134150399825e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.377599744775979e-07,
+  "candidates": 1316,
+  "kept": 493
+ },
+ {
+  "event": "20190615T22:55:04_MW_7.3",
+  "stations": 1,
+  "max_abs_diff_m": 7.441520677442526e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 2.973840687859885e-07,
+  "candidates": 1064,
+  "kept": 906
+ },
+ {
+  "event": "20200128T19:10:24_MW_7.8",
+  "stations": 6,
+  "max_abs_diff_m": 3.7059783991599815e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.2052372482876783e-07,
+  "candidates": 1064,
+  "kept": 541
+ },
+ {
+  "event": "20200325T02:49:21_MW_7.5",
+  "stations": 1,
+  "max_abs_diff_m": 7.441520677442526e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 3.246035352606882e-07,
+  "candidates": 1064,
+  "kept": 763
+ },
+ {
+  "event": "20200623T15:29:04_MW_7.4",
+  "stations": 17,
+  "max_abs_diff_m": 7.445335375999562e-09,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 9.50671193034934e-08,
+  "candidates": 1064,
+  "kept": 422
+ },
+ {
+  "event": "20200722T06:12:44_MW_7.8",
+  "stations": 41,
+  "max_abs_diff_m": 1.4900207512269503e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 7.267322960122575e-07,
+  "candidates": 1064,
+  "kept": 1032
+ },
+ {
+  "event": "20200818T22:29:24_MW_7.0",
+  "stations": 8,
+  "max_abs_diff_m": 2.9800415024539006e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 1.2079039599204766e-06,
+  "candidates": 1064,
+  "kept": 686
+ },
+ {
+  "event": "20201019T20:54:38_MW_7.6",
+  "stations": 39,
+  "max_abs_diff_m": 1.4900207512269503e-08,
+  "missing_in_grid": 0,
+  "stack_rel_diff": 8.566723071708916e-07,
+  "candidates": 1132,
+  "kept": 1114
+ }
+]
