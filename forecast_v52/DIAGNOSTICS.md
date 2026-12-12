@@ -7,3 +7,11 @@ regional report (under one minute, one minute to under one hour, at least one ho
 Include every control, even where a group has no test events. Divide contributions
 by the **whole task** event count to preserve additivity. These are descriptive,
 post hoc checks. They cannot establish a mechanism or justify a new model choice.
+
+After the SCEDC M3.0 and San Jacinto fits, add a negative control on the same
+three synthetic SCEDC M3.0 catalogs as V5.1 (seeds 1003, 2003, 3003). Supply
+the generating parameters and continuous prior history, then bin query events
+and controls identically. Compare every arm to the generating ETAS model.
+A systematic advantage in this setting would need investigation. This checks
+the correction and control sampling. The common base cell mass cancels and
+the simulations do not test the inverse jitter or quadrature code.
