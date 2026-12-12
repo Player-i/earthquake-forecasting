@@ -1,18 +1,65 @@
 # earthquake-forecasting
 
+**[V5.10](#v510-in-southern-california) improved likelihood per report by 40.64%**
+over the strongest ETAS variant we tested. This is the median gain across
+three magnitude thresholds in a retrospective Southern California test.
+
 Short-term earthquake forecasting experiments built around ETAS, the standard model of how earthquakes trigger
-aftershocks. The main result is a learned correction to ETAS (called v3 here). It beats ETAS on the public
-EarthquakeNPP benchmark and in pre-registered global hindcasts. The repository also keeps the negative results:
+aftershocks. A learned correction to ETAS (v3) beat the tested ETAS references on seven California tasks.
+The archived global hindcasts need a fresh evaluation. Three negative results remain part of the record.
 
-- a GPS earthquake-precursor claim that did not survive a stronger test;
-- GPS slow slip that did not improve forecasts;
-- a newer model (v4) that lost its own pre-registered test.
+- A GPS earthquake-precursor claim failed a stronger test.
+- The GPS slow-slip experiment did not establish an improvement.
+- A newer model (v4) lost its own pre-registered comparison with v3.
 
-Everything here is retrospective: past data and held-out test periods, with no live forecasts yet.
+These experiments are retrospective. Live performance is unknown.
 
 ## Main results
 
 ### EarthquakeNPP benchmark: 7 California catalogs
+
+[V5.8](https://github.com/Player-i/earthquake-forecasting/blob/6719e4dcc5dfdcb1d29569cd768fad35a8669687/results/v5.8/README.md) improved on V5.4 across all seven
+California tasks by a median **0.58%** in likelihood per report. These data
+informed the model design. When we [tested the changes on later years](https://github.com/Player-i/earthquake-forecasting/blob/6719e4dcc5dfdcb1d29569cd768fad35a8669687/results/v5.9/README.md),
+a simple 5% reduction in the forecast count did slightly better than the full
+V5.8 model at every threshold. That led us to test whether V5 could learn
+how much to adjust the count as new reports came in.
+
+### V5.10 in Southern California
+
+**V5.10 outscored all six ETAS alternatives at every magnitude threshold.**
+We replayed the 2020–2025 Southern California Earthquake Data Center catalog
+at three overlapping thresholds. Adaptive-background ETAS with the same
+30-day count adjustment as V5.10 was the strongest alternative each time.
+
+| Magnitude threshold | Reports | V5.10 gain per report | 95% interval |
+|---|---:|---:|---:|
+| M2.0 | 8,051 | +40.64% | +33.90% to +46.01% |
+| M2.5 | 3,074 | +41.09% | +33.50% to +48.48% |
+| M3.0 | 1,050 | +33.23% | +24.34% to +42.08% |
+
+V5.10 retains the V5.4 location model and adjusts the regional rate using
+completed 30-day periods. All models use the same reporting cells. The score
+rewards higher rates where and when earthquakes occur
+and penalizes excess expected events. The percentages measure the gain in
+likelihood per report. They do not measure how often a forecast was correct.
+
+Against adaptive ETAS without the count adjustment, the median gain was **52.88%**.
+With the adjustment on both sides, the median gain was **40.64% (1.406×)**. The
+descriptive 95% interval was **+33.02% to +45.65%** using a paired bootstrap
+that resampled the same 180-day periods across thresholds.
+
+We treated revised reports as available at the time of each earthquake.
+Earlier results informed the model design. This comparison covers one
+region and one family of alternatives. Live performance and worldwide
+ranking remain open questions.
+
+[Six-way comparison](https://github.com/Player-i/earthquake-forecasting/blob/6719e4dcc5dfdcb1d29569cd768fad35a8669687/results/v5.10/comparison/README.md) ·
+[V5.10 method and chart](https://github.com/Player-i/earthquake-forecasting/blob/6719e4dcc5dfdcb1d29569cd768fad35a8669687/results/v5.10/README.md) ·
+[Data and setup](https://github.com/Player-i/earthquake-forecasting/blob/6719e4dcc5dfdcb1d29569cd768fad35a8669687/results/v5.9/REPRODUCE.md) ·
+[Research PR #6](https://github.com/Player-i/earthquake-forecasting/pull/6)
+
+### V3 on the original seven California tasks
 
 EarthquakeNPP ([Stockman, Lawson and Werner 2026](https://arxiv.org/abs/2410.08226), TMLR) fixes train, validation
 and test windows for each catalog and provides a fitted ETAS model. None of the five neural point processes in the
@@ -25,10 +72,10 @@ window was scored once.
 - The gain is the test log-likelihood per earthquake, in natural-log units, with 95% intervals from a 30-day block
   bootstrap.
 - A gain of 0.25 means the observed earthquakes were e^0.25 = 1.28x more likely under v3.
-- The strongest ETAS is ETAS refit with an adaptive background map, in the style of Helmstetter et al. (2007). It is
-  the best ETAS version on every catalog.
+- The strongest ETAS in this earlier comparison used an adaptive background map
+  in the style of Helmstetter et al. (2007). It did not use the newer V5.10 count update.
 
-| Catalog | Test quakes | Gain over the benchmark's ETAS | Gain over the strongest ETAS we built |
+| Catalog | Test quakes | Gain over the benchmark's ETAS | Gain over the strongest ETAS in the V3 test |
 |---|---|---|---|
 | ComCat, M2.5 | 21,889 | +0.306 (0.270 to 0.344) | +0.176 (0.145 to 0.210) |
 | SCEDC, M2.0 | 13,062 | +0.596 (0.556 to 0.617) | +0.504 (0.423 to 0.542) |
