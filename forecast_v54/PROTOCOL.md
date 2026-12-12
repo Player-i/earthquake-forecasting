@@ -86,3 +86,21 @@ test. These intervals do not imply that adjacent months are independent.
 Require positive full score against the unmodified and fixed-blur models
 with and without the busiest month before advocating further validation.
 Do not change model selection if an auxiliary threshold or horizon does better.
+
+### Implementation details fixed before the release comparison
+
+Use a common Cartesian approximation at 34.5° N and a 6,371 km Earth radius.
+After fitting revision and delay corrections on the full local histories,
+keep in-box parents. Use the same issue-time factors and blur for all seven
+days. Increase each parent's age by the forecast day index for the triggering
+integral. Widths combine by addition of variances. Use one pair of coefficients
+shared across all days within each horizon, fitted separately by arm, horizon
+and threshold. Match the total training count, then maximize the training
+log likelihood over the fraction assigned to triggers (0 to 1−1e−8) to
+retain some background. Pick the base width separately per horizon and
+threshold, preferring the smaller value for equal maxima. Apply that width
+to all arms. The correction model and coefficient fit share training data.
+All evaluation inputs to the forecast must come from older releases.
+
+For A, each earlier report's visibility gap uses its own 96 strictly
+earlier neighbors in time, making the nested history longer than 96.
