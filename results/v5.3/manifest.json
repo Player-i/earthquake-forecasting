@@ -1,0 +1,42 @@
+{
+  "experiment": "v5.3",
+  "outputs": {
+    "calibration.json": "9eab3faf254381654db1ee10ff00c484e4ac4413281b4bbcabbd4608aace1ac2",
+    "ci15296281.csv": "b74b111d7c94b386779adc2c59ee4039d244da6c4a40bc38d85617c351e532f7",
+    "ci15481673.csv": "7dc3933ce5e5221190c21a1ae729a07ba051b6c9b1e2450e43278b4faf44ed3c",
+    "ci37374687.csv": "92de283685082d9486f785615820fd0153e35d263633128c8a31bb723dbcbdc4",
+    "ci38167848.csv": "dd52be23c1b557ad60a45ab329eb3b55c5dcac0de90ca7aea991e46603d42bcd",
+    "ci38457511.csv": "d30a16f28deb3300a6e99ce6aa67cbdc53930787db04a2ffe6875fdbf8da4c98",
+    "ci38695658.csv": "e13f35679462af04fb84f19bd3cab4ba9dc5434cadbd3d86874477964f560bbb",
+    "ci40731623.csv": "699a41a5a2cc9eb99c1b449b9440b5718e415379a7b0edcdb5e2560dd8a5a09b",
+    "ci40865184.csv": "087a22be57591575c47bb46093a736c2c4923567b035cd1474d9f41f616a3e7a",
+    "curves.csv": "09e651d1ec8fd8313f41406fef34c45a5b3e0a551e339a856bc2444945f856c2",
+    "quality.csv": "aa2a6c07d2af0238ce1efa563cb25bc10d5cfd8bcde94ec62ca9242fa7c31931",
+    "scores.csv": "c447564257f493120abbc794153d99621f6566adeb55f96366a83190b4f0ffa2",
+    "summary.csv": "754efd7cf535b2d2d0d6eefbdc6f5339d42f48e4898df213682aa7860c45c9ce"
+  },
+  "python": "3.12.16",
+  "sources": {
+    "PROTOCOL.md": "ce3a7193844b1ea79b0951e0aaa4bc2fe92dc9618ff4d9fc3490fae4a9fabe72",
+    "__init__.py": "c7bd0b76bb58e5fc58f2b9c834dfb99dbd366887d7cbf9bc8876718636708626",
+    "analysis.py": "9f053f5bef7d8f4b1c00dad9a7d2a19a5da11d5a33554b9c357422a9716700db",
+    "archive.py": "39d2c9ec95a1d52ed659671b5bb4670ae99e1954593a274679c21d1c29915341",
+    "experiment.py": "53779573db2bd338bd7fc957a031d849ff769c00cc68588c7986cb68787a35f2",
+    "inputs.json": "b6cbb2e69668f9b037269364977e98750f948f03a4de4ee1bfd523902b90adfd",
+    "pickers.py": "427a1648ed3980597561af282c37490586a39d9e0fb0bbe7f116b0ffe10ae3ff",
+    "requirements.txt": "a2900c6ebc9745787684610f68377176654e47f64d76104c8d531c318db17929",
+    "run.py": "dec9742e014d6f42778b120a3e5bbb830a271cf8ed82cf9a52d6be9d256ab6da"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "obspy": "1.5.2",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "seisbench": "0.13.0",
+    "torch": "2.9.1+cpu"
+  },
+  "weights": {
+    "instance.json.v2": "d0f33eb054818b6eef1dcf090947f7239b68f290c2e9180d9a807df325300182",
+    "instance.pt.v2": "dddcc3d872106a8cd2013ce7a035c972a7f435749b5c02a015efd5ce3767da6d"
+  }
+}

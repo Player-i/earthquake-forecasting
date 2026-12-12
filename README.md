@@ -12,6 +12,19 @@ These experiments are retrospective. Live performance is unknown.
 
 ## Latest experiment
 
+[V5.3](results/v5.3/README.md) tests how often small seismic signals can be detected in recorded
+background shaking. We injected scaled copies of nearby earthquake waveforms into data from 24
+California stations. On four held-out sequences, PhaseNet recovered 543 of 768 weak probes in
+matched recordings from a week earlier and 0 of 768 at delays of 10–60 seconds after the larger
+events. At 10–20 minutes the counts were 284 and 113 out of 384 respectively.
+
+Adding measured noise to strength and elapsed time cut recovery log loss by 62.4% on the held-out
+post-event windows. The [protocol](forecast_v53/PROTOCOL.md) and [replay instructions](results/v5.3/README.md#reproduce)
+describe both detection pipelines and their limits. This detector study leaves the earthquake
+forecast scores unchanged.
+
+## Latest earthquake forecast comparison
+
 [V5.2](results/v5.2/README.md) restores reported coordinates and scores earthquakes and comparison
 points on the same spatial grid. On the seven California tasks the median likelihood gain per event
 over adaptive ETAS was 1.180× for the refitted V3, 1.245× with geometry and 1.247× for the fixed pool.
@@ -132,6 +145,7 @@ Reports: [forecast_v3_report.md](results/forecast_v3_report.md) and
 
 | Folder | Contents |
 |---|---|
+| `forecast_v53/` | Waveform injection, paired controls and detection calibration |
 | `forecast_v52/` | Restored catalog reports, clipped cell scoring, cross-field features and paired comparisons |
 | `forecast_v5/` | Fixed California comparison, historical neighbor geometry, strict event timing and paired scores |
 | `forecast_v4/npp/` | EarthquakeNPP benchmark: v3's method, ETAS with fixed and adaptive background maps, re-scoring, gain breakdown |
