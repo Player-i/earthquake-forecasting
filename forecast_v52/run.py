@@ -14,6 +14,7 @@ from forecast_v5.learner import ROOT, npp, settings
 from forecast_v5.run import digest, verify_inputs
 from .catalog import adaptive, fit_bases
 from .cells import event_logs
+from .diagnostics import attribute
 from .evaluate import score
 from .models import fit_all
 from .queries import make_base, resolution, rows
@@ -32,7 +33,7 @@ def evaluate(data, plain, local, bases, test, multipliers, alpha, cells, threads
                 quadrature={k: v[1] for k, v in cells.items()}, threads=threads,
                 controls=int((~test.is_target).sum()), test_events=len(data["test_idx"]),
                 tied_pairs=int((np.diff(data["t"]) == 0).sum()))
-    return blocks, summarize(blocks, errors), meta
+    return blocks, summarize(blocks, errors), meta, attribute(data, test, multipliers)
 
 
 def run_task(work, name):
@@ -50,7 +51,8 @@ def run_task(work, name):
 
 def sources(tasks):
     files = [ROOT / "requirements.txt", ROOT / "results/npp_frozen_hashes.txt",
-             ROOT / "forecast_v52/PROTOCOL.md", ROOT / "etasfast/build.sh"]
+             ROOT / "forecast_v52/PROTOCOL.md", ROOT / "forecast_v52/DIAGNOSTICS.md",
+             ROOT / "etasfast/build.sh"]
     for folder in ("forecast_v5", "forecast_v52", "forecast_v4/npp", "etasfast/etasfast", "etasfast/csrc"):
         files.extend(f for f in (ROOT / folder).iterdir()
                      if f.suffix in (".py", ".c", ".h") and not f.name.startswith("test_"))
@@ -63,6 +65,7 @@ def sources(tasks):
 def save(output, inputs, results):
     blocks = pd.concat([r[0] for r in results.values()], ignore_index=True)
     summary = pd.concat([r[1] for r in results.values()], ignore_index=True)
+    diagnostics = pd.concat([r[3] for r in results.values()], ignore_index=True)
     manifest = dict(experiment="v5.2", inputs=inputs, sources=sources(results),
                     python=platform.python_version(),
                     packages={k: version(k) for k in ("numpy", "scipy", "scikit-learn", "pandas", "shapely")},
@@ -71,7 +74,8 @@ def save(output, inputs, results):
     output.mkdir(parents=True, exist_ok=False)
     blocks.to_csv(output / "blocks.csv", index=False)
     summary.to_csv(output / "summary.csv", index=False)
-    manifest["outputs"] = {file: digest(output / file) for file in ("blocks.csv", "summary.csv")}
+    diagnostics.to_csv(output / "attribution.csv", index=False)
+    manifest["outputs"] = {file: digest(output / file) for file in ("blocks.csv", "summary.csv", "attribution.csv")}
     (output / "manifest.json").write_text(json.dumps(manifest, indent=2, sort_keys=True, allow_nan=False) + "\n")
     print(summary.query("model == 'v52'").to_string(index=False))
 
