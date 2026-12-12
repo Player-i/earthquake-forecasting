@@ -15,3 +15,10 @@ and controls identically. Compare every arm to the generating ETAS model.
 A systematic advantage in this setting would need investigation. This checks
 the correction and control sampling. The common base cell mass cancels and
 the simulations do not test the inverse jitter or quadrature code.
+
+Also reverse the half-cell tie convention on San Jacinto, the first completed
+task with a positive 180-day interval against geometry and frequent boundary
+ties. Hold the bin sizes and past reports fixed. Repeat training, scoring and
+integration with ties going toward negative infinity in both coordinates.
+This deliberately selected sensitivity check is separate from the seven-task
+table. Reversing the tie rule does not cover all possible shifts of the grid.
