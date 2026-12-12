@@ -61,3 +61,24 @@ noise alone. They do not measure variation across different catalogs.
 
 Catalog credit goes to the [Southern California Earthquake Data Center](https://doi.org/10.7909/C3WD3xH1)
 and [Southern California Seismic Network](https://doi.org/10.7914/SN/CI).
+
+## How much does numerical integration matter?
+
+A second calculation kept the forecasts, fitted trees, update path, observed
+event rewards and six reference scores fixed. It changed the assessment
+integration seed to 875321 and doubled the draws to ten per expected event.
+The median advantage was **39.99%** for January–November and **40.37%** in
+November alone. The winning model stayed the same on every task. The
+estimated margin moved by five to six percentage points. Use the original
+precommitted estimate as primary and avoid treating two decimals as precision.
+This is separate from the second calibration stream in the table above.
+
+A fresh single-thread refit from the pinned sources on M3.0 reproduced the
+original gain ratios to within 3.2e−11 and the changed integration run to
+within 4e−12. This is a second computation in the same environment.
+
+See the [integration sensitivity](assessment.csv). Recreate it with
+
+```bash
+python -m forecast_external.assessment --archive "$out/annual"
+```
