@@ -49,7 +49,7 @@ if PHASE == "inputs":
 
 elif PHASE == "score":
     extra = sorted(glob.glob(f"{OUT}/inputs_recast_{PERIOD}_{dname}.pkl") + glob.glob(f"{OUT}/inputs_fern_{PERIOD}_{dname}.pkl"))
-    inp = h2h.merge_inputs([main_path] + extra)
+    inp = h2h.merge_final_inputs([main_path] + extra, PERIOD, DELAY)
     h2h.save_inputs(inp, f"{OUT}/inputs_all_{PERIOD}_{dname}.pkl")
     res = h2h.score_h2h(inp)
     res.to_csv(f"{OUT}/h2h_{PERIOD}_{dname}.csv", index=False)
