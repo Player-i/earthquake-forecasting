@@ -1,5 +1,10 @@
 # V5.10 · Learn the regional event count from completed periods
 
+**Updated comparison.** Giving adaptive ETAS the same 30-day count rule
+reduced V5.10’s median lead from 52.88% to **40.64%** on the same reports.
+See the [six matched comparisons](comparison/README.md). The original
+results below retain the previous adaptive ETAS baseline.
+
 **The learned count correction beat the fixed 5% reduction on all three
 later Southern California tasks.** It improved the likelihood per report
 by 0.66%, 1.80% and 1.81% respectively. All six 95% paired intervals for

@@ -12,6 +12,12 @@ These experiments are retrospective. Live performance is unknown.
 
 ## Latest forecast comparison
 
+[Matched V5.10 comparison](results/v5.10/comparison/README.md) · When the
+ETAS alternatives received the same count update, V5.10's median likelihood
+per report was **40.64% higher** than the strongest of the six alternatives.
+The 180-day block bootstrap interval was **33.02% to 45.65%**. The original
+adaptive ETAS comparison below used no online count adjustment.
+
 [V5.10](results/v5.10/README.md) updates the expected number of earthquakes
 using only completed 30-day periods. On three overlapping Southern California
 catalogs from 2020 through 2025, it gained **1.48% to 3.16%** in likelihood
