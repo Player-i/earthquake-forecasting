@@ -98,7 +98,7 @@ def main(W, name, seed0=100):
             f = npp.f_of(m, Fva) + m.alpha_
             a, b = npp.gain_terms(Fva, f)
             g = (a.sum() - b.sum()) / nva
-            se = np.sqrt(np.sum(b ** 2)) / nva
+            se = npp.fixed_count_se(b, nva)
             cand.append(dict(groups=gname, size=sname, val_gain=g, mc_se=se, alpha=m.alpha_))
             models[(gname, sname)] = (m, f)
             log(f"  G {gname:8s} {sname}: val gain {g:+.4f} per quake (MC se {se:.4f}), alpha {m.alpha_:+.3f}")
@@ -164,7 +164,7 @@ def main(W, name, seed0=100):
     bc = np.clip(np.searchsorted(edges, tc, side="right") - 1, 0, nb - 1)
     n_b = np.bincount(bi, minlength=nb).astype(float)
     LamB_b = B.expected_region(edges)
-    LamG_b = np.bincount(bc, weights=Lc * Gc, minlength=nb)
+    LamG_b = npp.corrected_integrals(LamB_b, bc, Lc, Gc)
     LamM_b = C_te * np.diff(edges)
     w1, w2_, w3_ = w
     rate_v3 = w1 * G_ev * lam_te + w2_ * lam_te + w3_ * lamM_te
@@ -172,7 +172,7 @@ def main(W, name, seed0=100):
     LL_G_b = np.bincount(bi, weights=np.log(G_ev * lam_te), minlength=nb) - LamG_b
     LL_V_b = np.bincount(bi, weights=np.log(rate_v3), minlength=nb) - (w1 * LamG_b + w2_ * LamB_b + w3_ * LamM_b)
     LL_P_b = np.bincount(bi, weights=sc["LL"], minlength=nb)          # benchmark's ETAS per event (plane)
-    mc_se_G = float(np.sqrt(np.sum((Lc * Gc) ** 2)) / n_test)
+    mc_se_G = npp.fixed_count_se(Lc * (Gc - 1.0), n_test)
     tot = lambda x: float(x.sum() / n_test)
     # ground rates for tll: subsample of test quakes, points from the base's spatial density at each time
     rng = np.random.default_rng(seed0 + 5)
@@ -220,7 +220,7 @@ def main(W, name, seed0=100):
                 map_bw_km=bw, map_scores=dict(zip(map(str, BWS), sp)), use_map=bool(use_map), blend_w=list(map(float, w)),
                 val_ll=dict(base=ll_B, baseG=ll_G, blend2=ll2, blend3=ll3), alpha_final=m_fin.alpha_,
                 gain_v3_vs_ETASregion=[gain] + ci, gain_baseG_vs_ETASregion=[gainG] + ciG,
-                gain_v3_vs_ETASpublished=[gainP] + ciP, mc_se_G=mc_se_G, tll_sub_se=tll_se,
+                gain_v3_vs_ETASpublished=[gainP] + ciP, mc_se_G=mc_se_G, mc_se_v3=abs(w1) * mc_se_G, tll_sub_se=tll_se,
                 region_minus_plane_ETAS=res["ETAS_region"]["total"] - rep["total"],
                 best_neural=best_neu, best_neural_total=float(neu.total.max()), n_blocks=int(nb),
                 coarse_scales_val_gain=float(coarse_gain), n_features=len(m_fin.cols_))

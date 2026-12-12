@@ -1,10 +1,10 @@
 # Findings, in the order they happened
 
-The long-term goal was a large gain in earthquake forecasting from public data. Each step below says:
+The [v5.1 follow-up](results/v5.1/README.md) records the latest California comparison and its limitations.
+The global v3 and v4 numbers below are from the original archive. After the sampler fix both models
+need refitting and forward evaluation. No model has been validated in live use.
 
-- what was tried;
-- how it was tested;
-- what came out, including the parts that failed.
+The long-term goal is to improve earthquake forecasts from public data. Each section records a method, its test and the result, including unsuccessful experiments.
 
 **How the gains are measured.** Unless stated otherwise, a gain is the probability gain per target earthquake. It is
 the exponential of the mean log-likelihood difference per target, with the point-process integral included, so a
@@ -63,9 +63,10 @@ date shifts give 6.7 episodes and 14.5 false alarms (p < 0.001).
 - Each detection opened a 150-km alarm for the following 28 days.
 
 **Result: the test failed.**
-- Inside alarms, M5.5+ quakes came at the rate strong ETAS already expects: 18 against 18.6 expected in 2010-2019, and
-  15 against 9.7 in 2020-2026.
-- The fitted gain was 0.97, with p = 0.44.
+- The alarm windows contained 18 M5.5+ events against 18.6 expected in 2010–19, then 15 against 9.7 in 2020–26.
+- The training multiplier was 0.97. The test score was −0.17 with p = 0.44.
+- The historical peak detector can revise an earlier alarm using later observations. Treat the power and
+  effect estimates below as retrospective until the alarms are replayed in issue order.
 
 **The test had power.** A real doubling would have passed 75% of the time, and any boost is at most 1.6x (95% bound).
 
@@ -123,15 +124,16 @@ other fields added 1.039x (1.003 to 1.074), and their replication was not signif
 
 **Report:** `results/forecast_v2_report.md`.
 
-## 8. How much can the catalog give? About 1.2x
+## 8. Global catalog model search
 
-Models were stacked on strong ETAS and scored on years they never saw: 2005-2019, 1,396 M6+ quakes, 1-hour delay.
+The corrections used five held-out blocks from 2005–19 with 1,396 M6+ quakes and a one-hour delay.
+Training could include later years. The underlying ETAS fit used data through 2019.
 
-**Ceiling:** the best reached 1.19x per M6+ quake.
+The best tested correction reached 1.19× per M6+ quake. This leaves the theoretical limit open.
 
-**Bigger models only memorized:**
+The larger model showed a wider gap between training and held-out performance.
 
-| Model size | Years it was fitted on | Unseen years |
+| Model size | Fit years | Held-out correction folds |
 |---|---|---|
 | Large | 6.3x | 1.05x |
 | Small (best) | 1.43x | 1.19x |
@@ -143,8 +145,8 @@ days near the forecast point.
 
 ## 9. v3: the frozen test against strong ETAS (pre-registered)
 
-**Result:** on 1992-1999, a period nothing was fitted or tuned on, v3 beat strong ETAS by 1.20x per M6+ quake (1.15 to
-1.26; 703 quakes, 1-hour delay). That is right at the catalog ceiling.
+The original 1992–99 hindcast reported 1.20× per M6+ quake (1.15 to 1.26, 703 quakes, one-hour delay).
+Some earlier events could enter later training histories. The result remains provisional.
 
 **Report:** `results/forecast_v3_report.md`.
 
@@ -174,9 +176,9 @@ metric.
   0.11 to 0.50 per quake (1.11x to 1.66x), with every interval above zero.
 
 **Checks:**
-- An independent audit found no leak or scoring error.
+- The v3 score replay matched the archive. Upstream duplicate-location handling can depend on future events.
 - On 15 catalogs simulated from ETAS, the same recipe gained 0.000 to 0.010, and it never beat the true model.
-- Re-scoring from checksum-locked code matched to 1e-11.
+- The saved re-scoring rows match within 2e-11 nats per event.
 
 **Where the edge comes from:**
 - 60% to 79% of the edge comes from quakes more than a day after any large nearby quake. So it is not mainly missed
@@ -222,7 +224,7 @@ catalog-only 1.2x sits.
   they were.
 - **Compare against ETAS fed the same data with the same delay.** Headline "10x" gains came almost entirely from update
   speed.
-- **The earthquake catalog alone is nearly used up.** It gives about 1.2x over strong ETAS globally, more for small
-  California quakes. Large further gains need new measurements of the fault's state, not bigger models.
+- **Compare matched tasks.** The global model search leaves the theoretical limit open. On California
+  catalogs, test sensitivity to coordinate precision before attributing gains to earthquake physics.
 - **Null tests on simulated catalogs are cheap and catch leaks.** The benchmark result passed one.
-- **Negative results count.** The precursor and slow-slip tests ruled out two popular ideas, with their power stated.
+- **Negative results count.** Both GPS studies reported negative results under their specific test conditions.

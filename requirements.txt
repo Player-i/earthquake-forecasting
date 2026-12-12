@@ -11,6 +11,7 @@ etas==4.1.0
 threadpoolctl==3.7.0
 pillow==13.0.0
 pytest==9.1.1
+numba==0.68.1  # fastprecursor
 
 # The C libraries need gcc with OpenMP; they compile on first import.
 
