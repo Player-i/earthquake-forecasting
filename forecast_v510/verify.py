@@ -35,11 +35,11 @@ def check(root):
     if set(states.dataset) != set(run.transfer.TASKS):
         raise ValueError("Missing update sequences")
     for name in run.transfer.TASKS:
-        a, b = (t["blocks"].query("dataset == @name").reset_index(drop=True)
+        a, b = (t["blocks"].loc[t["blocks"].dataset == name].reset_index(drop=True)
                 for t in (previous, result))
         shared = ["start", "end", "events", "v54", "v58", "down", "adaptive"]
         np.testing.assert_allclose(a[shared], b[shared], atol=1e-8, rtol=0)
-        check_paths(b, states.query("dataset == @name").reset_index(drop=True))
+        check_paths(b, states.loc[states.dataset == name].reset_index(drop=True))
     return result
 
 

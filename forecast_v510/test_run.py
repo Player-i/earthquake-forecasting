@@ -42,3 +42,9 @@ def test_reconcile_scale_scores_and_detect_misalignment():
     blocks.loc[1, "v510"] += .01
     with pytest.raises(AssertionError):
         verify.check_paths(blocks, state)
+
+
+def test_published_forecasts_and_both_update_paths():
+    result = verify.check(run.panel.ROOT / "results")
+    assert len(result["blocks"]) == 222
+    assert len(result["summary"]) == 18
