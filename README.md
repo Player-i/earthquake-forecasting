@@ -12,6 +12,19 @@ These experiments are retrospective. Live performance is unknown.
 
 ## Latest experiment
 
+[V5.2](results/v5.2/README.md) restores reported coordinates and scores earthquakes and comparison
+points on the same spatial grid. On the seven California tasks the median likelihood gain per event
+over adaptive ETAS was 1.180× for the refitted V3, 1.245× with geometry and 1.247× for the fixed pool.
+The largest corrected pool gain was 1.470×. **V3 stays the reference.** The target was at least 1.5×
+on each task. The large SCEDC gains in the earlier point-location evaluation fell sharply.
+
+The [19 new features](forecast_v52/HYPOTHESES.md) test reporting recovery, interval patterns and spatial
+concentration. Averaging the forecasts helped more consistently than either feature family alone.
+See the [protocol](forecast_v52/PROTOCOL.md), [paired scores](results/v5.2/summary.csv) and
+[reproduction steps](results/v5.2/README.md#reproduction).
+
+## Earlier spatial experiment
+
 [V5.1](results/v5.1/README.md) adds local earthquake geometry and short-lag history to v3. In the
 retrospective replay it scored above v3 on all seven tasks. The median gain over adaptive ETAS rose from
 1.192× to 1.311×. Only two tasks reached the 1.5× target, both from the same Southern California catalog.
@@ -119,6 +132,7 @@ Reports: [forecast_v3_report.md](results/forecast_v3_report.md) and
 
 | Folder | Contents |
 |---|---|
+| `forecast_v52/` | Restored catalog reports, clipped cell scoring, cross-field features and paired comparisons |
 | `forecast_v5/` | Fixed California comparison, historical neighbor geometry, strict event timing and paired scores |
 | `forecast_v4/npp/` | EarthquakeNPP benchmark: v3's method, ETAS with fixed and adaptive background maps, re-scoring, gain breakdown |
 | `forecast_v4/` | Global head-to-head harness (`h2h/`), ETAS variants (`be/`), the learned correction (`corr/`), v4 (`v4/`), RECAST and FERN adapters (`ml/`) |
@@ -131,7 +145,7 @@ Reports: [forecast_v3_report.md](results/forecast_v3_report.md) and
 | `results/` | Every report, pre-registration, figure and result table, plus frozen models and checksum lists |
 | `research/` | Literature review of how other fields forecast rare events, with notes |
 | `history/` | Chronological archive of the 398 analysis cells behind all of the above |
-| `tools/` | Historical file checks, v5.1 score verification, simulations and location diagnostics |
+| `tools/` | Historical file checks, V5.1 and V5.2 score verification, simulations and location diagnostics |
 
 ## Reproducing
 
@@ -174,7 +188,8 @@ pipeline is still to do.
 **Checksums.** `python tools/verify_hashes.py` reads the original publication lists. Use commit
 `63226509df42a02b3ceda6a2115231a9efdeece6` for the original code, which already had some path substitutions.
 Later corrections change additional source hashes. Run `python tools/verify_v51.py` to reproduce the paired
-v5.1 scores from the committed blocks. Keep subsequent experiments in separate versioned directories.
+V5.1 scores from the committed blocks. Run `python tools/verify_v52.py` for V5.2. Keep subsequent experiments
+in separate versioned directories.
 
 ## Data and code from others
 
