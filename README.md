@@ -12,6 +12,32 @@ These experiments are retrospective. Live performance is unknown.
 
 ## Latest forecast comparison
 
+[Matched V5.10 comparison](results/v5.10/comparison/README.md) · When the
+ETAS alternatives received the same count update, V5.10's median likelihood
+per report was **40.64% higher** than the strongest of the six alternatives.
+The 180-day block bootstrap interval was **33.02% to 45.65%**. The original
+adaptive ETAS comparison below used no online count adjustment.
+
+[V5.10](results/v5.10/README.md) updates the expected number of earthquakes
+using only completed 30-day periods. On three overlapping Southern California
+catalogs from 2020 through 2025, it gained **1.48% to 3.16%** in likelihood
+per report over V5.4. It also beat a fixed 5% rate reduction on all three.
+Point estimates versus adaptive ETAS were **1.529× at M2.0**, **1.533× at
+M2.5** and **1.398× at M3.0**. No lower 95% bound cleared 1.5×. The later
+catalogs use revised local earthquakes and assume immediate reporting.
+See the [temporal transfer test](results/v5.9/README.md) and
+[reproduction guide](results/v5.9/REPRODUCE.md).
+
+On the original seven development tasks, [V5.8](results/v5.8/README.md)
+improved every point score by a median **0.58%** over V5.4 after examining
+earlier results. Most of that gain came from reducing the rate. The series
+also tested [adaptive weights and motion](results/v5.5/README.md),
+[the limits of fixed averaging](results/v5.6/README.md) and
+[spatial direction](results/v5.7/README.md). The V5.10 results above cover
+a different period and cannot replace the seven development scores.
+
+## Original seven-task comparison
+
 [V5.4](results/v5.4/README.md) tests sensitivity to location revisions and temporarily
 missing reports. Its fixed six-model forecast improved the retrospective likelihood per
 event over a matched V5.2 rerun on all seven California tasks. The median improvement

@@ -1,0 +1,5 @@
+rule,cutoff,calibration_n,calibration_alerts,calibration_ties,test_n,test_alerts,test_ties,calibration_rate,test_rate
+hard,0.9625471234321594,320,16,1,320,3,0,0.05,0.009375
+soft,0.9158274414143439,320,16,1,320,6,0,0.05,0.01875
+censored,0.9158274414143439,320,16,1,320,6,0,0.05,0.01875
+slide,0.06855623077465475,320,16,1,320,33,0,0.05,0.103125

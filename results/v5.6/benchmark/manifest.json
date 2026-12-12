@@ -1,0 +1,61 @@
+{
+  "outputs": {
+    "blocks.csv": "fd9d3904127309d34e0665e4942bb1165a297bd4e1083ede42b0f06535d9983c",
+    "diagnostics.csv": "83fc7654f4325739245e88120660300feea35aa4d52a329f6c3a2f05a7535b1f",
+    "effects.csv": "20f110113ee211d274e2551a8fc2d4d0f8cbabfe9c7a307408f8873e7557735e",
+    "summary.csv": "d8238c905c17ffb2e331f612820b2c5c2ccc5eb1594395dccc32fe62ba941545"
+  },
+  "sources": {
+    "forecast_v55/PROTOCOL.md": "5214dd0286552a2106f06c49e428be5280798e0a4843f1709a5198e7987d4228",
+    "forecast_v55/panel.py": "c8b43d7684577cc6126d78ce5951d71692f6ad00434188529d2850ab19e57ea3",
+    "forecast_v55/score.py": "7adf458c07a3f1e1fdf88d00ebca0d6857704b57805ba5209b41a5519358f294",
+    "forecast_v56/PROTOCOL.md": "e139c081973779ccf1d45e42e5c9e3701ce871f5dd587f7cfec19c301b11bbf2",
+    "forecast_v56/bound.py": "a5735cac9f4b8ec2c2a782d3ac1fd20738a6ccb375d6ed8440d304e72ea7570b",
+    "forecast_v56/rate.py": "b1f569efd66762456f75b843416c908c69112a849e75bf48511e69ccf411f18f",
+    "forecast_v56/run.py": "d490dd238168b1b203dd0715fe8ce4f866b8825d448661c69a61543a30ec2de6"
+  },
+  "tasks": {
+    "ComCat_25": {
+      "controls": 112017,
+      "panel_sha256": "707a3c3be31d9fabc97b95f64a32823bdcfd9e26ab6eaa58a7ff3a3309180ca3",
+      "parent_max_abs_block_nats": 1.8189894035458565e-12,
+      "replay_max_abs_block_nats": 3.529976311256178e-11
+    },
+    "SCEDC_20": {
+      "controls": 70180,
+      "panel_sha256": "19ace00b3175497480b378b629b147ce3596f2099963150c15976c07d4b3650d",
+      "parent_max_abs_block_nats": 4.547473508864641e-13,
+      "replay_max_abs_block_nats": 2.0081358798051951e-10
+    },
+    "SCEDC_25": {
+      "controls": 29194,
+      "panel_sha256": "25536fd359065495ab98e64d479c1cf6604c6f69a68404bed48814d183efb38c",
+      "parent_max_abs_block_nats": 1.8189894035458565e-12,
+      "replay_max_abs_block_nats": 7.182165973063093e-11
+    },
+    "SCEDC_30": {
+      "controls": 9991,
+      "panel_sha256": "189802f2bc4d84471915d4f4ff0f716e2a9fe7e3fa3cc5d79b556678a2b0580c",
+      "parent_max_abs_block_nats": 5.684341886080802e-14,
+      "replay_max_abs_block_nats": 6.892264536872972e-12
+    },
+    "SaltonSea_10": {
+      "controls": 19377,
+      "panel_sha256": "693bf9e8db926db874c5b214fe457f8e0f1b5853950f97332552797e65a1d64c",
+      "parent_max_abs_block_nats": 4.547473508864641e-13,
+      "replay_max_abs_block_nats": 4.135358722123783e-12
+    },
+    "SanJac_10": {
+      "controls": 21833,
+      "panel_sha256": "63ede040f3ee2b5486d899a982848c22f6933e08b8964e02981d88741772080e",
+      "parent_max_abs_block_nats": 4.547473508864641e-13,
+      "replay_max_abs_block_nats": 5.6203930398623925e-12
+    },
+    "WHITE_06": {
+      "controls": 115202,
+      "panel_sha256": "b25d589a4aee10f04c048e85ccdac68264c35c92e1142a1469df2eef7795c2ef",
+      "parent_max_abs_block_nats": 1.8189894035458565e-12,
+      "replay_max_abs_block_nats": 3.156230832246365e-11
+    }
+  }
+}
