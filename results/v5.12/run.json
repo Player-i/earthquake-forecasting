@@ -1,0 +1,21 @@
+{
+  "assessment_seeds": [
+    931038,
+    931039,
+    931040,
+    931041,
+    931042
+  ],
+  "fit_input_sha256": "ec1b6974d7fa006e5d8e7a94a010d514a63f6f880c31c27fc362b3a8dcab15cd",
+  "prior": {
+    "n": 1050,
+    "q": {
+      "adaptive": 1454.375065790347,
+      "regional": 1410.6200664395135,
+      "repeat": 1363.663576347121,
+      "v510": 1329.6848160701945
+    }
+  },
+  "reference_sha256": "558866798e2ad77cc99b23cb2f45a6491977e72a8d4e8ca23c17642e3004db1c",
+  "schedule_sha256": "b9d98f294dcb0c939906bc836740e14900b546c729fef658ca8098b93d0cf1a4"
+}
