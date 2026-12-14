@@ -1,0 +1,31 @@
+{
+  "outputs": {
+    "ablations.csv": "41035123593a1668aafbff52df8ef5dc86e7ad56dbc32d74d4b6117bd7f1deab",
+    "run.json": "0f57376ca32a981c810225968daedc69d4a1bc0d3708d3021854485146039216",
+    "summary.csv": "87ebf4a67e1891e49b6a63a213fbac2d6fdf6ddcc76333030bfd26819fc16e50",
+    "weeks.csv": "2e8cbb5770b0c455dace7a2297abf84843c57000423b70528406bc51722b84dd"
+  },
+  "sources": {
+    "challenge_issue/report.py": "5294c81b515b495b1d90150e4515a08e136423679731fdb0b1533dbaae9734c0",
+    "challenge_issue/run.py": "301c96ea36cdf92faddc6eaeb4a1c89f1989f97077215db064f29d876462440c",
+    "challenge_replication/refit.py": "76ebc9631eb20ac0c631f06442be311aa74b4e62278d550a7df204e7791f8c71",
+    "challenge_rolling/run.py": "2b1caa1b69192bd9349bdaab58df97e74a8dddfe9e41525dd3da6c1a06b0a823",
+    "forecast_v511/run.py": "0c34a569658a31f441cda6a81e8d71e9320fe73592a3b1ef975d71e4511de24f",
+    "forecast_v514/ARCHIVE.md": "884403d4b5c2f5f334670bb4df88a4299de88ec3db21022d94a96ddab24557a6",
+    "forecast_v514/PROTOCOL.md": "156f17b6ada55a703867047ac6b17f2995974c56ff3f5f146dd4d97de5e26a7e",
+    "forecast_v514/history.py": "8df84fb9d58c0f074a5a30edec1bbf6759168813e1bb0d7094a696b28922fcb8",
+    "forecast_v514/manifest.csv": "c9192490f0a5362e31629c8c40dc0737a868691d55e2e63bc03355dcede4b2ea",
+    "forecast_v514/report.py": "a6ad32218e56d2e0a11be153842907a45a7cd28ed72b30162427bd461e6d1e20",
+    "forecast_v514/run.py": "216e4c0d821a26abcd1296162c5ee6f9aebfd4fff7abc338677013b92c411fd9",
+    "forecast_v514/verify_releases.py": "02cd26ed058e4766c3ecee9d2e152b24bab9d0d4a978dc3839890840c9266cbd",
+    "forecast_v515/PROTOCOL.md": "34b2c5334272bf777292184c8728420c4b6274aac6f4da449dd6bafaa247ed41",
+    "forecast_v515/manifest.csv": "4b3bfd6d3a6366e3a0d4bcc68ee0fd7f49273a971d967051ab6e60b36d1769c5",
+    "forecast_v515/report.py": "68021435606afe7346ed4136e4742da8330154c1217dd90f726d8e3e41065230",
+    "forecast_v515/run.py": "557997b35466cd909cea58bb53bea9954caf6bd81e30558f0c19697eae2d94df",
+    "forecast_v515/verify_releases.py": "a163088c9c8b0022646f4f3e4f9caf4e55f8cae3747d2dc36214fc42333beffa",
+    "forecast_v52/cells.py": "ff592a348be3684c488ef19dea849e9ef4f3db2510dd74b37e50012095794ebe",
+    "forecast_v52/queries.py": "b0a4aa8179e11ff0da601a70bfda52701ff5f1f343a23da594158d82fd3136be",
+    "forecast_v54/archive.py": "3c0deb89b9316dddecfb26817c1f7b8d81229b155a202b3e444a5e925817cebc",
+    "forecast_v54/releases.csv": "7a94ded1fc73aad8c9836f7ea144fd8926c51b7a6c2f19ae9ef157a889a3ca85"
+  }
+}
