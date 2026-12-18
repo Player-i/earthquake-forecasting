@@ -49,7 +49,7 @@ Direct ComCat target retrieval uses original start/end for **30 days**,
 padded original spatial circle with exact original circle and depth
 recount, minmagnitude=2.95 and earthquake type, ID uniqueness,
 exclude mainshock aliases, half-open target interval, exact thresholds,
-limit 20,000 and reject a full response rather than risk truncation;
+default cap 20,000 and reject a full response rather than risk truncation;
 require response generated at least 28 days after t1. Pin response
 SHA256s before any scoring. Reuse independently implemented scalar
 haversine recount, require agreement at both thresholds. All raw data
@@ -70,3 +70,11 @@ Then use V5.23 fetch and download to WORK/idx58.csv and WORK/raw.
 Run python -m forecast_v558.study DATA WORK AUTUMN_RAW lock;
 commit manifest before collect, commit responses.csv before write,
 then verify. No raw catalogs or caches in Git.
+
+## Retrieval-only correction before any scoring
+
+The explicit FDSN `limit=20000` query returned HTTP 200 but omitted
+`metadata.count` (validation stopped before targets were stored). Use the
+same default-limit query as V5.55, which restores the count metadata;
+strictly require count to match the feature array and be below 20,000.
+No change to target cells, dates, outcomes, model or evaluation.

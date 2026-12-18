@@ -98,7 +98,7 @@ def collect(m,work):
             query=urlencode(dict(format="geojson",starttime=iso(row.t0),endtime=iso(row.t1),
                                 latitude=round(row.reg_lat,6),longitude=round(row.reg_lon,6),
                                 maxradiuskm=round(1.02*row.reg_radius+2,3),minmagnitude=2.95,
-                                eventtype="earthquake",orderby="time-asc",limit=20000))
+                                eventtype="earthquake",orderby="time-asc"))
             raw=check_output(["curl","-fsSL","--proto","=https","--max-time","45","--retry","2",
                               API+"?"+query])
             validate_payload(json.loads(raw),row)
