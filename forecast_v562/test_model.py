@@ -48,3 +48,13 @@ def test_prior_posterior_adapts_to_productivity():
     assert np.sum(active[2:])>np.sum(quiet[2:])
     with pytest.raises(ValueError):
         forecast([91],0,90,90,3.,30.)
+
+
+def test_category_roundoff_only():
+    from forecast_v562.synthetic import class_prob
+    x=class_prob([[1.+5e-15,.5],[.1,.1+5e-15]])
+    np.testing.assert_allclose(x.sum(axis=1),1.)
+    assert (x>0).all()
+    for p in ([[1.00001,.5]],[[.1,.2]],[[-.01,0.]]):
+        with pytest.raises(ArithmeticError):
+            class_prob(p)

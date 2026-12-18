@@ -105,3 +105,14 @@ python -m forecast_v562.synthetic verify
 
 Only aggregate summaries are retained, no simulated catalogs, official
 products, caches or individual predictions.
+
+## Numerical-only correction before any score access
+
+The first run stopped before writing the aggregate score table because
+one unchanged V5.47 probability exceeded one by 4.663e-15 under the
+variable-branching stress. A diagnostic repeated only the probability
+checks without reading simulated class labels or any scores. Permit
+at most 1e-12 of roundoff at the probability/nesting bounds, clip that
+roundoff, and retain the exact same category floor and normalization.
+Any larger violation still fails closed. Model, simulation seeds,
+scenarios, endpoints, comparison and advancement criteria unchanged.

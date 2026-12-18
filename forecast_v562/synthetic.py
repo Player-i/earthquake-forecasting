@@ -46,9 +46,16 @@ def generate(rng,scenario):
 
 def class_prob(p):
     p=np.asarray(p)
-    a=np.column_stack([1-p[:,0],p[:,0]-p[:,1],p[:,1]])
-    if not np.isfinite(a).all() or (a<0).any():
+    # Allow only floating-point roundoff on closed probability bounds.
+    # The high-activity stress run exposed an unchanged V5.47 sum
+    # 4.663e-15 above one; do not loosen substantive nesting checks.
+    tol=1e-12
+    if (not np.isfinite(p).all() or (p < -tol).any() or
+            (p > 1+tol).any() or (p[:,1] > p[:,0]+tol).any()):
         raise ArithmeticError('Incoherent nested probabilities')
+    p=np.clip(p,0.,1.)
+    p[:,1]=np.minimum(p[:,1],p[:,0])
+    a=np.column_stack([1-p[:,0],p[:,0]-p[:,1],p[:,1]])
     a=np.maximum(a,1e-6)
     return a/a.sum(axis=1,keepdims=True)
 
