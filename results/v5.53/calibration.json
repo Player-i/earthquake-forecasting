@@ -1,0 +1,9 @@
+{
+  "reserved_calibration_decisions": 124,
+  "late_revision_exclusions": 2,
+  "calibration_decisions": 122,
+  "calibration_sequences": 63,
+  "calibration_groups": 63,
+  "calibration_m3_hits": 5,
+  "calibration_m4_hits": 2
+}
