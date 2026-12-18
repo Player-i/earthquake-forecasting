@@ -1,7 +1,7 @@
 # V5.35 · California forecasts as issued by USGS
 
 [Protocol and version lock](https://github.com/Player-i/earthquake-forecasting/commit/b2a52aa43581e8a59750d3619ef87875ab60b241)
-· [Eligible forecasts](manifest.csv) · [Scores and controls](summary.csv)
+· [Eligible forecasts](manifest.csv) · [Scores and controls](summary.csv) · [New Zealand and China](AGENCIES.md)
 
 **The California sample does not establish a reliable advantage.**
 On twelve January–September 2026 decisions our fixed V5.29 model gained
