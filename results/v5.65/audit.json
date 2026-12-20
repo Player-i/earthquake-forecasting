@@ -1,0 +1,278 @@
+{
+  "candidates": [
+    {
+      "event": "nc75270551",
+      "status": "protected_origin"
+    },
+    {
+      "event": "nc75265261",
+      "status": "protected_origin"
+    },
+    {
+      "event": "us6000rmia",
+      "pairs": 42,
+      "products": 75,
+      "sha256": "61608ce6527ff566291caf354e6d0ee8a1bc883e16149799355e8303e4d8791d",
+      "status": "checked"
+    },
+    {
+      "event": "us6000rl31",
+      "pairs": 0,
+      "products": 56,
+      "sha256": "da3c06cf760ca674349b41a260dce34442670282b2ad2e4f8519dd8741ca03c7",
+      "status": "checked"
+    },
+    {
+      "event": "nc75240492",
+      "status": "protected_origin"
+    },
+    {
+      "event": "us7000qxs1",
+      "pairs": 66,
+      "products": 75,
+      "sha256": "214e264fe2fc5d88a75c3e0955ec56205304e0284a94562ba61a54fe0a35f746",
+      "status": "checked"
+    },
+    {
+      "event": "uu80117176",
+      "pairs": 67,
+      "products": 75,
+      "sha256": "6a58f56a6227c21a59b46adc387ef23bbf6d4c7ef689186516e9c1f1de6f42ff",
+      "status": "checked"
+    },
+    {
+      "event": "us6000reas",
+      "pairs": 36,
+      "products": 42,
+      "sha256": "02e3dc6212c4a24c0804aeec8a65f54482bd8ad21eafe29317e9151983ff0ebc",
+      "status": "checked"
+    },
+    {
+      "event": "us7000quxl",
+      "pairs": 39,
+      "products": 48,
+      "sha256": "fb86d125a8d8ff30c3966eb2f32858ea599e987ca32d7e5d4719ea5ed363a46e",
+      "status": "checked"
+    },
+    {
+      "event": "us7000qsvj",
+      "pairs": 0,
+      "products": 72,
+      "sha256": "31c113a2ebdb9ee42aae6dd9bfb8d9cefff63caac53f7824363801913146317e",
+      "status": "checked"
+    },
+    {
+      "event": "nn00903470",
+      "pairs": 66,
+      "products": 75,
+      "sha256": "3c13c93d8186e70d95ac5d6573523c8c75de3075d8a94114be8971822170c5ff",
+      "status": "checked"
+    },
+    {
+      "event": "us6000qzkp",
+      "pairs": 66,
+      "products": 75,
+      "sha256": "e7843ccf25a2f2dfa9549a74c66f7eb1704341d2d8d5111314dddd41da1245aa",
+      "status": "checked"
+    },
+    {
+      "event": "us6000qzki",
+      "pairs": 66,
+      "products": 75,
+      "sha256": "196ccaa3118c9b006613b31532741d59de778315dd3287cb48e0b48d725092f6",
+      "status": "checked"
+    },
+    {
+      "event": "us6000qw60",
+      "pairs": 0,
+      "products": 80,
+      "sha256": "c1688a2bacbac8644161fb4ec0151144e8f541aafe0124a58e34c6a30119182e",
+      "status": "checked"
+    },
+    {
+      "event": "ci41019687",
+      "status": "protected_origin"
+    },
+    {
+      "event": "us6000qiv6",
+      "pairs": 66,
+      "products": 75,
+      "sha256": "49d3ac2fc6d83ac7515af458846bd85f7341613ef193133b6c8d3fe57e3e5440",
+      "status": "checked"
+    },
+    {
+      "event": "us7000q1pq",
+      "pairs": 66,
+      "products": 75,
+      "sha256": "d69af972a12d5c535a4e964ede43666f98f44e371607d693a93ce5f00f26661f",
+      "status": "checked"
+    },
+    {
+      "event": "us7000q1hq",
+      "pairs": 41,
+      "products": 50,
+      "sha256": "bd453892d945d21ed590acf369eb3e874d536be5a8afcf32856a24649bef491f",
+      "status": "checked"
+    },
+    {
+      "event": "us7000pn9s",
+      "pairs": 0,
+      "products": 75,
+      "sha256": "0f18535520d0bc80da0bbd13569583cf1ae68cf73c63aee95ff97b67c8540e5b",
+      "status": "checked"
+    },
+    {
+      "event": "ak025215oy3m",
+      "pairs": 67,
+      "products": 75,
+      "sha256": "f3b95626a52b15f6419856e28ecb3d802864757fc52ebe6e6fe3536cd9945c2d",
+      "status": "checked"
+    },
+    {
+      "event": "us7000p9ue",
+      "pairs": 65,
+      "products": 74,
+      "sha256": "510142eed26ee726c420f6184e44bbb4baac00f103f5dfcbb8819226e2a23fc5",
+      "status": "checked"
+    },
+    {
+      "event": "us6000pmjt",
+      "pairs": 66,
+      "products": 75,
+      "sha256": "1ee6cc5cc5ada5096f2b73e3aae1498d889d63ee0a58e54f0358368b705dd06d",
+      "status": "checked"
+    },
+    {
+      "event": "us6000plew",
+      "pairs": 66,
+      "products": 75,
+      "sha256": "371d203f66924a61472908d3c169e826282ee1dd9e1b02318210bf508c19c730",
+      "status": "checked"
+    },
+    {
+      "event": "us6000pjed",
+      "pairs": 66,
+      "products": 75,
+      "sha256": "12124b2cc345d870ffd9130563ee2a4c39f4375af93d51ecbf09ee15d4c39fd5",
+      "status": "checked"
+    },
+    {
+      "event": "ci41533416",
+      "status": "protected_origin"
+    },
+    {
+      "event": "us6000tkt2",
+      "pairs": 0,
+      "products": 44,
+      "sha256": "7a0de768187aaec5251324672a523fd166473b3518dc87771e81b411af472d12",
+      "status": "checked"
+    },
+    {
+      "event": "us6000tjl2",
+      "pairs": 0,
+      "products": 33,
+      "sha256": "b08f4cb4623ec5ffedd1a392ea78002bdf2a874b64a86249920eea3550de102a",
+      "status": "checked"
+    },
+    {
+      "event": "aka2026powmkf",
+      "pairs": 34,
+      "products": 43,
+      "sha256": "a72f5fcd116c53a9d5e22f3aa5fd843e2f9e4b480af2a2b414322bfcf87ca5c6",
+      "status": "checked"
+    },
+    {
+      "event": "us6000tij5",
+      "pairs": 34,
+      "products": 42,
+      "sha256": "d291991f5e814442482a583d69e5a48f278e76989339ad411b18ab91fc57c8cb",
+      "status": "checked"
+    },
+    {
+      "event": "us7000t0fu",
+      "pairs": 37,
+      "products": 45,
+      "sha256": "bb19ddc6fedf5f648473ee4add0c6f7f626e430a9f0812866dfb09de4122f48b",
+      "status": "checked"
+    },
+    {
+      "event": "us6000t7zp",
+      "pairs": 0,
+      "products": 53,
+      "sha256": "4323116e541123243be91ca8d6feb2c3754329ce6eb09bc63c25f40e63b937b3",
+      "status": "checked"
+    },
+    {
+      "event": "us7000subg",
+      "pairs": 20,
+      "products": 28,
+      "sha256": "eb3a2ad7bb1c27608637385476e460f6b84ce1ab1d2bfd22e73ba2bed079e51e",
+      "status": "checked"
+    },
+    {
+      "event": "us7000sq93",
+      "pairs": 43,
+      "products": 51,
+      "sha256": "1359e9d065dcc319705b16d0cfe8e5ec9dbd82d0c3b9e4c92fe8fe9afbfc0b07",
+      "status": "checked"
+    },
+    {
+      "event": "nc75357576",
+      "pairs": 46,
+      "products": 55,
+      "sha256": "04d7174c1f8f787b55b45bea6f0e6c3c551fb89a083fcb82e0be1a426dfc9aca",
+      "status": "checked"
+    },
+    {
+      "event": "nm60620376",
+      "pairs": 48,
+      "products": 56,
+      "sha256": "b74009bc77942d25ae8b21ccb3c24354cef30632f04e57261dcf95dde44772dd",
+      "status": "checked"
+    },
+    {
+      "event": "us7000s1a2",
+      "pairs": 56,
+      "products": 64,
+      "sha256": "6d07ce221775096da4d91e0f3c5ea8b186a3a5ca50d405f467f2cdf1c1d20b21",
+      "status": "checked"
+    },
+    {
+      "event": "ci41162719",
+      "status": "protected_origin"
+    },
+    {
+      "event": "ci41158263",
+      "status": "protected_origin"
+    }
+  ],
+  "direct_pairs": 1269,
+  "direct_sequences": 24,
+  "discovery": [
+    {
+      "count": 102,
+      "sha256": "f1f6d32a0673ad653e96f090b2355d45266eb211ae41b88f28b1bf1380f1eb07",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2024-12-01&endtime=2025-12-01"
+    },
+    {
+      "count": 98,
+      "sha256": "ddec633d18aa8173729d019607b1a1b147fca9e39bd089924445ba288d4cf0f8",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2026-01-01&endtime=2026-10-24"
+    }
+  ],
+  "matched": {
+    "five_minutes": [],
+    "max_index_lead_ms": -33841,
+    "min_index_lead_ms": -2356333,
+    "original_months": 1269,
+    "positive": 0,
+    "sequences": 22,
+    "short_months": 603,
+    "unmatched_pairs": []
+  },
+  "status": {
+    "checked": 31,
+    "prior": 162,
+    "protected_origin": 7
+  }
+}
