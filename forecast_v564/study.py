@@ -115,7 +115,11 @@ def collect(m,work):
         return dict(vid=row.vid,content_sha256=fingerprint(json.loads(raw),row))
     with ThreadPoolExecutor(5) as pool:
         result=list(pool.map(get,m.itertuples()))
-    pd.DataFrame(result).to_csv(DEST/"responses.csv",index=False,mode="x")
+    # On independent retrieval, never overwrite the committed ledger.
+    path=DEST/"responses.csv"
+    if not path.exists():
+        pd.DataFrame(result).to_csv(path,index=False,mode="x")
+    pd.testing.assert_frame_equal(pd.DataFrame(result),pd.read_csv(path),check_exact=True)
 
 
 def outcomes(payload,row):
