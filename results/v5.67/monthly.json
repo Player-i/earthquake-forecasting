@@ -1,0 +1,20 @@
+{
+  "all_windows": {
+    "sequences": 152,
+    "short": 2670,
+    "unaccounted": 0,
+    "windows": 5019
+  },
+  "autumn": {
+    "sequences": 69,
+    "short": 220,
+    "unaccounted": 0,
+    "windows": 434
+  },
+  "october": {
+    "sequences": 69,
+    "short": 144,
+    "unaccounted": 0,
+    "windows": 292
+  }
+}
