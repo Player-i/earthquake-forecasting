@@ -73,3 +73,14 @@ Test status: full available V5.23–73 suite **353 passed, 2 skipped**
 version protocols were committed before any new source scoring or
 retrieval for that iteration. No raw source payloads, training weights
 or caches are committed.
+
+Independent offline verifier (no network):
+
+~~~bash
+python -m forecast_v573.verify "$data" "$work63" "$work64" "$isc_cache" results/v5.73
+~~~
+
+Verified all 14 exact queries, response digests and class calculations;
+the earlier 13 successful responses remained unchanged. All 54 score
+and exact interval rows reproduced using independent normalized
+three-class log probability and multinomial enumeration.
