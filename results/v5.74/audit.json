@@ -1,0 +1,23 @@
+{
+  "error": "ValueError",
+  "isf_events": null,
+  "isf_qualifying_pairs": null,
+  "matching_rule": null,
+  "paired": false,
+  "prior_xml_bytes_recovered": null,
+  "prior_xml_sha256": "0b0fabc833d4c329f1234611bd5a9d1c38aa0815cb38504cd1d65b8528ab5166",
+  "requests": {
+    "isf2": {
+      "error": "",
+      "http_status": 200,
+      "n_bytes": 699,
+      "response_sha256": "935a8768afe376e191c85e3ce1c0c0720be492eb92fe2dad9cdac3cd24d6edf3",
+      "retrieved_utc": "2026-12-23T13:19:14.514934+00:00",
+      "url": "https://www.isc.ac.uk/fdsnws/event/1/query?starttime=2026-09-29T14%3A00%3A00&endtime=2026-10-29T14%3A00%3A00&latitude=12.0362&longitude=143.8288&maxradius=0.10979121670266377&includeallorigins=true&includeallmagnitudes=true&format=isf2&nodata=204"
+    }
+  },
+  "status": "blocked",
+  "vid": "us7000tgb6/1790689098552",
+  "xml_events": null,
+  "xml_qualifying_pairs": null
+}
