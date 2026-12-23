@@ -252,6 +252,8 @@ class Base:
 
     # --- sampling ------------------------------------------------------------------------------------------
     def uniform_in_region(self, n, rng):
+        if n == 0:
+            return np.empty(0), np.empty(0)
         la0, la1, lo0, lo1 = self.bbox
         z0, z1 = np.sin(np.radians(la0)), np.sin(np.radians(la1))
         out_la, out_lo, need = [], [], n
@@ -302,7 +304,7 @@ class Base:
         nt_ = n - nb
         bla, blo = self.bg_points(nb, rng)
         bt = rng.uniform(T1, T2, bla.size)
-        cnt = rng.multinomial(nt_, E / Ltr)
+        cnt = rng.multinomial(nt_, E / Ltr) if nt_ else np.zeros(sel.size, dtype=int)
         par = np.repeat(sel, cnt)
         rep = np.repeat(np.arange(sel.size), cnt)
         v = Ilo[rep] + rng.random(rep.size) * (Ihi[rep] - Ilo[rep])
@@ -545,6 +547,20 @@ def fit_blend(lamG, lamB, lamM, LamG, LamB, LamM, use_map=True):
     w = np.exp(best.x - best.x.max())
     w /= w.sum()
     return w, -best.fun
+
+
+def corrected_integrals(base_by_block, block, L, multiplier):
+    """Estimate only the increment over the known base integral in each block."""
+    return base_by_block + np.bincount(block, weights=L * (multiplier - 1.0),
+                                       minlength=len(base_by_block))
+
+
+def fixed_count_se(contribution, n_events):
+    """Monte Carlo SE of the sum per event for an iid sample of fixed size."""
+    n = len(contribution)
+    if n < 2 or n_events == 0:
+        return float("nan")
+    return float(np.sqrt(n) * np.std(contribution, ddof=1) / n_events)
 
 
 def block_boot(d, n, B=2000, seed=1):

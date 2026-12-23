@@ -14,9 +14,21 @@ The archived global hindcasts need a fresh evaluation. Three negative results re
 
 These experiments are retrospective. Live performance is unknown.
 
-## Main results
+## Latest experiment
 
-### EarthquakeNPP benchmark: 7 California catalogs
+[V5.1](results/v5.1/README.md) adds local earthquake geometry and short-lag history to v3. In the
+retrospective replay it scored above v3 on all seven tasks. The median gain over adaptive ETAS rose from
+1.192× to 1.311×. Only two tasks reached the 1.5× target, both from the same Southern California catalog.
+On SCEDC M2.0 the gain dropped from 3.478× to 1.248× when we applied independent location offsets and
+refit all models. The perturbed SCEDC gains over v3 ranged from 1.017× to 1.046×. **V3 stays the reference.**
+
+See the [fixed comparison protocol](forecast_v5/PROTOCOL.md),
+[paired scores](results/v5.1/summary.csv) and [reproduction steps](results/v5.1/README.md#reproduction).
+All multipliers here describe likelihood gain per event. They do not measure the fraction of events predicted.
+
+## Original results
+
+### EarthquakeNPP benchmark with seven California tasks
 
 [V5.8](https://github.com/Player-i/earthquake-forecasting/blob/6719e4dcc5dfdcb1d29569cd768fad35a8669687/results/v5.8/README.md) improved on V5.4 across all seven
 California tasks by a median **0.58%** in likelihood per report. These data
@@ -65,10 +77,12 @@ EarthquakeNPP ([Stockman, Lawson and Werner 2026](https://arxiv.org/abs/2410.082
 and test windows for each catalog and provides a fitted ETAS model. None of the five neural point processes in the
 benchmark paper beats that ETAS.
 
-v3's correction sits on top of the benchmark's own ETAS. Every choice was made on validation data, and each test
-window was scored once.
+The table below preserves the original v3 evaluation. The model choices came from validation. The supplied
+ETAS parameters use train plus validation, and some upstream coordinate adjustments depend on later events.
+Three magnitude thresholds reuse the SCEDC catalog.
 
-**How to read the gains:**
+**How to read the gains**
+
 - The gain is the test log-likelihood per earthquake, in natural-log units, with 95% intervals from a 30-day block
   bootstrap.
 - A gain of 0.25 means the observed earthquakes were e^0.25 = 1.28x more likely under v3.
@@ -87,26 +101,33 @@ window was scored once.
 
 ![v3's gain over three ETAS versions on the 7 catalogs](results/npp_gains.png)
 
-**Checks:**
-- **Independent audit.** A separate audit of the pipeline found no leak, and no scoring error moving any total by
-  0.01 per quake or more.
+**Checks**
+
+- **Replay.** Refitting the selected v3 models reproduced the archived scores. Centering the Monte Carlo
+  integrals on the known regional count changed the block intervals while preserving the full-window gains.
+  V5.1 additionally excludes simultaneous events from the histories used by all references.
 - **Null test.** The same recipe was run on 15 catalogs simulated from ETAS itself. It gains 0.000 to 0.010 per quake
   there, and never beats the true model that generated the data.
-- **Locked code.** All 7 catalogs were re-scored from checksum-locked code, and every total matches to 1e-11.
+- **Locked code.** The maximum absolute difference across 42 saved rescore rows was below 2e-11 nats per event.
 
 Full report: [results/earthquakenpp_benchmark_report.md](results/earthquakenpp_benchmark_report.md).
 
-### Global subduction zones: pre-registered hindcasts
+### Global subduction zones
 
-**Setup:**
+**Provisional historical results.** The old sampler downweighted some boundary sources twice. The new sampler
+keeps the selected source on a rejected draw. Earlier test events could also enter the histories of later
+training examples. Rebuild controls, refit and score in a fresh cache with forward-only splits before using
+these numbers to claim forecast skill. The historical reports and frozen files below retain their original values.
+
+**Setup**
+
 - 57 subduction zones, USGS ComCat earthquakes, M6+ targets.
-- Forecasts are updated one hour after each quake is catalogued.
-- Each test was frozen in a pre-registration, with checksums, before any test-period score was seen.
+- The delay is simulated from origin time plus one hour. The catalog contains later revisions.
+- The original plans and checksum lists document the historical tests.
 
-**Deciding test, 1992-1999 (703 quakes):** v3 beats strong ETAS by **1.20x per quake** (95% interval 1.15 to
-1.26).
+The 1992–99 hindcast reported **1.20× per quake** over strong ETAS (95% interval 1.15 to 1.26, 703 events).
 
-**Head-to-head, 1983-1991 (669 quakes), a period nothing had been scored on:**
+**Original 1983–91 comparisons on 669 earthquakes**
 
 | Challenger | v3's gain per quake over it |
 |---|---|
@@ -133,11 +154,11 @@ Reports: [forecast_v3_report.md](results/forecast_v3_report.md) and
   - Yet it would have caught a precursor of the claimed size 99.7% to 100% of the time.
 - **GPS slow slip as a forecast signal.**
   - A blind detector found 30 of 45 major Cascadia tremor episodes, with no false alarms.
-  - In a pre-registered worldwide test, though, quakes inside slow-slip alarms came at the rate strong ETAS already
-    expects (gain 0.97). The alarms held only 0.7% of quakes.
+  - The historical training multiplier was 0.97. The test counted 15 events against 9.7 expected (p = 0.44).
+    Future observations can revise past alarm peaks. A live-use assessment needs a strictly forward replay.
 - **More model capacity.**
   - Large models looked 6.3x better than strong ETAS on the years they were fitted on, but only 1.05x on unseen years.
-  - Everything learnable from the earthquake catalog alone capped at about 1.2x per M6+ quake over strong ETAS.
+  - The best global correction in that search reached 1.19×. The theoretical catalog limit is unknown.
 
 [FINDINGS.md](FINDINGS.md) tells the whole story in order.
 
@@ -145,25 +166,30 @@ Reports: [forecast_v3_report.md](results/forecast_v3_report.md) and
 
 | Folder | Contents |
 |---|---|
+| `forecast_v5/` | Fixed California comparison, historical neighbor geometry, strict event timing and paired scores |
 | `forecast_v4/npp/` | EarthquakeNPP benchmark: v3's method, ETAS with fixed and adaptive background maps, re-scoring, gain breakdown |
 | `forecast_v4/` | Global head-to-head harness (`h2h/`), ETAS variants (`be/`), the learned correction (`corr/`), v4 (`v4/`), RECAST and FERN adapters (`ml/`) |
 | `forecast_v3/`, `forecast_v2/` | Earlier forecast models, the catalog ceiling study, ComCat loading |
 | `etas/`, `etasfast/` | ETAS in C. `etasfast` reimplements the ETH `etas` fit, forecast and simulator, 109x faster, checked against the package |
 | `aicat/` | Weekly machine-learned correction to strong ETAS |
-| `slowslip/` | Causal GPS slow-slip detector and the worldwide alarm test |
+| `slowslip/` | Historical GPS slow-slip detector and the worldwide alarm test |
 | `fastprecursor/` | GPS precursor replication: fast engine for the published method, and the projected matched filter |
 | `audit/` | Independent audit and null test of the benchmark result |
 | `results/` | Every report, pre-registration, figure and result table, plus frozen models and checksum lists |
 | `research/` | Literature review of how other fields forecast rare events, with notes |
 | `history/` | Chronological archive of the 398 analysis cells behind all of the above |
-| `tools/` | `verify_hashes.py` |
+| `tools/` | Historical file checks, v5.1 score verification, simulations and location diagnostics |
 
 ## Reproducing
 
 **Requirements:** Python 3.13, the packages in `requirements.txt`, and gcc with OpenMP. The C libraries compile on
 first import.
 
-**Two environment variables:**
+Run `python -m pytest -q -rs` from the repository root for the regression suite.
+Five ETAS package comparisons require a local global zone fixture. The remaining tests run without catalogs.
+
+**Two environment variables**
+
 - `QUAKE_ROOT`: this repository. It is found automatically when a script runs from here.
 - `QUAKE_WORKDIR`: a folder whose `.cache/` holds the data. Paths in the code and reports that start with `.cache/`
   are relative to it. The data, about 11 GB, is not in the repository.
@@ -172,10 +198,13 @@ first import.
 
 ```bash
 export QUAKE_WORKDIR=$HOME/quake-work
-git clone https://github.com/ss15859/EarthquakeNPP $QUAKE_WORKDIR/.cache/forecast_v4/npp_bench/repo  # results used commit 26d18048
+bench="$QUAKE_WORKDIR/.cache/forecast_v4/npp_bench/repo"
+git clone https://github.com/ss15859/EarthquakeNPP "$bench"
+git -C "$bench" checkout --detach 26d18048e1ca8ff2b02c7016b993de48ed0760f5
 cd forecast_v4/npp
 python run_npp.py ComCat_25        # v3's method against the benchmark's ETAS
 python run_free.py ComCat_25       # ETAS with a fixed-width background map
+python rescore_frozen.py ComCat_25 # prepare the adaptive and breakdown inputs
 python run_adaptive.py ComCat_25   # ETAS with an adaptive background map
 python breakdown.py ComCat_25      # where the gain comes from
 ```
@@ -189,9 +218,10 @@ cells in `history/analysis_cells.py`: the zone polygons, the ComCat download and
 `forecast_v3/comcat.py` fetches ComCat. Rebuilding from scratch means re-running those cells in order. A cleaner
 pipeline is still to do.
 
-**Checksums.** `python tools/verify_hashes.py` compares the published files with the checksum lists written when each
-test was frozen. For publication, machine-specific paths in some scripts were replaced by `REPO_ROOT` and
-`QUAKE_WORKDIR`. Those scripts show as "differs"; nothing else was edited.
+**Checksums.** `python tools/verify_hashes.py` reads the original publication lists. Use commit
+`63226509df42a02b3ceda6a2115231a9efdeece6` for the original code, which already had some path substitutions.
+Later corrections change additional source hashes. Run `python tools/verify_v51.py` to reproduce the paired
+v5.1 scores from the committed blocks. Keep subsequent experiments in separate versioned directories.
 
 ## Data and code from others
 

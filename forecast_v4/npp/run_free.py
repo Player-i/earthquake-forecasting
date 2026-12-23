@@ -76,7 +76,7 @@ def g_pipeline(dat, Btr, Bfin, edges, base_te):
             f = npp.f_of(m, Fva) + m.alpha_
             a, b = npp.gain_terms(Fva, f)
             g = (a.sum() - b.sum()) / nva
-            cand.append(dict(groups=gname, size=sname, val_gain=float(g), mc_se=float(np.sqrt(np.sum(b ** 2)) / nva)))
+            cand.append(dict(groups=gname, size=sname, val_gain=float(g), mc_se=float(npp.fixed_count_se(b, nva))))
             models[(gname, sname)] = (m, f)
             log(f"  G {gname:8s} {sname}: val gain over ETAS-free {g:+.4f}")
     best = max(cand, key=lambda r: r["val_gain"])
@@ -127,7 +127,7 @@ def g_pipeline(dat, Btr, Bfin, edges, base_te):
     bi = base_te["bi"]
     bc = np.clip(np.searchsorted(edges, tc, side="right") - 1, 0, nb - 1)
     LamB_b = base_te["Lam_b"]
-    LamG_b = np.bincount(bc, weights=Lc * Gc, minlength=nb)
+    LamG_b = npp.corrected_integrals(LamB_b, bc, Lc, Gc)
     LamM_b = C_te * np.diff(edges)
     w1, w2_, w3_ = w
     LL_G_b = np.bincount(bi, weights=np.log(G_ev * lam_te), minlength=nb) - LamG_b
@@ -151,7 +151,8 @@ def g_pipeline(dat, Btr, Bfin, edges, base_te):
                 V=dict(tll=tll_V, sll=tot_V - tll_V, total=tot_V), chosen=f"{gbest}/{sbest}", cand=cand,
                 blend_w=[float(x) for x in w], use_map=bool(use_map), map_bw=bw_map,
                 val_ll=dict(base=ll_B, baseG=ll_G, blend2=ll2, blend3=ll3), alpha=float(m_fin.alpha_),
-                mc_se_G=float(np.sqrt(np.sum((Lc * Gc) ** 2)) / n_test),
+                mc_se_G=npp.fixed_count_se(Lc * (Gc - 1.0), n_test),
+                mc_se_V=abs(w1) * npp.fixed_count_se(Lc * (Gc - 1.0), n_test),
                 tll_sub_se=float(np.std(ratio_V, ddof=1) / np.sqrt(sub.size)))
 
 
@@ -229,7 +230,7 @@ def main(W, name):
                                   n_pairs=Ff["n_pairs"], m_ref=Ff["m_ref"]),
                 fit_train=dict(theta=fits[best]["theta"], iterations=fits[best]["iterations"], n_nan=fits[best]["n_nan"]),
                 gains=gains, v3free=dict(chosen=gp["chosen"], cand=gp["cand"], blend_w=gp["blend_w"], use_map=gp["use_map"],
-                                         map_bw=gp["map_bw"], val_ll=gp["val_ll"], alpha=gp["alpha"], mc_se_G=gp["mc_se_G"],
+                                         map_bw=gp["map_bw"], val_ll=gp["val_ll"], alpha=gp["alpha"], mc_se_G=gp["mc_se_G"], mc_se_V=gp["mc_se_V"],
                                          tll_sub_se=gp["tll_sub_se"]))
     json.dump(info, open(f"{out_dir}/info_freebg_{name}.json", "w"), indent=1, default=float)
     np.savez(f"{out_dir}/blocks_freebg_{name}.npz", n_b=n_b, edges=edges, LL_F_b=LL_F_b, LL_Pfix_b=te_pfix["LL_b"],
