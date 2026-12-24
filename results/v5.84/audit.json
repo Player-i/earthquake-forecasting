@@ -1,0 +1,341 @@
+{
+  "protocol_commit": "dcb18662afca7bd6ba2ed609fa0ee25a6f999238",
+  "status": "metadata_checkpoint_assessment_blocked",
+  "pre_freeze_reconnaissance": {
+    "source_site_and_technical_description_read": true,
+    "folder_metadata_viewed": true,
+    "forecast_or_target_item_bytes_fetched": false,
+    "pre2019_link_status": 404,
+    "all_six_2026_folders_status": 200,
+    "embedded_folder_count": 199,
+    "source_nominal_cutoff_utc": "18:00",
+    "source_approximate_publication_utc": "20:25",
+    "march9_forecast_displayed_modified": "31 mar",
+    "public_technical_notes_contain_qualitative_historical_model_assessment": true
+  },
+  "post_freeze_listing_metadata_only": {
+    "pre2019": {
+      "source_url": "https://sftp.gns.cri.nz/pub/davidh/NZ-OEF/",
+      "http_status": 404,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "forecast_listing": {
+      "source_url": "https://drive.google.com/embeddedfolderview?id=1rHy1vAMc5TeLvu9tU5bPYoFK6u3NGJXi#list",
+      "http_status": 200,
+      "listed_bytes": 137319,
+      "sha256_dynamic_listing": "61057705665af5017f5ab14537030c6d73111dda6d4c7dfb958892e5a0923038",
+      "body_truncated": false,
+      "dated_folder_count": 199,
+      "first": "2019-07-14-1200",
+      "last": "2026-12-14-1800",
+      "fixed_folder_links": {
+        "2026-01-05-1800": "https://drive.google.com/drive/folders/1hQc7r2SlEVKYr0p7Ux4waMqDnemWVr8r",
+        "2026-02-09-1800": "https://drive.google.com/drive/folders/1HEGoBNtYc1kcxsxbXY2CQ2HDtOB-grPh",
+        "2026-03-09-1800": "https://drive.google.com/drive/folders/1oaB4cb8c1YZ5Mvd6nFkuOs3R3Q92LeTY",
+        "2026-04-06-1800": "https://drive.google.com/drive/folders/1hUGNNhawsD7MQ5MZPil-a_wKSgiMmuKF",
+        "2026-05-04-1800": "https://drive.google.com/drive/folders/1vdvC2gH6trVeZD6hHgo9gjYjalmHvXF2",
+        "2026-06-01-1800": "https://drive.google.com/drive/folders/10edxbejvN_M0Ho_QBCAC-RAYFOh1-ZNT"
+      }
+    },
+    "vintage_listing": {
+      "source_url": "https://drive.google.com/drive/folders/16sEVe3E73GjNlr31cwPag5BOhk1RntC-",
+      "http_status": 200,
+      "listed_bytes": 857359,
+      "sha256_dynamic_listing": "622e1f5b4afc9a79711cef3392f1d4b4b69dd27c3274103dc3ea73dc1e59cf53",
+      "body_truncated": false,
+      "listed_item_count": 50,
+      "example_first_last": [
+        "ssNZ_3.0-56.tar.gz Compressed archive",
+        "ssNZ_3.0-105.tar.gz Compressed archive"
+      ]
+    },
+    "2026-01-05-1800": {
+      "source_url": "https://drive.google.com/drive/folders/1hQc7r2SlEVKYr0p7Ux4waMqDnemWVr8r",
+      "http_status": 200,
+      "listed_bytes": 410065,
+      "sha256_dynamic_listing": "53d7636f31e4ff6c03dfd6e16490ee0a89d392465a9db620e188f8851879769d",
+      "body_truncated": false,
+      "item_metadata": [
+        {
+          "name": "counts2.pdf",
+          "drive_metadata_id": "1yGgdZXEvBUPYKkPFR0jE7TN7ZyR4TgMC",
+          "displayed_modified": "5 ene",
+          "rounded_size": "Size: 27 KB"
+        },
+        {
+          "name": "events.Rda",
+          "drive_metadata_id": "1xovhbRHhTt6F05bw-J3fLebNMbjBYSln",
+          "displayed_modified": "2 feb",
+          "rounded_size": "Size: 1 KB"
+        },
+        {
+          "name": "loglik2.csv",
+          "drive_metadata_id": "1LpNT9JzK_-ZIjroJQZhbHoJGyrglEtqg",
+          "displayed_modified": "5 ene",
+          "rounded_size": "Size: 1.2 MB"
+        },
+        {
+          "name": "msg.txt",
+          "drive_metadata_id": "1DDZmYo1FAnaMClxU0-cIMQ4-y8TUf8Er",
+          "displayed_modified": "5 ene",
+          "rounded_size": "Size: 2 KB"
+        },
+        {
+          "name": "spatial2.Rda",
+          "drive_metadata_id": "1wFb7LSIs44CWisUcJCGGwqFAux5aT6uu",
+          "displayed_modified": "5 ene",
+          "rounded_size": "Size: 3 KB"
+        },
+        {
+          "name": "ssNZ-version.txt",
+          "drive_metadata_id": "1dDNsSg_mGfoUBpjQerhF7Pd64BJ26R2Q",
+          "displayed_modified": "5 ene",
+          "rounded_size": "Size: 1 KB"
+        }
+      ]
+    },
+    "2026-02-09-1800": {
+      "source_url": "https://drive.google.com/drive/folders/1HEGoBNtYc1kcxsxbXY2CQ2HDtOB-grPh",
+      "http_status": 200,
+      "listed_bytes": 409872,
+      "sha256_dynamic_listing": "d3ca2aeac3bed7c0d752fff9afdcfd26e66dcacb092b98b42f438ee223542db0",
+      "body_truncated": false,
+      "item_metadata": [
+        {
+          "name": "counts2.pdf",
+          "drive_metadata_id": "191BW60i9wy6LBSxE5f6Oaz2qI1f-CGss",
+          "displayed_modified": "9 feb",
+          "rounded_size": "Size: 28 KB"
+        },
+        {
+          "name": "events.Rda",
+          "drive_metadata_id": "1b-oT7EtbpEEWo-rf8Sx8WpCrSAfz26da",
+          "displayed_modified": "31 mar",
+          "rounded_size": "Size: 817 bytes"
+        },
+        {
+          "name": "loglik2.csv",
+          "drive_metadata_id": "1iyyCSDhZ4pi1NweB9WoSyMLd4U1oevqK",
+          "displayed_modified": "9 feb",
+          "rounded_size": "Size: 1.2 MB"
+        },
+        {
+          "name": "msg.txt",
+          "drive_metadata_id": "1fKxuT28qwsbxqAlkE1Si_Y8JrEp32diH",
+          "displayed_modified": "9 feb",
+          "rounded_size": "Size: 2 KB"
+        },
+        {
+          "name": "spatial2.Rda",
+          "drive_metadata_id": "1v60mnaIduBng_c-kpGM4loMpXxz4d8A3",
+          "displayed_modified": "9 feb",
+          "rounded_size": "Size: 3 KB"
+        },
+        {
+          "name": "ssNZ-version.txt",
+          "drive_metadata_id": "1nodoeZNg_MlhWabzlqip9L8FRjnHSDIc",
+          "displayed_modified": "9 feb",
+          "rounded_size": "Size: 1 KB"
+        }
+      ]
+    },
+    "2026-03-09-1800": {
+      "source_url": "https://drive.google.com/drive/folders/1oaB4cb8c1YZ5Mvd6nFkuOs3R3Q92LeTY",
+      "http_status": 200,
+      "listed_bytes": 409794,
+      "sha256_dynamic_listing": "a43af8466ee40a79cc6ec89e83e7f3da7648343ca5713c58d59278f24ad5e276",
+      "body_truncated": false,
+      "item_metadata": [
+        {
+          "name": "counts2.pdf",
+          "drive_metadata_id": "1D3cj8jERyPh_5LKuKKLu8EqycFuJfa2Z",
+          "displayed_modified": "31 mar",
+          "rounded_size": "Size: 27 KB"
+        },
+        {
+          "name": "events.Rda",
+          "drive_metadata_id": "1pHeRjUwqLmhScN63W1YwSjQT_1qOH30q",
+          "displayed_modified": "6 abr",
+          "rounded_size": "Size: 936 bytes"
+        },
+        {
+          "name": "loglik2.csv",
+          "drive_metadata_id": "121w-991td3aTGTNWCiHmc5RB4C9DFntA",
+          "displayed_modified": "31 mar",
+          "rounded_size": "Size: 1.2 MB"
+        },
+        {
+          "name": "msg.txt",
+          "drive_metadata_id": "1KgMv7eiX2Yq3KNQnFgVJl-BgMBdScyNb",
+          "displayed_modified": "31 mar",
+          "rounded_size": "Size: 2 KB"
+        },
+        {
+          "name": "spatial2.Rda",
+          "drive_metadata_id": "1z-Xta-OOsvAL061VTUn5GcAKOpvj15Kx",
+          "displayed_modified": "31 mar",
+          "rounded_size": "Size: 3 KB"
+        },
+        {
+          "name": "ssNZ-version.txt",
+          "drive_metadata_id": "1D2MiGskNm9AAGtgta6HfxX0AXswAz_Bm",
+          "displayed_modified": "31 mar",
+          "rounded_size": "Size: 1 KB"
+        }
+      ]
+    },
+    "2026-04-06-1800": {
+      "source_url": "https://drive.google.com/drive/folders/1hUGNNhawsD7MQ5MZPil-a_wKSgiMmuKF",
+      "http_status": 200,
+      "listed_bytes": 420146,
+      "sha256_dynamic_listing": "a2496262eaf428184efc35b43273f2e45bf227c8ee64f01d03a387d1b663dad4",
+      "body_truncated": false,
+      "item_metadata": [
+        {
+          "name": "counts2.pdf",
+          "drive_metadata_id": "1AatNARGHqhJYjKrquAi11Vbv9GaYwJjW",
+          "displayed_modified": "6 abr",
+          "rounded_size": "Size: 27 KB"
+        },
+        {
+          "name": "events.Rda",
+          "drive_metadata_id": "1Ll0KXJlhN1s9NTk-jMX112rR-XowA751",
+          "displayed_modified": "4 may",
+          "rounded_size": "Size: 1 KB"
+        },
+        {
+          "name": "loglik2.csv",
+          "drive_metadata_id": "1TvvqWozclVkGgm9oHHABaBbcDAqXW-jw",
+          "displayed_modified": "6 abr",
+          "rounded_size": "Size: 1.2 MB"
+        },
+        {
+          "name": "msg.txt",
+          "drive_metadata_id": "1izK7AOKNgWqWREOxRFyqnrLZ4rmleP_b",
+          "displayed_modified": "6 abr",
+          "rounded_size": "Size: 2 KB"
+        },
+        {
+          "name": "note.txt",
+          "drive_metadata_id": "1g2LBnDk5YiKH0zlNr4k0y4GL9Shcl_oq",
+          "displayed_modified": "7 abr",
+          "rounded_size": "Size: 943 bytes"
+        },
+        {
+          "name": "spatial2.Rda",
+          "drive_metadata_id": "1tl1G77vq7qp1tkU8VsdaXkONlfgdVbrz",
+          "displayed_modified": "6 abr",
+          "rounded_size": "Size: 3 KB"
+        },
+        {
+          "name": "ssNZ-version.txt",
+          "drive_metadata_id": "1s1oo7ucUd62ISV6dc7Wzsa48kN52VO8W",
+          "displayed_modified": "6 abr",
+          "rounded_size": "Size: 1 KB"
+        }
+      ]
+    },
+    "2026-05-04-1800": {
+      "source_url": "https://drive.google.com/drive/folders/1vdvC2gH6trVeZD6hHgo9gjYjalmHvXF2",
+      "http_status": 200,
+      "listed_bytes": 409890,
+      "sha256_dynamic_listing": "3a57c5080bcfa23507ffcb5980b805bd3d2e4961200f1ec029f73332bff5d3b3",
+      "body_truncated": false,
+      "item_metadata": [
+        {
+          "name": "counts2.pdf",
+          "drive_metadata_id": "1uvfKC0KLnrNKJ9QlDIfnvmnUlrpfr1Yf",
+          "displayed_modified": "4 may",
+          "rounded_size": "Size: 28 KB"
+        },
+        {
+          "name": "events.Rda",
+          "drive_metadata_id": "1vqkmdILcyQNRa1hZb-SrfVUtC-XZFN-K",
+          "displayed_modified": "1 jun",
+          "rounded_size": "Size: 2 KB"
+        },
+        {
+          "name": "loglik2.csv",
+          "drive_metadata_id": "1IgFYv3PmGknevzxdmstgZzw01xvzjXQ_",
+          "displayed_modified": "4 may",
+          "rounded_size": "Size: 1.2 MB"
+        },
+        {
+          "name": "msg.txt",
+          "drive_metadata_id": "1GRbB3nUaYmPLIJF5GBTYvizjWvZ8NONd",
+          "displayed_modified": "4 may",
+          "rounded_size": "Size: 2 KB"
+        },
+        {
+          "name": "spatial2.Rda",
+          "drive_metadata_id": "1y85fAzClZHEF_mq7qzHfcc1BEawU0y1A",
+          "displayed_modified": "4 may",
+          "rounded_size": "Size: 3 KB"
+        },
+        {
+          "name": "ssNZ-version.txt",
+          "drive_metadata_id": "1JtWH2Fwz7oifUbmlF4BzoN42PEB65vZ8",
+          "displayed_modified": "4 may",
+          "rounded_size": "Size: 1 KB"
+        }
+      ]
+    },
+    "2026-06-01-1800": {
+      "source_url": "https://drive.google.com/drive/folders/10edxbejvN_M0Ho_QBCAC-RAYFOh1-ZNT",
+      "http_status": 200,
+      "listed_bytes": 409872,
+      "sha256_dynamic_listing": "b5414e9ae4754a3ba3e78071aa94f3fa7e1db0f441ba783862e44b90151f1e8c",
+      "body_truncated": false,
+      "item_metadata": [
+        {
+          "name": "counts2.pdf",
+          "drive_metadata_id": "14iGAAn-uoWkhkx72IqBmHmsGWfWfE0RS",
+          "displayed_modified": "1 jun",
+          "rounded_size": "Size: 28 KB"
+        },
+        {
+          "name": "events.Rda",
+          "drive_metadata_id": "1M4uxPluCPW6Zys3_S96S2zLI0sX170V1",
+          "displayed_modified": "29 jun",
+          "rounded_size": "Size: 1 KB"
+        },
+        {
+          "name": "loglik2.csv",
+          "drive_metadata_id": "108xtg2fqLIF6FDJ_rRta4nwBvGA3P6v5",
+          "displayed_modified": "1 jun",
+          "rounded_size": "Size: 1.2 MB"
+        },
+        {
+          "name": "msg.txt",
+          "drive_metadata_id": "1_aIGoeK6eyYRV4JL8tBr3zCvoFTNQ_Zh",
+          "displayed_modified": "1 jun",
+          "rounded_size": "Size: 2 KB"
+        },
+        {
+          "name": "spatial2.Rda",
+          "drive_metadata_id": "1wgq7sVGKs0uffTs-dbqgLcydVLGskbYE",
+          "displayed_modified": "1 jun",
+          "rounded_size": "Size: 3 KB"
+        },
+        {
+          "name": "ssNZ-version.txt",
+          "drive_metadata_id": "10ikxOA656xS6dUeglMLzHmggjRAG5xWe",
+          "displayed_modified": "1 jun",
+          "rounded_size": "Size: 1 KB"
+        }
+      ]
+    }
+  },
+  "fixed_folder_identity_match": true,
+  "eligible_assessment_windows": 0,
+  "blockers": [
+    "No exact immutable historical receipt or publication clocks; archive modification dates display calendar days only and can be after forecast start.",
+    "Nominal public release about 20:25 UTC follows nominal 18:00 UTC target start; no as-issued post-release simulation timestamps established.",
+    "March 9 nominal forecast file listings show March 31 modification, so as-issued identity not assured.",
+    "Exact depth and assessment catalog/version cannot be established without later separately locked source-only item audit.",
+    "No eligible assessment yet, so complete overlap exclusion not asserted."
+  ],
+  "forecast_or_target_item_payloads_fetched": false,
+  "scores_computed": false
+}
