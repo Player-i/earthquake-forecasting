@@ -1,0 +1,658 @@
+[
+  {
+    "file": "manifest.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/manifest.json",
+    "status": "ok",
+    "bytes": 107889,
+    "sha256": "5c8baad79044204e3631a0217df2baba868c893ab77a7a6212dcfd681fcb778c"
+  },
+  {
+    "file": "grid.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/grid.json",
+    "status": "ok",
+    "bytes": 113450,
+    "sha256": "37fa4cdeb70667f67fb63a88aecffcea324796f924ec9f39632a482c6104cf22"
+  },
+  {
+    "file": "template.xml",
+    "source": "https://raw.githubusercontent.com/cseptesting/pycsep/bd727aa37c3260431445bf7d98fbc2a96a8b1cd1/csep/artifacts/Regions/csep-forecast-template-M5.xml",
+    "status": "ok",
+    "bytes": 10171636,
+    "sha256": "174606ce96cbb2f13a85fdecba5e1545fd71c99927e51de912fc7ad1e33f2937"
+  },
+  {
+    "file": "config.yml",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/6577c3c99505da0151da766608d37c01baeece57/california-td/config.yml",
+    "status": "ok",
+    "bytes": 944,
+    "sha256": "6363846bb94e602253ed1e8f5a98d73acb6352579f911225e55c4f48fceba392"
+  },
+  {
+    "file": "models.yml",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/6577c3c99505da0151da766608d37c01baeece57/california-td/models.yml",
+    "status": "ok",
+    "bytes": 616,
+    "sha256": "6f65fdf6685e0a5d28b783b7f5e03d74ca983fb28bf00cf6c8c1490719a8b733"
+  },
+  {
+    "file": "convert.py",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/6577c3c99505da0151da766608d37c01baeece57/california-td/convert.py",
+    "status": "ok",
+    "bytes": 1151,
+    "sha256": "19341dd31342b75ea801731dfb653ed563daa9080111c9728b0bc4e6dd2d37b2"
+  },
+  {
+    "file": "export.py",
+    "source": "https://raw.githubusercontent.com/cseptesting/floatcsep/1f5e52b7a5b589710431336152fba8613cea1c61/floatcsep/postprocess/web/export.py",
+    "status": "ok",
+    "bytes": 17061,
+    "sha256": "a83cb0fb8d7bbf25a1e9f4f6f01c9b3b709c671011ad95b4c2e904f1e8e281a3"
+  },
+  {
+    "file": "header_3.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w3.json",
+    "status": "ok",
+    "bytes": 650,
+    "sha256": "9469bad2a7c8fe307f0e6144b99019038067b6bd4ffc1286f76cd76e7a26530c"
+  },
+  {
+    "file": "header_4.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w4.json",
+    "status": "ok",
+    "bytes": 648,
+    "sha256": "27e2d2936c7300bc7f4eac34feea777ff2943098fdfda9a2e8b1aafd74170a08"
+  },
+  {
+    "file": "header_5.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w5.json",
+    "status": "ok",
+    "bytes": 647,
+    "sha256": "880c9000b1ecb5739a98a63da11be79c10ec7400dd33c5592e6193806f87f4df"
+  },
+  {
+    "file": "header_6.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w6.json",
+    "status": "ok",
+    "bytes": 647,
+    "sha256": "0cec545b4dc3ec14ffe060e48085570824e5804c852130788bd51358ae80fbc1"
+  },
+  {
+    "file": "header_8.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w8.json",
+    "status": "ok",
+    "bytes": 643,
+    "sha256": "c550cf496c799e17f46b2feb9aeaf26b772227878d6095695e08a4f8d53be447"
+  },
+  {
+    "file": "header_9.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w9.json",
+    "status": "ok",
+    "bytes": 644,
+    "sha256": "af52d7003605cb6584bfa6dc202fde0fb5e8a4f8e24dbb141c2cc77fdf1f400b"
+  },
+  {
+    "file": "header_10.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w10.json",
+    "status": "ok",
+    "bytes": 646,
+    "sha256": "ec499d5c7bac66cd0cfa369ebbf698a31e3c1e8c00c4ee69a97673d75239521f"
+  },
+  {
+    "file": "header_11.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w11.json",
+    "status": "ok",
+    "bytes": 646,
+    "sha256": "40e946e89fb3c8f0ed9fbf31d29c808dd1aa490ae2ab31d7b4cb96733ab903f5"
+  },
+  {
+    "file": "header_12.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w12.json",
+    "status": "ok",
+    "bytes": 646,
+    "sha256": "654798fd7fe83b689ce9df9dfad78382e482729c724d0fa94a5ed5c89c27fccb"
+  },
+  {
+    "file": "header_13.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w13.json",
+    "status": "ok",
+    "bytes": 643,
+    "sha256": "a1910dd64a4194a66ee35c7de9079881115f81f30c7dbf9823ccf75984e58e00"
+  },
+  {
+    "file": "header_14.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w14.json",
+    "status": "ok",
+    "bytes": 643,
+    "sha256": "7a204b1f296c7e04d23bafa6e7347f8e598c607f7ed33ecf954bae2c772a1a41"
+  },
+  {
+    "file": "header_15.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w15.json",
+    "status": "ok",
+    "bytes": 643,
+    "sha256": "29eef7bbe8d74d802cdca67bcea661e51ad1eb24ff7cd5ae42ee834cbda69e7d"
+  },
+  {
+    "file": "header_16.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w16.json",
+    "status": "ok",
+    "bytes": 642,
+    "sha256": "39356231526b04ea45526cc719104cd1291ea4124a2c90a958842b4017050763"
+  },
+  {
+    "file": "header_17.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w17.json",
+    "status": "ok",
+    "bytes": 643,
+    "sha256": "5d04a5ba4c289ba72785e61c177d9f9bfa9827c41d494113b22e3b97f04c1e59"
+  },
+  {
+    "file": "header_18.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w18.json",
+    "status": "ok",
+    "bytes": 643,
+    "sha256": "ba6fa330fe8322a5e676473b374bf19f2687f4fc92bc94e345a7800572ddd268"
+  },
+  {
+    "file": "header_19.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w19.json",
+    "status": "ok",
+    "bytes": 643,
+    "sha256": "769bec8aec4d53a8c5b1997c6e05b0d85e0d39b68535b3d478df2af1e651edcd"
+  },
+  {
+    "file": "header_21.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w21.json",
+    "status": "ok",
+    "bytes": 642,
+    "sha256": "cd23d6923d704935a48f1e1d9a5ebf4c9a5e9afaf3378ee35b71efe328e93b1b"
+  },
+  {
+    "file": "header_22.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w22.json",
+    "status": "ok",
+    "bytes": 643,
+    "sha256": "2ac76ee98c9f51525732a056e34d39c87398ca68a4d093e87d633d66613f49e2"
+  },
+  {
+    "file": "header_23.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w23.json",
+    "status": "ok",
+    "bytes": 642,
+    "sha256": "8e15b5568aa09cf26bb107568dcbb848896308163a3df17d6b2c712e9a569018"
+  },
+  {
+    "file": "header_24.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w24.json",
+    "status": "ok",
+    "bytes": 639,
+    "sha256": "436efb40edc66cb63e30f7d988c89eba6e30cebe1af47fa6b04ea0167eca4368"
+  },
+  {
+    "file": "header_25.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w25.json",
+    "status": "ok",
+    "bytes": 639,
+    "sha256": "c688b62aa16c8ca29ac5b9b825fc74031f43bd7316d6d5f39b94862574e1587b"
+  },
+  {
+    "file": "header_26.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w26.json",
+    "status": "ok",
+    "bytes": 639,
+    "sha256": "9648b78f898a2647fc5c172b35d10192e9a0a0d5c64d72081e7fa979b003eaea"
+  },
+  {
+    "file": "header_27.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w27.json",
+    "status": "ok",
+    "bytes": 642,
+    "sha256": "888ea9c91f242fd884003202eade043d12c45db0ae03615c11c882392e7d7963"
+  },
+  {
+    "file": "header_28.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w28.json",
+    "status": "ok",
+    "bytes": 639,
+    "sha256": "0d3e913c8b712c4fd8dd8ffa00e7e1613bbde0ce53da5a4556ec546946dc66c5"
+  },
+  {
+    "file": "header_29.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w29.json",
+    "status": "ok",
+    "bytes": 639,
+    "sha256": "122805410ed59c94f331ccfe38336cfe292c3bdf179c884e4c61dfddf819d0d6"
+  },
+  {
+    "file": "header_30.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w30.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "6d7f18e82e359ce26f5ae83b973a98c6a12a50035d3fe0db5dbd220ff7273472"
+  },
+  {
+    "file": "header_31.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w31.json",
+    "status": "ok",
+    "bytes": 641,
+    "sha256": "ab2f925c280504381ea88714db9e394ceb780b97fe1f74c4fdc552e8e8ca81a7"
+  },
+  {
+    "file": "header_32.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w32.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "daa64885f96889e62c6ab099fe0580dde512850d4cf98b743bf1cfa265db097e"
+  },
+  {
+    "file": "header_33.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w33.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "96fa33287e853491521550744a24c3c880370a288a04548c8e7e8e183be84d3b"
+  },
+  {
+    "file": "header_34.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w34.json",
+    "status": "ok",
+    "bytes": 639,
+    "sha256": "fcb1bdad079cc0336d515543478e83db06b39bc31674241a0d76a5bcecec9c29"
+  },
+  {
+    "file": "header_35.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w35.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "f3024abfbecaefbe9e70345551b1f23683ee3b209e377d30bdfb29af8b64f03f"
+  },
+  {
+    "file": "header_36.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w36.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "798cd5f135958185c6fa2fdb1038fb4c98b4cce638782b03780a65bb70294ea2"
+  },
+  {
+    "file": "header_37.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w37.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "3911a19e907515653063b3f0e7177f3e92eb7c8f67276e931f1e84d426f87780"
+  },
+  {
+    "file": "header_38.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w38.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "362d86630bacdb2b3b2edfa0b3b2294c5b2435d1ac3cfd3f1f96db0162d907b2"
+  },
+  {
+    "file": "header_39.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w39.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "d95fa98073e94270a254adffef1e9ece8da74026499ae5d55d73ba24f2a97343"
+  },
+  {
+    "file": "header_40.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w40.json",
+    "status": "ok",
+    "bytes": 641,
+    "sha256": "ef136e12a6219dc270aa8f275d1be7d55983b824bdeb5fc29573f511fc481fdf"
+  },
+  {
+    "file": "header_41.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w41.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "ca868b75bcfd063b80a0f58a829142fe862d214d888c27e067272f132b2baf79"
+  },
+  {
+    "file": "header_42.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w42.json",
+    "status": "ok",
+    "bytes": 638,
+    "sha256": "fb95729f05671795950f7a82be54435d7222e72b0b10876a78ef8e1d4211d9b5"
+  },
+  {
+    "file": "header_43.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w43.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "1c14c0d947fd9bc761aadcf39a9ebdb8ddebfd8f1f79dc932c4c4205e0ef4815"
+  },
+  {
+    "file": "header_44.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w44.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "5a85d2a7995a0fbcf04e5559cef10919ab6882c721bacb6b2c372c9c9a20daba"
+  },
+  {
+    "file": "header_45.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w45.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "5d1ec13bf781d65c90d183c166c6bc1890d612a8d6c6bab56563d2f4efd4518b"
+  },
+  {
+    "file": "header_46.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w46.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "f59acd206d4dc23b8d3b00bb969465b4a65e43c5e9468404742a8209357158ae"
+  },
+  {
+    "file": "header_47.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w47.json",
+    "status": "ok",
+    "bytes": 638,
+    "sha256": "8759584f2d60d551129de21f151729b12d0f87ed1b616aec13f74873fd9d5450"
+  },
+  {
+    "file": "header_48.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w48.json",
+    "status": "ok",
+    "bytes": 641,
+    "sha256": "81becc042e1d3742356531f78387932506c6df36276656924d562f0b72cbadd7"
+  },
+  {
+    "file": "header_49.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w49.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "b4d134ea830f7f7147cb4d984d4b17d1b92f872005e254ebd66519375f74c126"
+  },
+  {
+    "file": "header_50.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w50.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "22d8d0a0233889bc8b45780763e7b479fb17d21e74720ab03b0f3001a6930a83"
+  },
+  {
+    "file": "header_51.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w51.json",
+    "status": "ok",
+    "bytes": 638,
+    "sha256": "43d5756b0610b7d82b529a0287f88a5f041dd07b3c7a50d3263436a0255d661d"
+  },
+  {
+    "file": "header_52.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w52.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "24500f56949110f3d3fb9680e8ed5760da9fb91fc851f1fbf3faebf664cf44ad"
+  },
+  {
+    "file": "header_53.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w53.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "9444e7b097eab30689a061bebedae4a12b0ef83f096a026c88d1f63b97f98861"
+  },
+  {
+    "file": "header_54.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w54.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "18a8cd1fc3a821b12dfe422542aa8eac62a5f24d49ed67287817695da8d49630"
+  },
+  {
+    "file": "header_55.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w55.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "d76d7670870120a38b1badf99aa922e87b6809316582feb47bc787f42ea30035"
+  },
+  {
+    "file": "header_56.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w56.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "f550560c2d9816993f4936b5cb526b377300a8018c995e0b02844a08fa4f2864"
+  },
+  {
+    "file": "header_57.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w57.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "e857c5f5c1d6344b5e4504778ebe1eb221f268c48cc0c0b9fb2e79ac83d9d4a7"
+  },
+  {
+    "file": "header_58.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w58.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "bc1fbd0457c6330ab5fdf9eaad8fc2ca41b0b78d9b4aab5e2c47b7f396bd1c5f"
+  },
+  {
+    "file": "header_59.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w59.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "11c2606dd47d50ac20ffd0f2b9067ecb893c246d3a3e1e73227bc4a8b14a9d75"
+  },
+  {
+    "file": "header_60.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w60.json",
+    "status": "ok",
+    "bytes": 639,
+    "sha256": "140dced2e5136cc13ec833c73a8dbf744f6b41aec8c705be9fdace2e04f4e167"
+  },
+  {
+    "file": "header_61.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w61.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "5adfb7d086e5084875d35a14b1da8aeec0b9e2888c4be975872e18805b4d716d"
+  },
+  {
+    "file": "header_62.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w62.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "1130926b04e0eab32cc74d6c5a4ec4a811c6cc7872e15a81d771240a3ac415dc"
+  },
+  {
+    "file": "header_63.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w63.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "34ea6dd16e42f20c2accc05a482ba4c582d5d27270d8d3cb67be3b153a98d01f"
+  },
+  {
+    "file": "header_64.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w64.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "5ca8de499b393ea66b5249b7a8a2d29952cae1bd6e3c1e5f732b33e0f7335e6e"
+  },
+  {
+    "file": "header_65.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w65.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "721ff7639063668daf1660f63cd57a82165c66f2d6d53eb6e713f90d3a4ce0af"
+  },
+  {
+    "file": "header_66.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w66.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "f33e7191c081764cfe72eb129233f7c2829ada38e213d3ff4dcc6967bb198135"
+  },
+  {
+    "file": "header_67.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w67.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "b6aae0268251d98cf4e19985e5442bfff55af2c56a0705b76bcbb06c734ba4f2"
+  },
+  {
+    "file": "header_68.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w68.json",
+    "status": "ok",
+    "bytes": 641,
+    "sha256": "80ee831f8093cfbda6346d819ce21d8fecc540161d4b38c922a04acabf483ac7"
+  },
+  {
+    "file": "header_69.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w69.json",
+    "status": "ok",
+    "bytes": 638,
+    "sha256": "9898161249dec91398ed0053b1c17fcc62f6ea8d604be3d3a1dbf18ec0409e47"
+  },
+  {
+    "file": "header_70.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w70.json",
+    "status": "ok",
+    "bytes": 638,
+    "sha256": "2e30adbe4a55b64a6018267631f5988a2774262df4f228ab4557bcc51c5432c2"
+  },
+  {
+    "file": "header_71.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w71.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "729544c6d744b3fa38965eebed961dd2dfa6f3f72963158729357c1de619812b"
+  },
+  {
+    "file": "header_72.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w72.json",
+    "status": "ok",
+    "bytes": 636,
+    "sha256": "2f5b21470f84557f404e5bc341c1894d0720a01a74e0a76935b2bc8afd2bfc9a"
+  },
+  {
+    "file": "header_73.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w73.json",
+    "status": "ok",
+    "bytes": 639,
+    "sha256": "dd05952036eed617a2b248b1a7fe4e407448706f3d1637b9069ac1c9375a7aa9"
+  },
+  {
+    "file": "header_74.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w74.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "4b86ccd484bceb8bea85f48b5b22f4085c7b0c710cf7b425445dca9139ecb8ea"
+  },
+  {
+    "file": "header_75.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w75.json",
+    "status": "ok",
+    "bytes": 639,
+    "sha256": "0c64098a051c6b57ed54677d8b3277eeb77055dfd1b759900ca3981aa0925948"
+  },
+  {
+    "file": "header_76.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w76.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "0f749b45f57aa341b7f471dfe80128760866b0441a012a3931c8ebb0043bee62"
+  },
+  {
+    "file": "header_77.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w77.json",
+    "status": "ok",
+    "bytes": 640,
+    "sha256": "e91ca99de45eba54f21b1964b35a1e29ed1af34520273a1b0d5fa577739b0b5c"
+  },
+  {
+    "file": "header_78.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w78.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "cb2c1d3cef6a04753bd5f7d4f96694a2e7fd30d3698d1b264d9382aba6984c88"
+  },
+  {
+    "file": "header_79.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w79.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "8a1c26902e7fe6c8d5bc614608c38373a7e295f35772048aadf3164556c95cb4"
+  },
+  {
+    "file": "header_80.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w80.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "3c1e2c4b1eb401d9feb3ba27b0344c5260170d035e451c04b47c2fb4610213cb"
+  },
+  {
+    "file": "header_81.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w81.json",
+    "status": "ok",
+    "bytes": 643,
+    "sha256": "b0d41409e8c57cbc8e249dbb02f9ad0f7714f028497eaad29776fdb07581cbf8"
+  },
+  {
+    "file": "header_82.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w82.json",
+    "status": "ok",
+    "bytes": 641,
+    "sha256": "0d9cc1a8fc250f2cfa698329b12efca2b0ce22a68de6e6beb9a045bfe31d30d9"
+  },
+  {
+    "file": "header_83.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w83.json",
+    "status": "ok",
+    "bytes": 636,
+    "sha256": "777e47d37f1585a59ee27cf43c42e0955c2eaabaf9e3aaa24428556b8ad8c207"
+  },
+  {
+    "file": "header_84.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w84.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "be5243f7ab6112aeeb6bd665feaa5d7660c6e1b5572f0d1d22d503c2df758661"
+  },
+  {
+    "file": "header_85.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w85.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "83b0b0504a6845e84e0e27aaab7d69a02c825adcd132f6911d22e4fc60221adf"
+  },
+  {
+    "file": "header_86.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w86.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "3da117ea70e64e456c14d11999ddaf6ab88de985d9ac3804f387cf3b5ab95c17"
+  },
+  {
+    "file": "header_87.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w87.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "16b6a25538d5f8ae9b0e4193a5f4727e2f70949c3f6cf9630e4444c4f14de923"
+  },
+  {
+    "file": "header_88.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w88.json",
+    "status": "ok",
+    "bytes": 636,
+    "sha256": "8a7fd103c45cc4dfc920b59997d4ffcc5e7f4796b6108237c3d6401a84c4cde9"
+  },
+  {
+    "file": "header_89.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/forecasts/m0_w89.json",
+    "status": "ok",
+    "bytes": 637,
+    "sha256": "614d2be7ce7520aaa18f4d0ea2f86cdd31a109d0f43b10aa6ad7d7e20919d3f2"
+  },
+  {
+    "file": "original_catalog.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/6577c3c99505da0151da766608d37c01baeece57/california-td/catalog.json",
+    "status": "ok",
+    "bytes": 740453,
+    "sha256": "1dbc7d66bb3a56088b4d941f812436cc76ba62531c3e85d73c557cf69485c6bf"
+  },
+  {
+    "file": "viewer_catalog.json",
+    "source": "https://raw.githubusercontent.com/pabloitu/csep-experiments/3a95491cceede8cf214fca5bb2dc48c780daece9/california-td/catalog.json",
+    "status": "interrupted_before_acquisition"
+  }
+]
