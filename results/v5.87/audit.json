@@ -1,0 +1,35 @@
+{
+  "assessment_score": null,
+  "attempts": [
+    {
+      "curl_exit": 0,
+      "http_status": "403",
+      "received_bytes": 772,
+      "stderr": "",
+      "url": "https://zenodo.org/records/6305669/files/gefe-quadtree-main.zip?download=1"
+    },
+    {
+      "curl_exit": 0,
+      "http_status": "403",
+      "received_bytes": 772,
+      "stderr": "",
+      "url": "https://zenodo.org/api/records/6305669/files/gefe-quadtree-main.zip/content"
+    }
+  ],
+  "forecast_values_parsed": false,
+  "members_opened": false,
+  "pre_freeze_metadata": {
+    "archive_listed_md5": "1b1f59e08b0e347a23190b0fa45fc693",
+    "archive_listed_size": "52.4 MB",
+    "gitlab_API_status": 404,
+    "gitlab_archive_redirect": "https://git.gfz-potsdam.de/users/sign_in",
+    "record_publication_date": "2022-02-28",
+    "record_version": "22.02",
+    "zenodo_API_and_file_HEAD_status": 403
+  },
+  "protocol_commit": "7db9ae07180281499de4a61af33997c57f14a5d6",
+  "source": "10.5281/zenodo.6305669",
+  "status": "blocked_exact_2022_archive_retrieval",
+  "synthetic_tests_passed": 3,
+  "target_values_parsed": false
+}

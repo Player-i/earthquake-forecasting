@@ -1,0 +1,83 @@
+{
+  "geometry": [
+    {
+      "difference_per_report": 3.268325621103854e-05,
+      "draws": 1048576,
+      "end": 16436.0,
+      "events": 1050,
+      "mc_se": 0.05389260783061157,
+      "model": "regional",
+      "original": 1410.6200664395137,
+      "seed": 913000,
+      "spherical": 1410.6543838585353,
+      "start": 14244.0
+    },
+    {
+      "difference_per_report": -0.00011352281265851415,
+      "draws": 1048576,
+      "end": 16770.0,
+      "events": 169,
+      "mc_se": 0.006452661395506596,
+      "model": "regional",
+      "original": 182.11804620513743,
+      "seed": 913001,
+      "spherical": 182.09886084979814,
+      "start": 16436.0
+    },
+    {
+      "difference_per_report": -0.00017418391357360008,
+      "draws": 1048576,
+      "end": 16770.0,
+      "events": 32,
+      "mc_se": 0.0010945959574969995,
+      "model": "regional",
+      "original": 26.624958026317167,
+      "seed": 913002,
+      "spherical": 26.61938414108281,
+      "start": 16740.0
+    },
+    {
+      "difference_per_report": -0.00014113489523879253,
+      "draws": 1048576,
+      "end": 16436.0,
+      "events": 1050,
+      "mc_se": 0.10449943456265273,
+      "model": "adaptive",
+      "original": 1454.3750657903472,
+      "seed": 913003,
+      "spherical": 1454.2268741503465,
+      "start": 14244.0
+    },
+    {
+      "difference_per_report": -0.0001529611214981844,
+      "draws": 1048576,
+      "end": 16770.0,
+      "events": 169,
+      "mc_se": 0.0150098980139084,
+      "model": "adaptive",
+      "original": 203.05930471215873,
+      "seed": 913004,
+      "spherical": 203.03345428262554,
+      "start": 16436.0
+    },
+    {
+      "difference_per_report": -0.00013882628470729408,
+      "draws": 1048576,
+      "end": 16770.0,
+      "events": 32,
+      "mc_se": 0.0018196833213942453,
+      "model": "adaptive",
+      "original": 29.45815338726924,
+      "seed": 913005,
+      "spherical": 29.453710946158605,
+      "start": 16740.0
+    }
+  ],
+  "prefix": {
+    "calibration_controls": 6256,
+    "closed_blocks": 85,
+    "features": 137,
+    "max_abs_difference": 0.0,
+    "sampled_events": 84
+  }
+}

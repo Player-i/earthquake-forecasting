@@ -1,0 +1,251 @@
+{
+  "actual_artifact_transform_authenticated": false,
+  "assessment_score": null,
+  "errors": [
+    "061_postprocess_web_export.py: HTTP Error 404: Not Found",
+    "062_postprocess_web_export.py: HTTP Error 404: Not Found"
+  ],
+  "git_metadata": {
+    "config": {
+      "california_tree": "32ce6e365353ce76a5b3c507fc728deedd3809e5",
+      "commit": "6577c3c99505da0151da766608d37c01baeece57",
+      "config_yml_blob": "e75580e78946253c2f5060a79ba1be2c14de921e",
+      "models_yml_blob": "e9a1dcd995983bdf89364e65e1bf325c23bf40df",
+      "root_tree": "8781001f5d597a5c3cfa29a5ca04ffd1cda4fd48"
+    },
+    "derived": {
+      "california_tree": "b3ca333c7cf6e9b9dd456d3dccb43d49b664764c",
+      "commit": "3a95491cceede8cf214fca5bb2dc48c780daece9",
+      "config_yml_blob": null,
+      "models_yml_blob": null,
+      "root_tree": "cf074b48cc82b368d0d28f0a2a10aa0e045773c5"
+    },
+    "early": {
+      "california_tree": "fac41cbf9e65d583c75692c8a9fbbb44d9af6abd",
+      "commit": "7b6088cdc8178ef141183087c64e7ce3e8b288f9",
+      "config_yml_blob": "986beea87bad8aa200d3a1dbd59c660dfa9b0475",
+      "models_yml_blob": "e9a1dcd995983bdf89364e65e1bf325c23bf40df",
+      "root_tree": "361fc1a52d890bb8a4b8dad5d6dada0d1c7c1e3e"
+    }
+  },
+  "required_evidence": [
+    "original time-window HDF5 rate values or authenticated equivalent",
+    "realized runtime model configuration and library versions",
+    "generation log linking archived inputs to derived headers"
+  ],
+  "source_access": [
+    {
+      "http_status": 200,
+      "name": "config.yml",
+      "sha256": "6363846bb94e602253ed1e8f5a98d73acb6352579f911225e55c4f48fceba392",
+      "size": 944,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/pabloitu/csep-experiments/6577c3c99505da0151da766608d37c01baeece57/california-td/config.yml"
+    },
+    {
+      "http_status": 200,
+      "name": "models.yml",
+      "sha256": "6f65fdf6685e0a5d28b783b7f5e03d74ca983fb28bf00cf6c8c1490719a8b733",
+      "size": 616,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/pabloitu/csep-experiments/6577c3c99505da0151da766608d37c01baeece57/california-td/models.yml"
+    },
+    {
+      "http_status": 200,
+      "name": "early_models.yml",
+      "sha256": "6f65fdf6685e0a5d28b783b7f5e03d74ca983fb28bf00cf6c8c1490719a8b733",
+      "size": 616,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/pabloitu/csep-experiments/7b6088cdc8178ef141183087c64e7ce3e8b288f9/california-td/models.yml"
+    },
+    {
+      "http_status": 200,
+      "name": "convert.py",
+      "sha256": "19341dd31342b75ea801731dfb653ed563daa9080111c9728b0bc4e6dd2d37b2",
+      "size": 1151,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/pabloitu/csep-experiments/6577c3c99505da0151da766608d37c01baeece57/california-td/convert.py"
+    },
+    {
+      "http_status": 200,
+      "name": "forecasts.py",
+      "sha256": "9fa4eb09af0d073acf1c7adf77d84ea61dd78fa8f90032309afaa0696a8ca903",
+      "size": 33100,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/pycsep/bd727aa37c3260431445bf7d98fbc2a96a8b1cd1/csep/core/forecasts.py"
+    },
+    {
+      "http_status": 200,
+      "name": "time_utils.py",
+      "sha256": "e532927c99961a5e2977eca8ac628deb3329d2d80b9c71fc416d122dce6de475",
+      "size": 11453,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/pycsep/bd727aa37c3260431445bf7d98fbc2a96a8b1cd1/csep/utils/time_utils.py"
+    },
+    {
+      "http_status": 200,
+      "name": "061_model.py",
+      "sha256": "165ab1256fb632d831312122c1443ce238e9b8b9a7b6d2cc0dd53bc122b8b6a1",
+      "size": 27184,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/943a28422b774cfd035920a26e7a238fd4bc4a7e/floatcsep/model.py"
+    },
+    {
+      "http_status": 200,
+      "name": "061_repositories.py",
+      "sha256": "60a73c98eaf46e1634e8263cbaeb4f9e21bb618fbfc51c565279772680185bdf",
+      "size": 30172,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/943a28422b774cfd035920a26e7a238fd4bc4a7e/floatcsep/infrastructure/repositories.py"
+    },
+    {
+      "http_status": 200,
+      "name": "061_helpers.py",
+      "sha256": "482e5e8105be77cd32ba5b6b9ffa5437a661653bf88040c38820562916e84834",
+      "size": 41107,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/943a28422b774cfd035920a26e7a238fd4bc4a7e/floatcsep/utils/helpers.py"
+    },
+    {
+      "http_status": 200,
+      "name": "061_experiment.py",
+      "sha256": "1bf21e020353f1890175615ee779202d85fd5d1b948345f208b3d518db505911",
+      "size": 44547,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/943a28422b774cfd035920a26e7a238fd4bc4a7e/floatcsep/experiment.py"
+    },
+    {
+      "error": "HTTP Error 404: Not Found",
+      "name": "061_postprocess_web_export.py",
+      "status": "blocked",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/943a28422b774cfd035920a26e7a238fd4bc4a7e/floatcsep/postprocess/web_export.py"
+    },
+    {
+      "http_status": 200,
+      "name": "062_model.py",
+      "sha256": "165ab1256fb632d831312122c1443ce238e9b8b9a7b6d2cc0dd53bc122b8b6a1",
+      "size": 27184,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/1f5e52b7a5b589710431336152fba8613cea1c61/floatcsep/model.py"
+    },
+    {
+      "http_status": 200,
+      "name": "062_repositories.py",
+      "sha256": "60a73c98eaf46e1634e8263cbaeb4f9e21bb618fbfc51c565279772680185bdf",
+      "size": 30172,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/1f5e52b7a5b589710431336152fba8613cea1c61/floatcsep/infrastructure/repositories.py"
+    },
+    {
+      "http_status": 200,
+      "name": "062_helpers.py",
+      "sha256": "482e5e8105be77cd32ba5b6b9ffa5437a661653bf88040c38820562916e84834",
+      "size": 41107,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/1f5e52b7a5b589710431336152fba8613cea1c61/floatcsep/utils/helpers.py"
+    },
+    {
+      "http_status": 200,
+      "name": "062_experiment.py",
+      "sha256": "1bf21e020353f1890175615ee779202d85fd5d1b948345f208b3d518db505911",
+      "size": 44547,
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/1f5e52b7a5b589710431336152fba8613cea1c61/floatcsep/experiment.py"
+    },
+    {
+      "error": "HTTP Error 404: Not Found",
+      "name": "062_postprocess_web_export.py",
+      "status": "blocked",
+      "url": "https://raw.githubusercontent.com/cseptesting/floatcsep/1f5e52b7a5b589710431336152fba8613cea1c61/floatcsep/postprocess/web_export.py"
+    },
+    {
+      "http_status": 200,
+      "name": "early_commit.json",
+      "sha256": "b75d31e206c1062641ad03a62a672f0db21dcefe120e2dd8fa9445d7850daa9d",
+      "size": 1155,
+      "status": "ok",
+      "url": "https://api.github.com/repos/pabloitu/csep-experiments/git/commits/7b6088cdc8178ef141183087c64e7ce3e8b288f9"
+    },
+    {
+      "http_status": 200,
+      "name": "early_root.json",
+      "sha256": "3e52ce8179cc36791ec332be783d1b43186630877bdde179656befef25b790b8",
+      "size": 1708,
+      "status": "ok",
+      "url": "https://api.github.com/repos/pabloitu/csep-experiments/git/trees/361fc1a52d890bb8a4b8dad5d6dada0d1c7c1e3e"
+    },
+    {
+      "http_status": 200,
+      "name": "early_california_tree.json",
+      "sha256": "8fa7314980f5d826549f840a45ffc582637625bdae4e58b3c94516a3caaf286d",
+      "size": 1326,
+      "status": "ok",
+      "url": "https://api.github.com/repos/pabloitu/csep-experiments/git/trees/fac41cbf9e65d583c75692c8a9fbbb44d9af6abd"
+    },
+    {
+      "http_status": 200,
+      "name": "config_commit.json",
+      "sha256": "bd648002b17fcea6d3a03df3b0447b44d60f56669d2d27ef08bae7d071cd873d",
+      "size": 1170,
+      "status": "ok",
+      "url": "https://api.github.com/repos/pabloitu/csep-experiments/git/commits/6577c3c99505da0151da766608d37c01baeece57"
+    },
+    {
+      "http_status": 200,
+      "name": "config_root.json",
+      "sha256": "d9bd1bc1f1a12c040f4bcfd050c92e39e9b8e7c952b49472a04227dcbc46a6ac",
+      "size": 1918,
+      "status": "ok",
+      "url": "https://api.github.com/repos/pabloitu/csep-experiments/git/trees/8781001f5d597a5c3cfa29a5ca04ffd1cda4fd48"
+    },
+    {
+      "http_status": 200,
+      "name": "config_california_tree.json",
+      "sha256": "5d898b29f7114190535b6512001c470fb82b3a0eafae46668097d4600711b7c2",
+      "size": 1326,
+      "status": "ok",
+      "url": "https://api.github.com/repos/pabloitu/csep-experiments/git/trees/32ce6e365353ce76a5b3c507fc728deedd3809e5"
+    },
+    {
+      "http_status": 200,
+      "name": "derived_commit.json",
+      "sha256": "73d870f063fc68a0f3efc37a1fcdd6988e1158e7174e53f0cf707e8f469134e0",
+      "size": 1152,
+      "status": "ok",
+      "url": "https://api.github.com/repos/pabloitu/csep-experiments/git/commits/3a95491cceede8cf214fca5bb2dc48c780daece9"
+    },
+    {
+      "http_status": 200,
+      "name": "derived_root.json",
+      "sha256": "3dc1f1d99cc921ba10650429977ef16ddc1818cb6ca892428e2eaf1cab2f1c34",
+      "size": 1916,
+      "status": "ok",
+      "url": "https://api.github.com/repos/pabloitu/csep-experiments/git/trees/cf074b48cc82b368d0d28f0a2a10aa0e045773c5"
+    },
+    {
+      "http_status": 200,
+      "name": "derived_california_tree.json",
+      "sha256": "99ee32cd4241cf4bc697641887a00f0d09c1432a9fc21ca03a659f4baa16683b",
+      "size": 2578,
+      "status": "ok",
+      "url": "https://api.github.com/repos/pabloitu/csep-experiments/git/trees/b3ca333c7cf6e9b9dd456d3dccb43d49b664764c"
+    }
+  ],
+  "status": "blocked",
+  "synthetic": {
+    "assessment_score": null,
+    "calendar_days": 90,
+    "conditional_scale": "1/365",
+    "configured_no_unit_scale": "1",
+    "synthetic_header": 0.0041,
+    "synthetic_inverse_bounds": [
+      1.4782500000000003,
+      1.51475
+    ],
+    "synthetic_original_delta_for_one_report": 0.02370670561244949,
+    "synthetic_rate": 1.5,
+    "synthetic_scaled_rate": 0.004109589041095891,
+    "synthetic_wrong_unit_delta_for_one_report": -0.05108781493549578,
+    "warning": "All rates and counts are synthetic; actual viewer generation and original HDF5 unverified."
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "fits": [
+    {
+      "adaptive": {
+        "floor": 0.05,
+        "iterations": 25,
+        "k": 5,
+        "m_ref": 2.95,
+        "theta": {
+          "a": 1.9100811054474458,
+          "gamma": 0.9787375675997273,
+          "log10_c": -2.495693038080998,
+          "log10_d": -0.5085750435174333,
+          "log10_iota": null,
+          "log10_k0": -2.573131898191304,
+          "log10_mu": -6.166328911100648,
+          "log10_tau": 3.1464578020075606,
+          "omega": 0.060284217180491706,
+          "rho": 0.669104762867666
+        }
+      },
+      "auxiliary": 1272,
+      "csv_sha256": "5ac24e89b7ce398aef07892332a9516f751db00817032ae1237d419986454508",
+      "fit_end_exclusive": "2020-01-01 00:00:00",
+      "fit_reports": 13217,
+      "max_origin": "2019-12-28 17:23:32.020000",
+      "refit_adaptive_quadrature": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "max_log_change": 1.0436546918476671e-05,
+        "trigger_order": 2
+      },
+      "refit_regional_quadrature": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "max_log_change": 6.317767359834414e-06,
+        "trigger_order": 2
+      },
+      "regional": {
+        "iterations": 19,
+        "m_ref": 2.95,
+        "theta": {
+          "a": 1.5530579562838343,
+          "gamma": 0.7821831406625416,
+          "log10_c": -2.766604297039265,
+          "log10_d": -0.3718573162178358,
+          "log10_iota": null,
+          "log10_k0": -2.411893185032548,
+          "log10_mu": -6.608812750864003,
+          "log10_tau": 3.7762461583300224,
+          "omega": -0.002056553889541558,
+          "rho": 0.5952347329374046
+        }
+      }
+    },
+    {
+      "adaptive": {
+        "floor": 0.05,
+        "iterations": 21,
+        "k": 5,
+        "m_ref": 2.95,
+        "theta": {
+          "a": 1.9375403555865351,
+          "gamma": 1.003619733461081,
+          "log10_c": -2.5724618276640547,
+          "log10_d": -0.5590153567011573,
+          "log10_iota": null,
+          "log10_k0": -2.632990987795976,
+          "log10_mu": -6.194933480478369,
+          "log10_tau": 3.262754539578654,
+          "omega": 0.05474367486509238,
+          "rho": 0.6649790591156522
+        }
+      },
+      "auxiliary": 1272,
+      "csv_sha256": "ec1b6974d7fa006e5d8e7a94a010d514a63f6f880c31c27fc362b3a8dcab15cd",
+      "fit_end_exclusive": "2026-01-01 00:00:00",
+      "fit_reports": 14267,
+      "max_origin": "2025-12-19 14:52:54.010000",
+      "refit_adaptive_quadrature": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "max_log_change": 2.0713805183856665e-05,
+        "trigger_order": 2
+      },
+      "refit_regional_quadrature": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "max_log_change": 1.1510329234984177e-05,
+        "trigger_order": 2
+      },
+      "regional": {
+        "iterations": 19,
+        "m_ref": 2.95,
+        "theta": {
+          "a": 1.5567522066190325,
+          "gamma": 0.7964206563061204,
+          "log10_c": -2.8571986745235534,
+          "log10_d": -0.42226381542764213,
+          "log10_iota": null,
+          "log10_k0": -2.467736616673526,
+          "log10_mu": -6.649988632203858,
+          "log10_tau": 3.8378064626983104,
+          "omega": -0.010149424276278579,
+          "rho": 0.5824061410917538
+        }
+      }
+    }
+  ],
+  "inputs": {
+    "results/forecast_external/deep/blocks.csv": "35ce2c5de57885393204e7fdd25b0600a40d95c0ba23c84a3621de8a78466629",
+    "results/forecast_external/transfer/blocks.csv": "372c479882cb21a2d9db9446d783944f335eb6eb67282d13263dfef7151f22cb",
+    "results/v5.10/comparison/blocks.csv": "7876b216f9858c4f4c98425920e18eec83bff706c447a3559cc90d3a430275e5"
+  },
+  "outputs": {
+    "blocks.csv": "baf64443338adaf3bbfd8d62c83bee01d8e0bd9b0bc5bb66c70fe357598ed7d7",
+    "summary.csv": "c0515c927c6d28e3045cd282d7b8edafb71c69e42b6986a0806bd7fd25cd7a03"
+  },
+  "sources": {
+    "PROTOCOL.md": "7581e56f61ecb2a69d312451ac4a2d36314fde07ea4d91c5605914d3e9c08cfa",
+    "report.py": "bd68ec22af438ccc9cd277e653ed4de7e0c8b3bfb66eaf52edbb2504953683ba",
+    "run.py": "2b1caa1b69192bd9349bdaab58df97e74a8dddfe9e41525dd3da6c1a06b0a823"
+  }
+}

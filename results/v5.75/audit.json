@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "last_catalog_end_ms": 1794294079551,
+    "url": "https://github.com/azaho/sci-archive1/releases/download/sci-06/06f1084f1a744733582e3a63a15947e064177f533a4b86e4f26b2d410d2df3b2.zip",
+    "v543_exact_vid_matches": 0,
+    "versions_qc_sha256": "af28c492ab520c9f43a7a98c9cf2d65ef67b8a149c4bf20dcd47991fb83e4b65"
+  },
+  "calendar": {
+    "as_of": 1798030800000,
+    "end": 1795611600000,
+    "horizon_ms": 604800000,
+    "maturity_ms": 2419200000,
+    "start": 1794470400000
+  },
+  "candidate_issue_pair_requests": 0,
+  "certifiable_new_forecast_windows": 0,
+  "clipped_unknown_geometry_union": [
+    [
+      1794470400000,
+      1795611600000
+    ]
+  ],
+  "free_week_without_time_overlap": false,
+  "protected_payload_requests_in_frozen_screen": 0,
+  "score": null,
+  "source_pins": {
+    "forecast_v525/PROTOCOL.md": "9c55a835d0669f63a8e3b451a3accd3e1eea8c154454535b1b3c30976e799021",
+    "results/v5.43/aliases.csv": "e5d3fe6fe2ff16a42ccc74d58461bf02627fb3ce70a156ad0301c4d77b0d33ad",
+    "results/v5.43/manifest.csv": "53fc07dc11b1ac5b103a38b15a760795694e007e235af8c4322e0c44d3fab327",
+    "results/v5.66/manifest.csv": "ed8ddfbc73a22c3b0f4cb360e52508c5d7308bb42ce57bc1154f659de0e28ab8",
+    "results/v5.66/screen.csv": "4f1c3c27bbc2fd704b902fe412fe59986f63d0296a8b7f0eb91930bcbd126f76"
+  },
+  "status": "blocked_missing_protected_geometry",
+  "target_catalog_requests": 0,
+  "true_geometry_disjoint_candidates": null,
+  "v525_calendar_start_ms": 1797552000000,
+  "v543_accepted_protected_rows": 9,
+  "v543_active_geometry_unknown": [
+    {
+      "event": "us7000tx9t",
+      "original_geometry": "unavailable_from_pinned_metadata",
+      "t0": 1794470400000,
+      "t1": 1795075200000,
+      "vid": "us7000tx9t/1794469984698"
+    },
+    {
+      "event": "us7000txrk",
+      "original_geometry": "unavailable_from_pinned_metadata",
+      "t0": 1794646800000,
+      "t1": 1795251600000,
+      "vid": "us7000txrk/1794644855343"
+    },
+    {
+      "event": "us7000tywi",
+      "original_geometry": "unavailable_from_pinned_metadata",
+      "t0": 1795143600000,
+      "t1": 1795748400000,
+      "vid": "us7000tywi/1795141982544"
+    },
+    {
+      "event": "us6000ubw3",
+      "original_geometry": "unavailable_from_pinned_metadata",
+      "t0": 1795212000000,
+      "t1": 1795816800000,
+      "vid": "us6000ubw3/1795210729100"
+    },
+    {
+      "event": "nc75468702",
+      "original_geometry": "unavailable_from_pinned_metadata",
+      "t0": 1795330800000,
+      "t1": 1795935600000,
+      "vid": "nc75468702/1795330764844"
+    }
+  ],
+  "v566_min_start_ms": 1797141600000
+}

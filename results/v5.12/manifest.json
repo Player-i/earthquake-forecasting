@@ -1,0 +1,19 @@
+{
+  "outputs": {
+    "ablation.csv": "296686c6b5a6c4da6506c4c6eb8cc9273ba5768c51646637280f545e04ee381b",
+    "pooled.csv": "1408ec85f45b22c3bb7c9a2bb6213d8ab6da0de699f5987f84e1f6643fe0e6ad",
+    "replay.csv": "98872d25b275889e0f043ed0cccb06e2f33173902c311dae527ed2d44459b324",
+    "revisions.csv": "9949937f5b233ec59ce08be165bc3e0437cd67aedf12ed75596b858ea1b2f15d",
+    "run.json": "356a3383a8536d42dd87cd14ae39194f02be56b547caebfc47abb653ea672ca5",
+    "summary.csv": "50bda3923ee0cedece658146211aed3058f280a876fd580998401f3c4cf516b0",
+    "weeks.csv": "244b2399304f35c9a4ef41807556c04addefce1abe748ce12ba14c2f77d90824"
+  },
+  "sources": {
+    "forecast_v512/PROTOCOL.md": "6262acc87742d2dd4f5b232947267597f48f930238caa92abc993344febfbb1d",
+    "forecast_v512/nov.csv": "b9d98f294dcb0c939906bc836740e14900b546c729fef658ca8098b93d0cf1a4",
+    "forecast_v512/report.py": "0afe99ca1610426196135003c4de8444aea5cce80a0c7383157ccba3408e5a10",
+    "forecast_v512/run.py": "f68fcc27cf54c19ac57b3a6c9a913d5a14c93b16c5c9fc1d11229c4af2466846",
+    "forecast_v512/verify_november.py": "c9ac5ea39b12e1be4f176b381fb8c1ca98f06c58510e18b153739ce486579da0",
+    "results/v5.11/manifest.json": "21ac643d9da9361b774301f33c3a0e4fa01de17536ef2726ec3a4f420ab63c42"
+  }
+}
