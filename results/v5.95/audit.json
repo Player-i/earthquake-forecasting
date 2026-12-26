@@ -1,0 +1,105 @@
+{
+  "status": "github_artifact_identity_verified",
+  "records": [
+    {
+      "url": "https://api.github.com/repos/bayonato89/reproducibility_next_day_california/git/commits/6eacae79d0dcf318b29854b79fb4a7dd565a2546",
+      "method": "GET",
+      "http_status": 200,
+      "status": "ok",
+      "bytes": 2339,
+      "sha256": "859c3aa0c62d27291cdbaec736b9bcd7b900bc255860242e0526142dabc3e2b8"
+    },
+    {
+      "url": "https://api.github.com/repos/bayonato89/reproducibility_next_day_california/git/trees/3b83a6d88341ccdaa083d0b12ef6b82866cf8fac?recursive=1",
+      "method": "GET",
+      "http_status": 200,
+      "status": "ok",
+      "bytes": 96249,
+      "sha256": "0c6b9ef7a30d84e3242d5be7f6f7d2f9b8a3f38b13e9a505ce5c18ae848e0e6f"
+    },
+    {
+      "url": "https://api.github.com/repos/bayonato89/reproducibility_next_day_california/git/trees/c7a0c12e5a753ba6ab2528165e02b33db2ed7fcc",
+      "method": "GET",
+      "http_status": 200,
+      "status": "ok",
+      "bytes": 1781,
+      "sha256": "0dade5ca1ada5424849e32ab92a54458fdb57577f2dc1a4367ba4a57ee683cb5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/bayonato89/reproducibility_next_day_california/6eacae79d0dcf318b29854b79fb4a7dd565a2546/code/reproducibility_next_day_california.py",
+      "method": "GET",
+      "http_status": 200,
+      "status": "ok",
+      "bytes": 435273,
+      "sha256": "0434c70008993db8414da41ca23f06e2ff242748da3b80c123d10dd5295adc1e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/bayonato89/reproducibility_next_day_california/6eacae79d0dcf318b29854b79fb4a7dd565a2546/data/catalogues/README",
+      "method": "GET",
+      "http_status": 200,
+      "status": "ok",
+      "bytes": 104,
+      "sha256": "a0f66618d3205affb41862eac76500695b155816bdd6455b770628f2ccd35955"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.24433/CO.0698383.v1",
+      "method": "GET",
+      "http_status": 200,
+      "status": "ok",
+      "bytes": 9142,
+      "sha256": "a7528dda88befe9f599e37bffaecabb5978689f2bd7e9068b52aa5b2c9321b7f"
+    },
+    {
+      "url": "https://codeocean.com/capsule/3685334/tree/v1",
+      "method": "HEAD",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 403
+    }
+  ],
+  "catalog_payloads_read": false,
+  "rate_payloads_read": false,
+  "assessment_score": null,
+  "eligible_for_issuance_score": 0,
+  "commit_time": "2026-06-17T12:23:51Z",
+  "tree_entries": 331,
+  "catalog_subtree_entries": 6,
+  "objects": {
+    "code/reproducibility_next_day_california.py": {
+      "git_blob_sha1": "2877c67722aa66e9fae634635c86e371498f2351",
+      "bytes": 435273
+    },
+    "data/catalogues/README": {
+      "git_blob_sha1": "30d6915ace68212ad011e8cb4facecc61e86257d",
+      "bytes": 104
+    },
+    "data/catalogues/catalogue_2007_2018.obj": {
+      "git_blob_sha1": "8666a4960ef3f056bb7e0559ce13e937f0fba6da",
+      "bytes": 3075185
+    },
+    "data/catalogues/catalogue_2007_2018b.obj": {
+      "git_blob_sha1": "2d279e9eb56ff62c9cad9417827bf0b421bc2b44",
+      "bytes": 2917755
+    },
+    "preprocessed_inputs/ETAS_DROneDayMd295/README": {
+      "git_blob_sha1": "1433f43a18ae12b4b44ff0b47462f13c1cf3e75f",
+      "bytes": 224
+    },
+    "preprocessed_inputs/ETAS_DROneDayMd295/ETAS_DROneDayMd295_dates.csv": {
+      "git_blob_sha1": "d67b970abfd516ffb3d6c227d05a0cb6fa4c3291",
+      "bytes": 10576
+    }
+  },
+  "receipt_like_names": [],
+  "source_filter_line_1based": 911,
+  "named_artifact": "data/catalogues/catalogue_2007_2018.obj",
+  "code_and_readme_exact": true,
+  "coverage_verified": false,
+  "depth_boundary_verified": false,
+  "historical_issue_clock_verified": false,
+  "capsule_doi_verified": true,
+  "capsule_version": "1.0",
+  "capsule_url": "https://codeocean.com/capsule/3685334/tree/v1",
+  "capsule_head_accessible": false,
+  "capsule_file_identity_verified": false
+}
