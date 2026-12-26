@@ -1,0 +1,26 @@
+{
+  "outputs": {
+    "ablations.csv": "f834cc789a98a60cff277689fbf260ab098324337afee516e636fbde7d76f54c",
+    "run.json": "0ddd479876e6ce8c9c0e32aac4454f034cfc5fa11f4daccc2140029cf4e6a933",
+    "summary.csv": "e8c86b4d6fb4acd7e7895bc0df606385b6e9e31d412cbfa9953743206709653d",
+    "weeks.csv": "c4c50d1beae06d5c129f5bd48f517006a8585c374b4f94a4b64df9771e36ab52"
+  },
+  "sources": {
+    "challenge_issue/report.py": "5294c81b515b495b1d90150e4515a08e136423679731fdb0b1533dbaae9734c0",
+    "challenge_issue/run.py": "301c96ea36cdf92faddc6eaeb4a1c89f1989f97077215db064f29d876462440c",
+    "challenge_replication/refit.py": "76ebc9631eb20ac0c631f06442be311aa74b4e62278d550a7df204e7791f8c71",
+    "challenge_rolling/run.py": "2b1caa1b69192bd9349bdaab58df97e74a8dddfe9e41525dd3da6c1a06b0a823",
+    "forecast_v511/run.py": "0c34a569658a31f441cda6a81e8d71e9320fe73592a3b1ef975d71e4511de24f",
+    "forecast_v514/ARCHIVE.md": "884403d4b5c2f5f334670bb4df88a4299de88ec3db21022d94a96ddab24557a6",
+    "forecast_v514/PROTOCOL.md": "156f17b6ada55a703867047ac6b17f2995974c56ff3f5f146dd4d97de5e26a7e",
+    "forecast_v514/history.py": "8df84fb9d58c0f074a5a30edec1bbf6759168813e1bb0d7094a696b28922fcb8",
+    "forecast_v514/manifest.csv": "c9192490f0a5362e31629c8c40dc0737a868691d55e2e63bc03355dcede4b2ea",
+    "forecast_v514/report.py": "a6ad32218e56d2e0a11be153842907a45a7cd28ed72b30162427bd461e6d1e20",
+    "forecast_v514/run.py": "216e4c0d821a26abcd1296162c5ee6f9aebfd4fff7abc338677013b92c411fd9",
+    "forecast_v514/verify_releases.py": "02cd26ed058e4766c3ecee9d2e152b24bab9d0d4a978dc3839890840c9266cbd",
+    "forecast_v52/cells.py": "ff592a348be3684c488ef19dea849e9ef4f3db2510dd74b37e50012095794ebe",
+    "forecast_v52/queries.py": "b0a4aa8179e11ff0da601a70bfda52701ff5f1f343a23da594158d82fd3136be",
+    "forecast_v54/archive.py": "3c0deb89b9316dddecfb26817c1f7b8d81229b155a202b3e444a5e925817cebc",
+    "forecast_v54/releases.csv": "7a94ded1fc73aad8c9836f7ea144fd8926c51b7a6c2f19ae9ef157a889a3ca85"
+  }
+}

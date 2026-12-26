@@ -1,0 +1,19 @@
+{
+  "assessment_score": null,
+  "elapsed_seconds": 13.083,
+  "error": "output must be outside research checkout",
+  "error_type": "AcquisitionError",
+  "header_sha256": "fe57af8a9037386ae65851a3b09da6f56a50cb9a58fe43a52ed50784403ff445",
+  "http_requests": 3,
+  "member": "hdf5_files/ETAS_DROneDayMd2.95_1day.hdf5",
+  "ok": false,
+  "payload_range": [
+    10353149309,
+    11292215786
+  ],
+  "response_body_bytes": 65638,
+  "source": "https://zenodo.org/records/15076187/files/Next_day_CSEP_database.zip",
+  "stage": "local_header",
+  "tail_sha256": "ec4be95ff3e14bdf20105343f866388cd9940b01141fa4191e0ce137b0b58e11",
+  "transport": "curl"
+}

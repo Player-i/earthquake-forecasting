@@ -1,0 +1,868 @@
+{
+  "source_audit_sha256": "ca0c16eeb45d1dd010fc8293bb392bfa5e519c8a5fa3b1dfd80f3c8f5eeb9081",
+  "folder_index_queries": [
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "folder",
+      "source_url": "https://drive.google.com/drive/folders/1hQc7r2SlEVKYr0p7Ux4waMqDnemWVr8r",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1hQc7r2SlEVKYr0p7Ux4waMqDnemWVr8r&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 503: Service Unavailable",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "folder",
+      "source_url": "https://drive.google.com/drive/folders/1HEGoBNtYc1kcxsxbXY2CQ2HDtOB-grPh",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1HEGoBNtYc1kcxsxbXY2CQ2HDtOB-grPh&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 503: Service Unavailable",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "folder",
+      "source_url": "https://drive.google.com/drive/folders/1oaB4cb8c1YZ5Mvd6nFkuOs3R3Q92LeTY",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1oaB4cb8c1YZ5Mvd6nFkuOs3R3Q92LeTY&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 503: Service Unavailable",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "folder",
+      "source_url": "https://drive.google.com/drive/folders/1hUGNNhawsD7MQ5MZPil-a_wKSgiMmuKF",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1hUGNNhawsD7MQ5MZPil-a_wKSgiMmuKF&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 503: Service Unavailable",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "folder",
+      "source_url": "https://drive.google.com/drive/folders/1vdvC2gH6trVeZD6hHgo9gjYjalmHvXF2",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1vdvC2gH6trVeZD6hHgo9gjYjalmHvXF2&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "folder",
+      "source_url": "https://drive.google.com/drive/folders/10edxbejvN_M0Ho_QBCAC-RAYFOh1-ZNT",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F10edxbejvN_M0Ho_QBCAC-RAYFOh1-ZNT&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    }
+  ],
+  "folder_page_queries": [
+    {
+      "window": "2026-01-05-1800",
+      "url": "https://drive.google.com/drive/folders/1hQc7r2SlEVKYr0p7Ux4waMqDnemWVr8r",
+      "http_status": 200,
+      "body_bytes": 409567,
+      "sha256": "46bb0daf96eb69a8f8288f84a353f9abc7ba2c0b23bae7d78c297b44f55580d8",
+      "fixed_ids_present": {
+        "counts2.pdf": true,
+        "loglik2.csv": true,
+        "msg.txt": true,
+        "spatial2.Rda": true,
+        "ssNZ-version.txt": true
+      },
+      "explicit_named_clock_attrs": {
+        "counts2.pdf": [],
+        "loglik2.csv": [],
+        "msg.txt": [],
+        "spatial2.Rda": [],
+        "ssNZ-version.txt": []
+      }
+    },
+    {
+      "window": "2026-02-09-1800",
+      "url": "https://drive.google.com/drive/folders/1HEGoBNtYc1kcxsxbXY2CQ2HDtOB-grPh",
+      "http_status": 200,
+      "body_bytes": 410189,
+      "sha256": "a34cc31489be8c95f6004ab3aa3811e6b7fb4b87f3f93e21e1340ab3a6150f48",
+      "fixed_ids_present": {
+        "counts2.pdf": true,
+        "loglik2.csv": true,
+        "msg.txt": true,
+        "spatial2.Rda": true,
+        "ssNZ-version.txt": true
+      },
+      "explicit_named_clock_attrs": {
+        "counts2.pdf": [],
+        "loglik2.csv": [],
+        "msg.txt": [],
+        "spatial2.Rda": [],
+        "ssNZ-version.txt": []
+      }
+    },
+    {
+      "window": "2026-03-09-1800",
+      "url": "https://drive.google.com/drive/folders/1oaB4cb8c1YZ5Mvd6nFkuOs3R3Q92LeTY",
+      "http_status": 200,
+      "body_bytes": 409768,
+      "sha256": "dc701ab8ea48097999a01022cf8fdee770632240d553d5bd94f3c7e591b37b9e",
+      "fixed_ids_present": {
+        "counts2.pdf": true,
+        "loglik2.csv": true,
+        "msg.txt": true,
+        "spatial2.Rda": true,
+        "ssNZ-version.txt": true
+      },
+      "explicit_named_clock_attrs": {
+        "counts2.pdf": [],
+        "loglik2.csv": [],
+        "msg.txt": [],
+        "spatial2.Rda": [],
+        "ssNZ-version.txt": []
+      }
+    },
+    {
+      "window": "2026-04-06-1800",
+      "url": "https://drive.google.com/drive/folders/1hUGNNhawsD7MQ5MZPil-a_wKSgiMmuKF",
+      "http_status": 200,
+      "body_bytes": 420620,
+      "sha256": "1fd4bc46ef60520442fdd5ffb052f79a15cab6aa5e8175a1cd1a127fb3c7a90d",
+      "fixed_ids_present": {
+        "counts2.pdf": true,
+        "loglik2.csv": true,
+        "msg.txt": true,
+        "spatial2.Rda": true,
+        "ssNZ-version.txt": true
+      },
+      "explicit_named_clock_attrs": {
+        "counts2.pdf": [],
+        "loglik2.csv": [],
+        "msg.txt": [],
+        "spatial2.Rda": [],
+        "ssNZ-version.txt": []
+      }
+    },
+    {
+      "window": "2026-05-04-1800",
+      "url": "https://drive.google.com/drive/folders/1vdvC2gH6trVeZD6hHgo9gjYjalmHvXF2",
+      "http_status": 200,
+      "body_bytes": 409442,
+      "sha256": "cb3e82312c7ed84989b296ea178a11fb1f29a3ccfe64e1dc50ca5f84904f5492",
+      "fixed_ids_present": {
+        "counts2.pdf": true,
+        "loglik2.csv": true,
+        "msg.txt": true,
+        "spatial2.Rda": true,
+        "ssNZ-version.txt": true
+      },
+      "explicit_named_clock_attrs": {
+        "counts2.pdf": [],
+        "loglik2.csv": [],
+        "msg.txt": [],
+        "spatial2.Rda": [],
+        "ssNZ-version.txt": []
+      }
+    },
+    {
+      "window": "2026-06-01-1800",
+      "url": "https://drive.google.com/drive/folders/10edxbejvN_M0Ho_QBCAC-RAYFOh1-ZNT",
+      "http_status": 200,
+      "body_bytes": 409644,
+      "sha256": "45116a7f5e5c1e5fc959e7d804ae52dd9e460b4e6fdd6e241218922e6d1776e3",
+      "fixed_ids_present": {
+        "counts2.pdf": true,
+        "loglik2.csv": true,
+        "msg.txt": true,
+        "spatial2.Rda": true,
+        "ssNZ-version.txt": true
+      },
+      "explicit_named_clock_attrs": {
+        "counts2.pdf": [],
+        "loglik2.csv": [],
+        "msg.txt": [],
+        "spatial2.Rda": [],
+        "ssNZ-version.txt": []
+      }
+    }
+  ],
+  "item_index_queries": [
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/file/d/1yGgdZXEvBUPYKkPFR0jE7TN7ZyR4TgMC/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1yGgdZXEvBUPYKkPFR0jE7TN7ZyR4TgMC%2Fview&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1yGgdZXEvBUPYKkPFR0jE7TN7ZyR4TgMC",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1yGgdZXEvBUPYKkPFR0jE7TN7ZyR4TgMC&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/file/d/1LpNT9JzK_-ZIjroJQZhbHoJGyrglEtqg/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1LpNT9JzK_-ZIjroJQZhbHoJGyrglEtqg%2Fview&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 503: Service Unavailable",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/uc?export=download&id=1LpNT9JzK_-ZIjroJQZhbHoJGyrglEtqg",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1LpNT9JzK_-ZIjroJQZhbHoJGyrglEtqg&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/file/d/1DDZmYo1FAnaMClxU0-cIMQ4-y8TUf8Er/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1DDZmYo1FAnaMClxU0-cIMQ4-y8TUf8Er%2Fview&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1DDZmYo1FAnaMClxU0-cIMQ4-y8TUf8Er",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1DDZmYo1FAnaMClxU0-cIMQ4-y8TUf8Er&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/file/d/1wFb7LSIs44CWisUcJCGGwqFAux5aT6uu/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1wFb7LSIs44CWisUcJCGGwqFAux5aT6uu%2Fview&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/uc?export=download&id=1wFb7LSIs44CWisUcJCGGwqFAux5aT6uu",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1wFb7LSIs44CWisUcJCGGwqFAux5aT6uu&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/file/d/1dDNsSg_mGfoUBpjQerhF7Pd64BJ26R2Q/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1dDNsSg_mGfoUBpjQerhF7Pd64BJ26R2Q%2Fview&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-01-05-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1dDNsSg_mGfoUBpjQerhF7Pd64BJ26R2Q",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1dDNsSg_mGfoUBpjQerhF7Pd64BJ26R2Q&matchType=exact&from=20260105&to=20260202&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/file/d/191BW60i9wy6LBSxE5f6Oaz2qI1f-CGss/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F191BW60i9wy6LBSxE5f6Oaz2qI1f-CGss%2Fview&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=191BW60i9wy6LBSxE5f6Oaz2qI1f-CGss",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D191BW60i9wy6LBSxE5f6Oaz2qI1f-CGss&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/file/d/1iyyCSDhZ4pi1NweB9WoSyMLd4U1oevqK/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1iyyCSDhZ4pi1NweB9WoSyMLd4U1oevqK%2Fview&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/uc?export=download&id=1iyyCSDhZ4pi1NweB9WoSyMLd4U1oevqK",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1iyyCSDhZ4pi1NweB9WoSyMLd4U1oevqK&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/file/d/1fKxuT28qwsbxqAlkE1Si_Y8JrEp32diH/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1fKxuT28qwsbxqAlkE1Si_Y8JrEp32diH%2Fview&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1fKxuT28qwsbxqAlkE1Si_Y8JrEp32diH",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1fKxuT28qwsbxqAlkE1Si_Y8JrEp32diH&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/file/d/1v60mnaIduBng_c-kpGM4loMpXxz4d8A3/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1v60mnaIduBng_c-kpGM4loMpXxz4d8A3%2Fview&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/uc?export=download&id=1v60mnaIduBng_c-kpGM4loMpXxz4d8A3",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1v60mnaIduBng_c-kpGM4loMpXxz4d8A3&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/file/d/1nodoeZNg_MlhWabzlqip9L8FRjnHSDIc/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1nodoeZNg_MlhWabzlqip9L8FRjnHSDIc%2Fview&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-02-09-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1nodoeZNg_MlhWabzlqip9L8FRjnHSDIc",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1nodoeZNg_MlhWabzlqip9L8FRjnHSDIc&matchType=exact&from=20260209&to=20260309&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/file/d/1D3cj8jERyPh_5LKuKKLu8EqycFuJfa2Z/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1D3cj8jERyPh_5LKuKKLu8EqycFuJfa2Z%2Fview&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1D3cj8jERyPh_5LKuKKLu8EqycFuJfa2Z",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1D3cj8jERyPh_5LKuKKLu8EqycFuJfa2Z&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/file/d/121w-991td3aTGTNWCiHmc5RB4C9DFntA/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F121w-991td3aTGTNWCiHmc5RB4C9DFntA%2Fview&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/uc?export=download&id=121w-991td3aTGTNWCiHmc5RB4C9DFntA",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D121w-991td3aTGTNWCiHmc5RB4C9DFntA&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/file/d/1KgMv7eiX2Yq3KNQnFgVJl-BgMBdScyNb/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1KgMv7eiX2Yq3KNQnFgVJl-BgMBdScyNb%2Fview&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1KgMv7eiX2Yq3KNQnFgVJl-BgMBdScyNb",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1KgMv7eiX2Yq3KNQnFgVJl-BgMBdScyNb&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/file/d/1z-Xta-OOsvAL061VTUn5GcAKOpvj15Kx/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1z-Xta-OOsvAL061VTUn5GcAKOpvj15Kx%2Fview&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/uc?export=download&id=1z-Xta-OOsvAL061VTUn5GcAKOpvj15Kx",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1z-Xta-OOsvAL061VTUn5GcAKOpvj15Kx&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/file/d/1D2MiGskNm9AAGtgta6HfxX0AXswAz_Bm/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1D2MiGskNm9AAGtgta6HfxX0AXswAz_Bm%2Fview&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-03-09-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1D2MiGskNm9AAGtgta6HfxX0AXswAz_Bm",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1D2MiGskNm9AAGtgta6HfxX0AXswAz_Bm&matchType=exact&from=20260309&to=20260406&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/file/d/1AatNARGHqhJYjKrquAi11Vbv9GaYwJjW/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1AatNARGHqhJYjKrquAi11Vbv9GaYwJjW%2Fview&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1AatNARGHqhJYjKrquAi11Vbv9GaYwJjW",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1AatNARGHqhJYjKrquAi11Vbv9GaYwJjW&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/file/d/1TvvqWozclVkGgm9oHHABaBbcDAqXW-jw/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1TvvqWozclVkGgm9oHHABaBbcDAqXW-jw%2Fview&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/uc?export=download&id=1TvvqWozclVkGgm9oHHABaBbcDAqXW-jw",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1TvvqWozclVkGgm9oHHABaBbcDAqXW-jw&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/file/d/1izK7AOKNgWqWREOxRFyqnrLZ4rmleP_b/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1izK7AOKNgWqWREOxRFyqnrLZ4rmleP_b%2Fview&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1izK7AOKNgWqWREOxRFyqnrLZ4rmleP_b",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1izK7AOKNgWqWREOxRFyqnrLZ4rmleP_b&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/file/d/1tl1G77vq7qp1tkU8VsdaXkONlfgdVbrz/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1tl1G77vq7qp1tkU8VsdaXkONlfgdVbrz%2Fview&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/uc?export=download&id=1tl1G77vq7qp1tkU8VsdaXkONlfgdVbrz",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1tl1G77vq7qp1tkU8VsdaXkONlfgdVbrz&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/file/d/1s1oo7ucUd62ISV6dc7Wzsa48kN52VO8W/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1s1oo7ucUd62ISV6dc7Wzsa48kN52VO8W%2Fview&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-04-06-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1s1oo7ucUd62ISV6dc7Wzsa48kN52VO8W",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1s1oo7ucUd62ISV6dc7Wzsa48kN52VO8W&matchType=exact&from=20260406&to=20260504&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/file/d/1uvfKC0KLnrNKJ9QlDIfnvmnUlrpfr1Yf/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1uvfKC0KLnrNKJ9QlDIfnvmnUlrpfr1Yf%2Fview&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1uvfKC0KLnrNKJ9QlDIfnvmnUlrpfr1Yf",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1uvfKC0KLnrNKJ9QlDIfnvmnUlrpfr1Yf&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/file/d/1IgFYv3PmGknevzxdmstgZzw01xvzjXQ_/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1IgFYv3PmGknevzxdmstgZzw01xvzjXQ_%2Fview&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/uc?export=download&id=1IgFYv3PmGknevzxdmstgZzw01xvzjXQ_",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1IgFYv3PmGknevzxdmstgZzw01xvzjXQ_&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/file/d/1GRbB3nUaYmPLIJF5GBTYvizjWvZ8NONd/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1GRbB3nUaYmPLIJF5GBTYvizjWvZ8NONd%2Fview&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1GRbB3nUaYmPLIJF5GBTYvizjWvZ8NONd",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1GRbB3nUaYmPLIJF5GBTYvizjWvZ8NONd&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/file/d/1y85fAzClZHEF_mq7qzHfcc1BEawU0y1A/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1y85fAzClZHEF_mq7qzHfcc1BEawU0y1A%2Fview&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/uc?export=download&id=1y85fAzClZHEF_mq7qzHfcc1BEawU0y1A",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1y85fAzClZHEF_mq7qzHfcc1BEawU0y1A&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/file/d/1JtWH2Fwz7oifUbmlF4BzoN42PEB65vZ8/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1JtWH2Fwz7oifUbmlF4BzoN42PEB65vZ8%2Fview&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-05-04-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1JtWH2Fwz7oifUbmlF4BzoN42PEB65vZ8",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1JtWH2Fwz7oifUbmlF4BzoN42PEB65vZ8&matchType=exact&from=20260504&to=20260601&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/file/d/14iGAAn-uoWkhkx72IqBmHmsGWfWfE0RS/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F14iGAAn-uoWkhkx72IqBmHmsGWfWfE0RS%2Fview&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "counts2.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=14iGAAn-uoWkhkx72IqBmHmsGWfWfE0RS",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D14iGAAn-uoWkhkx72IqBmHmsGWfWfE0RS&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/file/d/108xtg2fqLIF6FDJ_rRta4nwBvGA3P6v5/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F108xtg2fqLIF6FDJ_rRta4nwBvGA3P6v5%2Fview&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "loglik2.csv",
+      "source_url": "https://drive.google.com/uc?export=download&id=108xtg2fqLIF6FDJ_rRta4nwBvGA3P6v5",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D108xtg2fqLIF6FDJ_rRta4nwBvGA3P6v5&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/file/d/1_aIGoeK6eyYRV4JL8tBr3zCvoFTNQ_Zh/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1_aIGoeK6eyYRV4JL8tBr3zCvoFTNQ_Zh%2Fview&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "msg.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=1_aIGoeK6eyYRV4JL8tBr3zCvoFTNQ_Zh",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1_aIGoeK6eyYRV4JL8tBr3zCvoFTNQ_Zh&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/file/d/1wgq7sVGKs0uffTs-dbqgLcydVLGskbYE/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1wgq7sVGKs0uffTs-dbqgLcydVLGskbYE%2Fview&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "spatial2.Rda",
+      "source_url": "https://drive.google.com/uc?export=download&id=1wgq7sVGKs0uffTs-dbqgLcydVLGskbYE",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D1wgq7sVGKs0uffTs-dbqgLcydVLGskbYE&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/file/d/10ikxOA656xS6dUeglMLzHmggjRAG5xWe/view",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F10ikxOA656xS6dUeglMLzHmggjRAG5xWe%2Fview&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 429,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "query_valid": false,
+      "parse_error": "ValueError: index body unavailable or exceeds cap"
+    },
+    {
+      "window": "2026-06-01-1800",
+      "artifact": "ssNZ-version.txt",
+      "source_url": "https://drive.google.com/uc?export=download&id=10ikxOA656xS6dUeglMLzHmggjRAG5xWe",
+      "index_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D10ikxOA656xS6dUeglMLzHmggjRAG5xWe&matchType=exact&from=20260601&to=20260629&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=500",
+      "http_status": 200,
+      "body_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "captures": [],
+      "query_valid": true
+    }
+  ],
+  "item_index_gate_closed": false,
+  "valid_archive_queries": 50,
+  "possible_payload_receipt_leads": 0,
+  "assessment_eligible_windows": 0,
+  "forecast_or_target_payloads_fetched": false,
+  "assessment_score": null,
+  "status": "metadata_only_no_scoring_authorization"
+}

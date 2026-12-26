@@ -1,0 +1,898 @@
+{
+  "yearly": [
+    {
+      "year": 2016,
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2016-01-01&endtime=2017-01-01",
+      "event_ids": [],
+      "status": "ok",
+      "sha256": "2aa20a9725f42145efdfdacf2dbcefcfd21b0fe3356eadb55066f8a15f09c9cc"
+    },
+    {
+      "year": 2017,
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2017-01-01&endtime=2018-01-01",
+      "event_ids": [],
+      "status": "ok",
+      "sha256": "b53ca4c6fe4e3c48b77ee4128e8dbe02fc8935b45eeef2beb67bc0d2a7757792"
+    },
+    {
+      "year": 2018,
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2018-01-01&endtime=2019-01-01",
+      "event_ids": [],
+      "status": "ok",
+      "sha256": "8bedc4cfc1c5d8d3a9714937bbd03acf25be51e81b8928ae720b312a8bed0ac0"
+    },
+    {
+      "year": 2019,
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2019-01-01&endtime=2020-01-01",
+      "event_ids": [
+        "ci38457511"
+      ],
+      "status": "ok",
+      "sha256": "236d4bcca9bb3f2df6b6135b77201892fb2677020f9ded59296c5737ed37b746"
+    },
+    {
+      "year": 2020,
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2020-01-01&endtime=2021-01-01",
+      "event_ids": [
+        "pr2020007007"
+      ],
+      "status": "ok",
+      "sha256": "be9a463dc03f78f8fbbe183449f8d4d089741a1a81d25fb778f4acefa7aa5a0d"
+    },
+    {
+      "year": 2021,
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2021-01-01&endtime=2022-01-01",
+      "event_ids": [],
+      "status": "ok",
+      "sha256": "515842bcb909dea4c1e4c2c3d9fce1e1d9992c31ba1a75ccf14d5c6e596a8fc8"
+    },
+    {
+      "year": 2022,
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2022-01-01&endtime=2023-01-01",
+      "event_ids": [],
+      "status": "ok",
+      "sha256": "f97a758bcc4551e3bbde2c76d64f75b522076783f769879c07532f4bc588f927"
+    },
+    {
+      "year": 2023,
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2023-01-01&endtime=2024-01-01",
+      "event_ids": [],
+      "status": "ok",
+      "sha256": "9c1c0243f3412f08459522fb8731d6ebd4694e50e3bb774a5dfc999e9c98f383"
+    }
+  ],
+  "metadata": [
+    {
+      "event": "ci38457511",
+      "status": "unavailable",
+      "reason": "No valid ComCat response"
+    },
+    {
+      "event": "pr2020007007",
+      "status": "ok",
+      "products": 165,
+      "sha256": "b0be883ac327b431af017f3f324e21d07e4dbcd19a0c0bc1e2615feb4729cd91"
+    },
+    {
+      "event": "us6000qw60",
+      "status": "ok",
+      "products": 80,
+      "sha256": "c1688a2bacbac8644161fb4ec0151144e8f541aafe0124a58e34c6a30119182e"
+    },
+    {
+      "event": "us6000rl31",
+      "status": "ok",
+      "products": 56,
+      "sha256": "da3c06cf760ca674349b41a260dce34442670282b2ad2e4f8519dd8741ca03c7"
+    },
+    {
+      "event": "us6000t7zp",
+      "status": "ok",
+      "products": 53,
+      "sha256": "4323116e541123243be91ca8d6feb2c3754329ce6eb09bc63c25f40e63b937b3"
+    },
+    {
+      "event": "us6000tjl2",
+      "status": "ok",
+      "products": 33,
+      "sha256": "b08f4cb4623ec5ffedd1a392ea78002bdf2a874b64a86249920eea3550de102a"
+    },
+    {
+      "event": "us6000tkt2",
+      "status": "ok",
+      "products": 44,
+      "sha256": "7a0de768187aaec5251324672a523fd166473b3518dc87771e81b411af472d12"
+    },
+    {
+      "event": "us6000u18k",
+      "status": "ok",
+      "products": 26,
+      "sha256": "b9a26bb730218a35efef0aad213df85c511af6dce736dc974f9943cf5a5d0f2a"
+    },
+    {
+      "event": "us7000nzf3",
+      "status": "ok",
+      "products": 82,
+      "sha256": "6d90f7cf5446da89ed67ccdae1f29550d98abb0436247b3889ad0a931636a2ef"
+    },
+    {
+      "event": "us7000pn9s",
+      "status": "ok",
+      "products": 75,
+      "sha256": "0f18535520d0bc80da0bbd13569583cf1ae68cf73c63aee95ff97b67c8540e5b"
+    },
+    {
+      "event": "us7000qsvj",
+      "status": "ok",
+      "products": 72,
+      "sha256": "31c113a2ebdb9ee42aae6dd9bfb8d9cefff63caac53f7824363801913146317e"
+    }
+  ],
+  "puerto_rico": [
+    {
+      "label": "1 Day",
+      "high": 4,
+      "candidates": 0,
+      "on_time": 0,
+      "late": 0,
+      "rows": []
+    },
+    {
+      "label": "1 Day",
+      "high": 5,
+      "candidates": 10,
+      "on_time": 0,
+      "late": 10,
+      "rows": [
+        {
+          "vid": "pr2020007007/1578558875304",
+          "t0": 1578560400000,
+          "t1": 1578646800000,
+          "status": "late",
+          "index_time": 1610504897549,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578645277168",
+          "t0": 1578646800000,
+          "t1": 1578733200000,
+          "status": "late",
+          "index_time": 1610507402537,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578700625012",
+          "t0": 1578700800000,
+          "t1": 1578787200000,
+          "status": "late",
+          "index_time": 1610507388751,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578731680200",
+          "t0": 1578733200000,
+          "t1": 1578819600000,
+          "status": "late",
+          "index_time": 1610504860268,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578758162167",
+          "t0": 1578758400000,
+          "t1": 1578844800000,
+          "status": "late",
+          "index_time": 1610504890410,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578818069219",
+          "t0": 1578819600000,
+          "t1": 1578906000000,
+          "status": "late",
+          "index_time": 1610491959988,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578898427792",
+          "t0": 1578898800000,
+          "t1": 1578985200000,
+          "status": "late",
+          "index_time": 1610491958019,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578898564183",
+          "t0": 1578898800000,
+          "t1": 1578985200000,
+          "status": "late",
+          "index_time": 1610505485286,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578904512129",
+          "t0": 1578906000000,
+          "t1": 1578992400000,
+          "status": "late",
+          "index_time": 1610505479391,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578990878276",
+          "t0": 1578992400000,
+          "t1": 1579078800000,
+          "status": "late",
+          "index_time": 1610499677155,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "label": "1 Week",
+      "high": 4,
+      "candidates": 0,
+      "on_time": 0,
+      "late": 0,
+      "rows": []
+    },
+    {
+      "label": "1 Week",
+      "high": 5,
+      "candidates": 10,
+      "on_time": 0,
+      "late": 10,
+      "rows": [
+        {
+          "vid": "pr2020007007/1578558875304",
+          "t0": 1578560400000,
+          "t1": 1579165200000,
+          "status": "late",
+          "index_time": 1610504897549,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578645277168",
+          "t0": 1578646800000,
+          "t1": 1579251600000,
+          "status": "late",
+          "index_time": 1610507402537,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578700625012",
+          "t0": 1578700800000,
+          "t1": 1579305600000,
+          "status": "late",
+          "index_time": 1610507388751,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578731680200",
+          "t0": 1578733200000,
+          "t1": 1579338000000,
+          "status": "late",
+          "index_time": 1610504860268,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578758162167",
+          "t0": 1578758400000,
+          "t1": 1579363200000,
+          "status": "late",
+          "index_time": 1610504890410,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578818069219",
+          "t0": 1578819600000,
+          "t1": 1579424400000,
+          "status": "late",
+          "index_time": 1610491959988,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578898427792",
+          "t0": 1578898800000,
+          "t1": 1579503600000,
+          "status": "late",
+          "index_time": 1610491958019,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578898564183",
+          "t0": 1578898800000,
+          "t1": 1579503600000,
+          "status": "late",
+          "index_time": 1610505485286,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578904512129",
+          "t0": 1578906000000,
+          "t1": 1579510800000,
+          "status": "late",
+          "index_time": 1610505479391,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578990878276",
+          "t0": 1578992400000,
+          "t1": 1579597200000,
+          "status": "late",
+          "index_time": 1610499677155,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        }
+      ]
+    },
+    {
+      "label": "1 Month",
+      "high": 4,
+      "candidates": 0,
+      "on_time": 0,
+      "late": 0,
+      "rows": []
+    },
+    {
+      "label": "1 Month",
+      "high": 5,
+      "candidates": 10,
+      "on_time": 0,
+      "late": 10,
+      "rows": [
+        {
+          "vid": "pr2020007007/1578558875304",
+          "t0": 1578560400000,
+          "t1": 1581152400000,
+          "status": "late",
+          "index_time": 1610504897549,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578645277168",
+          "t0": 1578646800000,
+          "t1": 1581238800000,
+          "status": "late",
+          "index_time": 1610507402537,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578700625012",
+          "t0": 1578700800000,
+          "t1": 1581292800000,
+          "status": "late",
+          "index_time": 1610507388751,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578731680200",
+          "t0": 1578733200000,
+          "t1": 1581325200000,
+          "status": "late",
+          "index_time": 1610504860268,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578758162167",
+          "t0": 1578758400000,
+          "t1": 1581350400000,
+          "status": "late",
+          "index_time": 1610504890410,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578818069219",
+          "t0": 1578819600000,
+          "t1": 1581411600000,
+          "status": "late",
+          "index_time": 1610491959988,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578898427792",
+          "t0": 1578898800000,
+          "t1": 1581490800000,
+          "status": "late",
+          "index_time": 1610491958019,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578898564183",
+          "t0": 1578898800000,
+          "t1": 1581490800000,
+          "status": "late",
+          "index_time": 1610505485286,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578904512129",
+          "t0": 1578906000000,
+          "t1": 1581498000000,
+          "status": "late",
+          "index_time": 1610505479391,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        },
+        {
+          "vid": "pr2020007007/1578990878276",
+          "t0": 1578992400000,
+          "t1": 1581584400000,
+          "status": "late",
+          "index_time": 1610499677155,
+          "forecast_hash": false,
+          "data_hash": true,
+          "inline": true
+        }
+      ]
+    }
+  ],
+  "etas_products": [
+    {
+      "event": "pr2020007007",
+      "archive_versions": 145,
+      "archive_fd": 0,
+      "official_matched": 145,
+      "official_fd": 0,
+      "forecast_json": 27,
+      "inline": 118
+    },
+    {
+      "event": "us6000qw60",
+      "archive_versions": 78,
+      "archive_fd": 0,
+      "official_matched": 78,
+      "official_fd": 0,
+      "forecast_json": 78,
+      "inline": 0
+    },
+    {
+      "event": "us6000rl31",
+      "archive_versions": 56,
+      "archive_fd": 0,
+      "official_matched": 56,
+      "official_fd": 0,
+      "forecast_json": 56,
+      "inline": 0
+    },
+    {
+      "event": "us6000t7zp",
+      "archive_versions": 48,
+      "archive_fd": 0,
+      "official_matched": 48,
+      "official_fd": 0,
+      "forecast_json": 48,
+      "inline": 0
+    },
+    {
+      "event": "us6000tjl2",
+      "archive_versions": 27,
+      "archive_fd": 0,
+      "official_matched": 27,
+      "official_fd": 0,
+      "forecast_json": 27,
+      "inline": 0
+    },
+    {
+      "event": "us6000tkt2",
+      "archive_versions": 39,
+      "archive_fd": 0,
+      "official_matched": 39,
+      "official_fd": 0,
+      "forecast_json": 39,
+      "inline": 0
+    },
+    {
+      "event": "us6000u18k",
+      "archive_versions": 21,
+      "archive_fd": 0,
+      "official_matched": 21,
+      "official_fd": 0,
+      "forecast_json": 21,
+      "inline": 0
+    },
+    {
+      "event": "us7000nzf3",
+      "archive_versions": 81,
+      "archive_fd": 0,
+      "official_matched": 81,
+      "official_fd": 0,
+      "forecast_json": 81,
+      "inline": 0
+    },
+    {
+      "event": "us7000pn9s",
+      "archive_versions": 75,
+      "archive_fd": 0,
+      "official_matched": 75,
+      "official_fd": 0,
+      "forecast_json": 75,
+      "inline": 0
+    },
+    {
+      "event": "us7000qsvj",
+      "archive_versions": 72,
+      "archive_fd": 0,
+      "official_matched": 72,
+      "official_fd": 0,
+      "forecast_json": 72,
+      "inline": 0
+    }
+  ],
+  "etas_schema": [
+    {
+      "event": "pr2020007007",
+      "status": "no_on_time_direct_release"
+    },
+    {
+      "event": "us6000qw60",
+      "vid": "us6000qw60/1753979390868",
+      "sha256": "be15756c9b0f9115bb6c98cee9a2f27b847dcbea3918fd822de332f3ef183f57",
+      "declared_circle": true,
+      "index_time": 1753979392410,
+      "t0": 1753981232443,
+      "top_keys": [
+        "advisoryTimeFrame",
+        "barLabels",
+        "creationTime",
+        "expireTime",
+        "forecast",
+        "fractileProbabilities",
+        "injectableText",
+        "model",
+        "observations",
+        "template"
+      ],
+      "model_keys": [
+        "name",
+        "parameters",
+        "reference"
+      ],
+      "parameter_keys": [
+        "Mc",
+        "a",
+        "ams",
+        "b",
+        "c",
+        "magMain",
+        "p",
+        "regionCenterLat",
+        "regionCenterLon",
+        "regionRadius",
+        "regionType"
+      ],
+      "status": "ok"
+    },
+    {
+      "event": "us6000rl31",
+      "vid": "us6000rl31/1763682621135",
+      "sha256": "bfb21386c59384bef61b0b7ac94abd82ff2f03397b6ff6c91307357b5fb5d6fc",
+      "declared_circle": true,
+      "index_time": 1763682623279,
+      "t0": 1763683234188,
+      "top_keys": [
+        "advisoryTimeFrame",
+        "barLabels",
+        "creationTime",
+        "expireTime",
+        "forecast",
+        "fractileProbabilities",
+        "injectableText",
+        "model",
+        "nextForecastTime",
+        "observations",
+        "template"
+      ],
+      "model_keys": [
+        "name",
+        "parameters",
+        "reference"
+      ],
+      "parameter_keys": [
+        "Mc",
+        "a",
+        "ams",
+        "b",
+        "c",
+        "magMain",
+        "p",
+        "regionCenterLat",
+        "regionCenterLon",
+        "regionRadius",
+        "regionType"
+      ],
+      "status": "ok"
+    },
+    {
+      "event": "us6000t7zp",
+      "vid": "us6000t7zp/1782366027304",
+      "sha256": "4fb66fadb50b2e6c93f3c49b46c2f30b44260aa6fd2851dca20a9fe7eb82b82e",
+      "declared_circle": true,
+      "index_time": 1782366032464,
+      "t0": 1782367228589,
+      "top_keys": [
+        "advisoryTimeFrame",
+        "barLabels",
+        "creationTime",
+        "expireTime",
+        "forecast",
+        "fractileProbabilities",
+        "injectableText",
+        "model",
+        "nextForecastTime",
+        "observations",
+        "template"
+      ],
+      "model_keys": [
+        "name",
+        "parameters",
+        "reference"
+      ],
+      "parameter_keys": [
+        "Mc",
+        "a",
+        "ams",
+        "b",
+        "c",
+        "magMain",
+        "p",
+        "regionCenterLat",
+        "regionCenterLon",
+        "regionRadius",
+        "regionType"
+      ],
+      "status": "ok"
+    },
+    {
+      "event": "us6000tjl2",
+      "vid": "us6000tjl2/1786461085116",
+      "sha256": "80a6cf04821c113116fd46ad0a631e5a92e835d7ad58c2eaba1c0bb793b2721f",
+      "declared_circle": true,
+      "index_time": 1786461089786,
+      "t0": 1786464031965,
+      "top_keys": [
+        "advisoryTimeFrame",
+        "barLabels",
+        "creationTime",
+        "expireTime",
+        "forecast",
+        "fractileProbabilities",
+        "injectableText",
+        "model",
+        "nextForecastTime",
+        "observations",
+        "template"
+      ],
+      "model_keys": [
+        "name",
+        "parameters",
+        "reference"
+      ],
+      "parameter_keys": [
+        "Mc",
+        "a",
+        "ams",
+        "b",
+        "c",
+        "magMain",
+        "p",
+        "regionCenterLat",
+        "regionCenterLon",
+        "regionRadius",
+        "regionType"
+      ],
+      "status": "ok"
+    },
+    {
+      "event": "us6000tkt2",
+      "vid": "us6000tkt2/1787077819231",
+      "sha256": "ae1220f9a39ed362a4690f82ac74b303d9a427960a5a75bdce470f11c29d9207",
+      "declared_circle": true,
+      "index_time": 1787077824264,
+      "t0": 1787079631164,
+      "top_keys": [
+        "advisoryTimeFrame",
+        "barLabels",
+        "creationTime",
+        "expireTime",
+        "forecast",
+        "fractileProbabilities",
+        "injectableText",
+        "model",
+        "nextForecastTime",
+        "observations",
+        "template"
+      ],
+      "model_keys": [
+        "name",
+        "parameters",
+        "reference"
+      ],
+      "parameter_keys": [
+        "Mc",
+        "a",
+        "ams",
+        "b",
+        "c",
+        "magMain",
+        "p",
+        "regionCenterLat",
+        "regionCenterLon",
+        "regionRadius",
+        "regionType"
+      ],
+      "status": "ok"
+    },
+    {
+      "event": "us7000nzf3",
+      "vid": "us7000nzf3/1734627200495",
+      "sha256": "e1ae6a159ec183d10b9a54c7a238b0131756d4dde57b7a712cb8d0546468fb71",
+      "declared_circle": true,
+      "index_time": 1734627206884,
+      "t0": 1734627632587,
+      "top_keys": [
+        "advisoryTimeFrame",
+        "creationTime",
+        "expireTime",
+        "forecast",
+        "fractileProbabilities",
+        "injectableText",
+        "model",
+        "observations",
+        "template"
+      ],
+      "model_keys": [
+        "name",
+        "parameters",
+        "reference"
+      ],
+      "parameter_keys": [
+        "Mc",
+        "a",
+        "ams",
+        "b",
+        "c",
+        "magMain",
+        "p",
+        "regionCenterLat",
+        "regionCenterLon",
+        "regionRadius",
+        "regionType"
+      ],
+      "status": "ok"
+    },
+    {
+      "event": "us7000pn9s",
+      "vid": "us7000pn9s/1743373345086",
+      "sha256": "e4d41761f1dab70b2c2177ff5e6f4d53b98dc554ba65443f2090ce00890c6dbb",
+      "declared_circle": true,
+      "index_time": 1743373346862,
+      "t0": 1743375631564,
+      "top_keys": [
+        "advisoryTimeFrame",
+        "barLabels",
+        "creationTime",
+        "expireTime",
+        "forecast",
+        "fractileProbabilities",
+        "injectableText",
+        "model",
+        "observations",
+        "template"
+      ],
+      "model_keys": [
+        "name",
+        "parameters",
+        "reference"
+      ],
+      "parameter_keys": [
+        "Mc",
+        "a",
+        "ams",
+        "b",
+        "c",
+        "magMain",
+        "p",
+        "regionCenterLat",
+        "regionCenterLon",
+        "regionRadius",
+        "regionType"
+      ],
+      "status": "ok"
+    },
+    {
+      "event": "us7000qsvj",
+      "vid": "us7000qsvj/1783093852780",
+      "sha256": "16d21835e44dafbf4e08ec87e05cf1b74e8d86d55f24ebdd57c385d1c02fe305",
+      "declared_circle": true,
+      "index_time": 1783093863627,
+      "t0": 1783094425964,
+      "top_keys": [
+        "advisoryTimeFrame",
+        "barLabels",
+        "creationTime",
+        "expireTime",
+        "forecast",
+        "fractileProbabilities",
+        "injectableText",
+        "model",
+        "nextForecastTime",
+        "observations",
+        "template"
+      ],
+      "model_keys": [
+        "name",
+        "parameters",
+        "reference"
+      ],
+      "parameter_keys": [
+        "Mc",
+        "a",
+        "ams",
+        "b",
+        "c",
+        "magMain",
+        "p",
+        "regionCenterLat",
+        "regionCenterLon",
+        "regionRadius",
+        "regionType"
+      ],
+      "status": "ok"
+    }
+  ]
+}

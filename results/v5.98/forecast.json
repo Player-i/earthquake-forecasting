@@ -1,0 +1,8 @@
+{
+  "assessment_score": null,
+  "error": "calibration duplicate or empty identity",
+  "error_type": "ValueError",
+  "stage": "source_geometry_and_calibration",
+  "status": "blocked",
+  "target_values_read": false
+}

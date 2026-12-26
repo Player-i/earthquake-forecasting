@@ -1,0 +1,19 @@
+{
+  "assessment_score": null,
+  "elapsed_seconds": 57.004,
+  "error": "curl exit 28: curl: (28) Operation timed out after 45000 milliseconds with 44569484 out of 67108864 bytes received",
+  "error_type": "AcquisitionError",
+  "header_sha256": "fe57af8a9037386ae65851a3b09da6f56a50cb9a58fe43a52ed50784403ff445",
+  "http_requests": 4,
+  "member": "hdf5_files/ETAS_DROneDayMd2.95_1day.hdf5",
+  "ok": false,
+  "payload_range": [
+    10353149309,
+    11292215786
+  ],
+  "response_body_bytes": 44105830,
+  "source": "https://zenodo.org/records/15076187/files/Next_day_CSEP_database.zip",
+  "stage": "member_transfer",
+  "tail_sha256": "ec4be95ff3e14bdf20105343f866388cd9940b01141fa4191e0ce137b0b58e11",
+  "transport": "curl"
+}

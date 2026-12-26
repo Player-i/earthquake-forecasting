@@ -1,0 +1,4 @@
+threshold,current,revised,shared,missing,missing_precommit,current_only,shifted,time_change,mag_change,unchanged
+2.0,757,829,742,87,63,15,36,37,20,702
+2.5,281,307,279,28,21,2,13,13,9,264
+3.0,101,111,100,11,7,1,5,5,4,94

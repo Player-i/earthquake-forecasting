@@ -1,0 +1,26 @@
+{
+  "annual_state": {
+    "n": 936,
+    "q": {
+      "adaptive": 1271.7205273751345,
+      "regional": 1250.2449952743498,
+      "repeat": 1218.0856309859794,
+      "v510": 1172.0501528685918
+    }
+  },
+  "fits": {
+    "original": {
+      "csv_sha256": "28f34f3fed98e78ba7c82dfa11557e6690dd4ceaa081f3c002501af62af74404",
+      "fit_end_exclusive": "2014-01-01 00:00:00",
+      "fit_reports": 11154,
+      "max_origin": "2013-12-31 09:21:08.640000"
+    },
+    "updated": {
+      "csv_sha256": "da0c252b46c286389a4eba5f5e5d4018452e13d0963be52a7e51c76d25298e63",
+      "fit_end_exclusive": "2025-01-01 00:00:00",
+      "fit_reports": 14155,
+      "max_origin": "2024-12-27 14:03:29.310000"
+    }
+  },
+  "manifest": "c9192490f0a5362e31629c8c40dc0737a868691d55e2e63bc03355dcede4b2ea"
+}

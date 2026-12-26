@@ -1,0 +1,8 @@
+{
+  "assessment_score": null,
+  "error": "native active mask differs from canonical",
+  "error_type": "ValueError",
+  "stage": "source_geometry_and_calibration",
+  "status": "blocked",
+  "target_values_read": false
+}
