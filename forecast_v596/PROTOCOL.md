@@ -31,3 +31,26 @@ Score full matched integrated independent-bin Poisson joint log likelihood per U
 Assessment verification: official final preferred-origin GeoNet WFS service documented https://wfs.geonet.org.nz/ (not historical model inputs); endpoint https://wfs.geonet.org.nz/geonet/ows, WFS 1.0.0 GetFeature, typeName geonet:quake_search_v1, outputFormat=csv, CQL exact time half-open plus magnitude>=4.9 (query buffer, local filter >=4.95), no geographic prefilter to avoid antimeridian losses. One WFS CSV and independently encoded official FDSN QuakeML response for the entire fixed UTC assessment interval, M>=4.9, local half-open filter, preference based on exact origin/magnitude resource IDs. WFS maxFeatures=20000; reject at or above cap. Reconcile stable identity, UTC day and exact reporting bin across both encodings (not raw coordinate precision). Use all preferred reports that pass physical magnitude/depth/time/mask criteria with no explicit event-type filter, because the published calibration script does not filter by type. The artifact does not prove type completeness; no waveform-verified earthquake claim, report-based endpoint. Both encodings are from the same agency, not independent physical catalogs. Cache/pin each raw digest in Git before parsing or scoring. Reject ambiguous membership or truncation rather than silently averaging divergent catalogs. Filter final depth [0,40), exact canonical grid and bins independently, require unique event IDs in each encoding, rejecting duplicates, preserve matched same targets for all. No target count or records in the committed acquisition ledger beyond aggregate source statuses; no raw catalogs, rates, local caches or weights in Git.
 
 Commands: `python -m unittest forecast_v596.test_acquire`; after protocol freeze, `python -m forecast_v596.acquire /tmp/v596-source-cache /tmp/v596-source-ledger.json`. Use those exact external existing files and committed ledger for frozen prepare, target and scorer commands.
+
+### Geometry implementation lock before interpreting source bytes
+Independent pyCSEP region source at bd727aa37c3260431445bf7d98fbc2a96a8b1cd1
+`csep/core/regions.py` SHA256 ea39a44a08836ffcc563b1d9cdc8c0c1fc4508a12b66e1026a567da13ea179ca,
+lines 189–227: canonical NZ test nodes are centers, use lower corner
+by subtracting 0.05° in each dimension; native longitude normalized
+[0,360), half-open bins, exact 0.1° increments. Terminal M8.95+ is
+semantic overflow; require encoded finite terminal upper ≥9.05,
+identical for every terminal row and both models; all 40 ordinary bins
+and every spatial edge match at tolerance 2e−5 (representation only).
+Native flag=1 mask equals canonical centers' lower corners; no missing or
+duplicate bins, same active support. Calibration parsed in source-documented
+tab format; same event_key for assessment. No rate values have been parsed
+or calibration counts examined prior to this geometry code lock. Source
+acquisition succeeded with all four hashes; hash-only ledger accompanies
+this geometry commit. Forecast gate, target gate, then score:
+```
+python -m forecast_v596.run prepare /tmp/v596-source-cache results/v5.96/acquisition.json /tmp/v596-forecast.json
+# commit exact aggregate forecast ledger as results/v5.96/forecast.json
+python -m forecast_v596.targets /tmp/v596-source-cache results/v5.96/acquisition.json results/v5.96/forecast.json /tmp/v596-targets.json
+# commit exact aggregate response access ledger as results/v5.96/targets.json
+python -m forecast_v596.run score /tmp/v596-source-cache results/v5.96/acquisition.json /tmp/v596-score.json --forecast-ledger results/v5.96/forecast.json --target-ledger results/v5.96/targets.json
+```

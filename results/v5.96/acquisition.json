@@ -1,0 +1,68 @@
+{
+  "status": "acquisition_complete",
+  "record": "10.5281/zenodo.11082607",
+  "published_utc": "2024-04-29T11:54:16.440598Z",
+  "stage": "await_source_ledger_commit",
+  "rate_values_read": false,
+  "calibration_values_read": false,
+  "target_values_read": false,
+  "assessment_score": null,
+  "records": [
+    {
+      "file": "nz5yrppe_c.dat",
+      "url": "https://zenodo.org/records/11082607/files/nz5yrppe_c.dat?download=1",
+      "http_status": 200,
+      "content_length": null,
+      "etag": null,
+      "last_modified": null,
+      "final_url": "https://zenodo.org/records/11082607/files/nz5yrppe_c.dat?download=1",
+      "bytes": 14792985,
+      "md5": "ce4b8f72f6abad42dabdd0564985806a",
+      "sha256": "5b278ab554f9eced1c2cc529dcecbae0b7ffea337d5439a12bba88fff0af348d",
+      "git_blob_sha1": "afdc1ae39bbe2d30179034bd84ebee41da6d6780",
+      "status": "ok"
+    },
+    {
+      "file": "nz5yrsup_c.dat",
+      "url": "https://zenodo.org/records/11082607/files/nz5yrsup_c.dat?download=1",
+      "http_status": 200,
+      "content_length": null,
+      "etag": null,
+      "last_modified": null,
+      "final_url": "https://zenodo.org/records/11082607/files/nz5yrsup_c.dat?download=1",
+      "bytes": 14789634,
+      "md5": "8d6f4ace4f668b742a122974f87380e9",
+      "sha256": "a8a95dd6c36a538b6d87b2f414f22be362c8854596ec4c3e380310dc0ded25b6",
+      "git_blob_sha1": "e3edb690b19c72560eba841a66bce96bcfbf3dec",
+      "status": "ok"
+    },
+    {
+      "file": "GeoNet_catalog2021.txt",
+      "url": "https://zenodo.org/records/11082607/files/GeoNet_catalog2021.txt?download=1",
+      "http_status": 200,
+      "content_length": null,
+      "etag": null,
+      "last_modified": null,
+      "final_url": "https://zenodo.org/records/11082607/files/GeoNet_catalog2021.txt?download=1",
+      "bytes": 618952,
+      "md5": "9b485477df7a38e958c10fcf5048aaf4",
+      "sha256": "074619868f139026d1533d3db53dbe0bad3d4d64821a39dd7bcc03c8a0cbdea1",
+      "git_blob_sha1": "7e1ab0dc36dcadca61e4856a0eecc5c874aa1cf9",
+      "status": "ok"
+    },
+    {
+      "file": "nz.testing.nodes.dat",
+      "url": "https://raw.githubusercontent.com/bayonato89/reproducibility_global_vs_regional/ebf407b2dacfd14adb1b3717eb9c3f973613d043/data/nz.testing.nodes.dat",
+      "http_status": 200,
+      "content_length": "107831",
+      "etag": "\"b3cf1153b8b78108d38832019c51dae0cbe1deb6a9955e13e242b0ee195a3fef\"",
+      "last_modified": null,
+      "final_url": "https://raw.githubusercontent.com/bayonato89/reproducibility_global_vs_regional/ebf407b2dacfd14adb1b3717eb9c3f973613d043/data/nz.testing.nodes.dat",
+      "bytes": 107831,
+      "md5": "432aa32b19d1117d726afdcfbd51123c",
+      "sha256": "2a2f82fb0c3646b7f096b0c2a89ba92212888113e5924f0de79e3381962fb8e9",
+      "git_blob_sha1": "c4e876b91c083bb14184826c37c0f69af2c31f8a",
+      "status": "ok"
+    }
+  ]
+}
