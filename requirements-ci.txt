@@ -1,0 +1,5 @@
+# Historical verification pins requirements.txt exactly. Extend it here.
+-r requirements.txt
+pyshp==3.2.0
+h5py==3.16.0
+pyarrow==22.0.0
