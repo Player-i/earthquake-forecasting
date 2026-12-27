@@ -1,0 +1,145 @@
+{
+  "extract_started_utc": "2026-11-10T08:54:58Z",
+  "maturity_rule": "weekly end + 28 days <= extraction start",
+  "latest_mature_end_utc": "2026-10-13T08:54:58Z",
+  "latest_mature_start_utc": "2026-10-06T08:54:58Z",
+  "issue_rule": "US, creation and catalog ages 1-7 days inclusive, same M3+ and M4+ issued week, recorded circle and valid depth and catalog chronology",
+  "activity_rule": "At least one M3+ reported at issue",
+  "timing_rule": "update < start is necessary. Public index must also precede start.",
+  "scope": "Version counts are upper bounds before first-issue selection and public index checks. Maturity measures elapsed time in this archive only.",
+  "us": {
+    "versions": 14435,
+    "ids": 252
+  },
+  "prior_ids_including_embargo": 162,
+  "embargo_ids": 10,
+  "autumn_ids": 11,
+  "late_ids": 26,
+  "remaining": {
+    "versions": 3001,
+    "ids": 53
+  },
+  "disposition_ids": {
+    "late updates": 31,
+    "missing issue age": 9,
+    "no 1-7 day version": 8,
+    "immature only": 4,
+    "no weekly pair at 1-7 days": 1
+  },
+  "age_1_7": {
+    "versions": 248,
+    "ids": 36
+  },
+  "structurally_eligible": {
+    "versions": 237,
+    "ids": 35
+  },
+  "structural_prestart": {
+    "versions": 0,
+    "ids": 0
+  },
+  "immature": {
+    "versions": 20,
+    "ids": 4
+  },
+  "mature": {
+    "versions": 217,
+    "ids": 31
+  },
+  "mature_active": {
+    "versions": 84,
+    "ids": 13
+  },
+  "mature_late": {
+    "versions": 217,
+    "ids": 31
+  },
+  "mature_prestart": {
+    "versions": 0,
+    "ids": 0
+  },
+  "mature_active_prestart": {
+    "versions": 0,
+    "ids": 0
+  },
+  "mature_updates_relative_to_start": {
+    "before": 0,
+    "at": 0,
+    "after": 217
+  },
+  "nearest_mature_late": {
+    "vid": "us6000qiv6/1749517234433",
+    "start_utc": "2025-06-10T01:00:00Z",
+    "update_utc": "2025-06-10T01:00:34.433000Z",
+    "delay_ms": 34433,
+    "n3": 0
+  },
+  "nearest_mature_active_late": {
+    "vid": "aka2026powmkf/1786338037010",
+    "start_utc": "2026-08-10T05:00:00Z",
+    "update_utc": "2026-08-10T05:00:37.010000Z",
+    "delay_ms": 37010,
+    "n3": 3
+  },
+  "autumn_mature_ids": 2,
+  "autumn_mature_active_ids": 0,
+  "autumn_active": [
+    {
+      "id": "aka2026ukynnb",
+      "vid": "aka2026ukynnb/1792235834421",
+      "n3": 1,
+      "index_utc": "2026-10-17T11:17:19.816000Z",
+      "start_utc": "2026-10-17T12:00:00Z",
+      "end_utc": "2026-10-24T12:00:00Z",
+      "mature_from_utc": "2026-11-21T12:00:00Z",
+      "week_ended": true,
+      "mature": false
+    },
+    {
+      "id": "ci41572064",
+      "vid": "ci41572064/1793903858674",
+      "n3": 1,
+      "index_utc": "2026-11-05T18:37:43.038000Z",
+      "start_utc": "2026-11-05T19:00:00Z",
+      "end_utc": "2026-11-12T19:00:00Z",
+      "mature_from_utc": "2026-12-10T19:00:00Z",
+      "week_ended": false,
+      "mature": false
+    }
+  ],
+  "archive_columns": {
+    "versions_qc.csv.gz": [
+      "event",
+      "vid",
+      "source",
+      "update_time",
+      "creation_time",
+      "ms_time",
+      "cat_end",
+      "obs",
+      "has_fd",
+      "region_filled",
+      "region_class",
+      "reg_radius",
+      "min_depth",
+      "max_depth"
+    ],
+    "scored.csv.gz": [
+      "vid",
+      "kind",
+      "mag",
+      "above_main",
+      "t0",
+      "t1"
+    ]
+  },
+  "sha256": {
+    "oaf/manifest.csv": "9e7349cb882d7b24610ccffb59c59c136ceb107ace7a1495975864c97b4c0d60",
+    "m4/autumn_issues.csv": "b3b4d03f6fd645c832d114229a8fb58c9cfa7dbbec91768391fa5bd2b67ca7a9",
+    "m4/late_issues.csv": "5a6cba3cf85c0713fa7264f84922ec2f93fc4450e361f41eaa6ab0e7c919c450",
+    "catalog_download.json": "62d2569775098b46f1a5cffd5dcf2640eda1c3e8d2f9e5778aea52bd6985f90d",
+    "versions_qc.csv.gz": "af28c492ab520c9f43a7a98c9cf2d65ef67b8a149c4bf20dcd47991fb83e4b65",
+    "scored.csv.gz": "4e1738d2ca43030d7c89bac0de1a52dd09d0eed7fa6100a04812d0cd51fcda2e",
+    "coverage.csv": "3636a822eb882e4a147567207f2bd522b9d9d697b3a9d581da5d1cb2e5bfe4a7"
+  }
+}

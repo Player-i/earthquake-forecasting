@@ -1,0 +1,13 @@
+{
+  "hashes": {
+    "results/globalbench/freeze.json": "62c36a12768463ebb3a8bc51c6c828a084dd5c53b4d9d58667ab83560a7125e3",
+    "results/globalbench/spatial.csv": "5ed6dcb2b8c736c2cb7e94d103a49d8affde52bde178bd8d08ca00605ace85d8",
+    "globalbench/spatial.py": "a739b749ef6d296bd89030c607fb2175da34f7f72438085a837526794211246a",
+    "oaf/transfer.py": "94d3aa496d4bbe87826b788ebebe9a976a9e5c9187a070473aa46715d84adfdd",
+    "stockman/panel.py": "b374242c91c0436833285081edf9c9e1b0ae1c868a2dfd6c02c3ee85a1876124",
+    "results/stockman/fits/30_2014.json": "32436b39f861922927c8a61802ea15f1f93fc837a47e27b4bbc64c6c5a27a94e"
+  },
+  "classification": "Added sensitivity. No selection.",
+  "reason": "The refitted temporal ETAS magnitude effect reached its lower bound.",
+  "contrast": "A vs frozen spatial ETAS. Also A vs fixed Omori. Both use identical target weeks."
+}

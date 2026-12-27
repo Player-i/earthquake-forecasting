@@ -1,0 +1,14 @@
+Locked records, forecasts, prior geometry, no within-panel overlap: OK
+2017 {'possible': 72179, 'inactive': 41443, 'prior30': 28489, 'eligible': 1913, 'prior_ID': 1427, 'kept': 486, 'positives': 62, 'events': 280, 'cap': 334} max global outage incl. boundaries h 5.662
+2024 {'possible': 11596, 'inactive': 7001, 'prior30': 4234, 'eligible': 322, 'prior_ID': 93, 'cap': 39, 'kept': 206, 'positives': 2, 'events': 2, 'overlap': 23} max global outage incl. boundaries h 5.351
+History 2115 max |Δr| 2.807754029277021e-13 timing Counter({('history', False): 21, ('target', True): 2})
+      sum  size
+year           
+2017    6    64
+2018   15   111
+2019   12   110
+2020   24   136
+2021    5    65
+2024    2   206
+Primary reconstruction complete
+Other extract {'windows': 206, 'triggers in secondary': 206, 'history count matches': 206, 'exact M3+ history matches': 206, 'positive weeks': 2, 'label matches': 206, 'event ID matches': 206}

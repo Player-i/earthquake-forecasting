@@ -1,0 +1,9 @@
+{
+  "reason": "Pre-score diagnostic to distinguish fault regime contribution from ordinary recalibration. Same coefficients. No selection.",
+  "hashes": {
+    "results/mechanics/new_sensitivity.csv": "ac02974e0adf7c8c8c55ed6f82a790f0e73f0a0422c4cca3ecc660435dac4aad",
+    "results/mechanics/issued_sensitivity.csv": "fee0e6f800d14aecb3c7b7c3395268e0060a1ab0a50a1f47a8370ffd318eada2",
+    "results/mechanics/freeze.json": "fbf461cf4f9eda949c760916980ea81aaa5fe462b8eae9f612a51fa5df86c0be",
+    "mechanics/sensitivity.py": "90c44e95eb0ca88354f8ce7c518769d0cdb146f2a4f764a391196aacd18f8b21"
+  }
+}

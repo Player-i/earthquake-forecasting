@@ -1,0 +1,203 @@
+{
+  "checked": "2026-12-22 UTC",
+  "comparisons": [
+    {
+      "repo_full_name": "tjnewton/llm-aftershock-forecast",
+      "base": "8417592480cfe9dcf6aa5100a1ca912175d280f4",
+      "status": "identical",
+      "ahead_by": 0,
+      "too_large": null,
+      "n": 0,
+      "assets": []
+    },
+    {
+      "repo_full_name": "indahl-ai/indahl.ai",
+      "base": "53585909c563f96977834cae38c1e16fa014b1b0",
+      "status": "ahead",
+      "ahead_by": 1,
+      "too_large": null,
+      "n": 191,
+      "assets": [
+        "reproduce/cadence/MANIFEST.json"
+      ]
+    },
+    {
+      "repo_full_name": "Lsace/global-aftershock-forecast-benchmark",
+      "base": "816a1c100a0a47ff8b114da3ed6b14dda03c4fa2",
+      "status": "identical",
+      "ahead_by": 0,
+      "too_large": null,
+      "n": 0,
+      "assets": []
+    }
+  ],
+  "indahl_changed_paths": [
+    "quake.html",
+    "quake/quake-data-pack.zip",
+    "quake/quake-data-pack.zip.sha256",
+    "quake/quake_outcomes.csv"
+  ],
+  "indahl_zip_checksum": [
+    {
+      "ref": "53585909c563f96977834cae38c1e16fa014b1b0",
+      "checksum": "2ce1a5d982e5dd9cecbf3f1792a781bf9a3da7733639bfff9860ef99497cf8d1  quake-data-pack.zip\n"
+    },
+    {
+      "ref": "df4066e252d023052734515f1e57065c5724673d",
+      "checksum": "5ed29fe673fd01db8f79d12e3901bf4c0f79d3b7ae8ad63949a006bfa74713f3  quake-data-pack.zip\n"
+    }
+  ],
+  "new_indahl_eventpage_ids": [],
+  "github_code_search": [
+    {
+      "query": "\"earthquake.usgs.gov/product/oaf/\"",
+      "response_count": 24
+    },
+    {
+      "query": "\"forecast_data.json\" \"oaf\"",
+      "response_count": 22
+    },
+    {
+      "query": "\"us7000tz1a\"",
+      "response_count": 16
+    },
+    {
+      "query": "\"us7000tz1c\"",
+      "response_count": 4
+    },
+    {
+      "query": "\"usgs\" \"pdl\" \"oaf\" \"forecast.json\"",
+      "response_count": 19
+    },
+    {
+      "query": "\"USGS\" \"aftershock forecast\" \"archive\"",
+      "response_count": 80
+    },
+    {
+      "query": "\"aftershock\" \"forecast.json\" \"creationTime\"",
+      "response_count": 29
+    },
+    {
+      "query": "\"Aftershock Forecast\" \"advisoryTimeFrame\"",
+      "response_count": 18
+    },
+    {
+      "query": "\"USGS\" \"aftershock\" \"includeSuperseded\"",
+      "response_count": 34
+    },
+    {
+      "query": "\"1795191422389\"",
+      "response_count": 0
+    },
+    {
+      "query": "\"1795192474838\"",
+      "response_count": 0
+    }
+  ],
+  "links": [
+    {
+      "source": "https://github.com/tjnewton/llm-aftershock-forecast/blob/8417592480cfe9dcf6aa5100a1ca912175d280f4/docs/research-brief.md",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/us6000u18k/us/1791593712688/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/BraydinPG/planit-control-swamphacks/blob/cc64dda2375013ce8bea203a131682716390e4d8/ml/EVENT_OUTLOOKS.md",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/ci38457511/us/1788406203671/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/tjnewton/llm-aftershock-forecast/blob/8417592480cfe9dcf6aa5100a1ca912175d280f4/docs/research/data-availability.md",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/us6000u18k/us/1791593712688/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/m-ad/claude_forecasting_auto/blob/9de46eea46a6199018d870bb18c3accc703bbe43/questions/2026-12-14-mc47084-m4-0-larger-earthquake-occur-within-175/forecast.md",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/us6000uee5/us/1797218266053/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/wd7512/venezuela-earthquake-ml/blob/2b03a06239e9b6fb74c1115ed19fb40c92fbf186/data.json",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/us6000t7zp/us/1784907768346/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/ranazaeem-1/international-weather-network/blob/eeef9761093717467c7f808bddfdadc6e2c05a9b/carver-weather-desk/episodes/2026-11-29-carver-manhattan-beach-quake/delivery/v2/pinned_comment.txt",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/ci41581136/us/1795952434996/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/edisonymy/forecast-scaffold/blob/2312e98281e8b113e2ba49fddc86c95db7368421/bot/journal/traces/2026-12-14-26120267.json",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/us6000uee5/us/1797218266053/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/BraydinPG/planit-control-swamphacks/blob/cc64dda2375013ce8bea203a131682716390e4d8/ml/fixtures/event_outlooks/ridgecrest-oaf.json.receipt.json",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/ci38457511/us/1788406203671/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/edisonymy/forecast-scaffold/blob/2312e98281e8b113e2ba49fddc86c95db7368421/bot/journal/traces/2026-12-01-7456e0df.json",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/ci41581136/us/1796060432302/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/BraydinPG/planit-control-swamphacks/blob/cc64dda2375013ce8bea203a131682716390e4d8/ml/reports/event_outlooks_verification.json",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/ci38457511/us/1788406203671/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/BraydinPG/planit-control-swamphacks/blob/cc64dda2375013ce8bea203a131682716390e4d8/frontend/src/fixtures/site-detail.json",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/ci38457511/us/1788406203671/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/priteshvirat24/BeaconOS/blob/0183bcf3cc0294c3845bb3be0a6d53d43bf6c017/scratch/fixtures/usgs_ridgecrest_2019_m71.json",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/ci38457511/us/1783135804295/forecast.json",
+        "earthquake.usgs.gov/product/oaf/ci38457511/us/1783135804295/contents.xml"
+      ]
+    },
+    {
+      "source": "https://github.com/BraydinPG/planit-control-swamphacks/blob/cc64dda2375013ce8bea203a131682716390e4d8/ml/fixtures/event_outlooks/usgs-aftershock-issued.response.json",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/ci38457511/us/1788406203671/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/ranazaeem-1/international-weather-network/blob/eeef9761093717467c7f808bddfdadc6e2c05a9b/carver-weather-desk/episodes/2026-11-29-carver-manhattan-beach-quake/research/facts.csv",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/ci41581136/us/1795952434996/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/tjnewton/llm-aftershock-forecast/blob/8417592480cfe9dcf6aa5100a1ca912175d280f4/tests/test_oaf.py",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/us6000u18k/us/1791593712688/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/geektechlive/observatory/blob/e17c8bdc9ee038bc6a15dc7cc374c3975f180cd5/tests/unit/functions/fixtures/oaf-detail.json",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/us6000u18k/us/1793030666272/forecast.json"
+      ]
+    },
+    {
+      "source": "https://github.com/tjnewton/llm-aftershock-forecast/blob/8417592480cfe9dcf6aa5100a1ca912175d280f4/tests/golden/event_us6000u18k_trimmed.geojson",
+      "urls": [
+        "earthquake.usgs.gov/product/oaf/us6000u18k/us/1792252672761/contents.xml",
+        "earthquake.usgs.gov/product/oaf/us6000u18k/us/1791993049353/contents.xml"
+      ]
+    }
+  ]
+}

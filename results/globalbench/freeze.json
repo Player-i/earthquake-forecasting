@@ -1,0 +1,14 @@
+{
+  "hashes": {
+    "results/globalbench/weights.json": "f31e61ad58ae6330879797cccf8727aa8359acb55eaf38a4d52409e1d6976de2",
+    "results/globalbench/test.csv": "f7ffbe1b68a1c64e4de6bc291718de413c1636551b1d4895bae25cc60c566dd2",
+    "results/globalbench/test_screen.json": "3db826354f4cfcd18ae8650bfa9af6e830ef5d72c4abec0bfae4b87af4a76f7b",
+    "results/globalbench/test_history.csv": "35db41fd884b121566f72685484ade56dbc2081d71c131bfa8000771f4189c8f",
+    "results/globalbench/test_plate.csv": "8ddfd9a2f649bcb87b8c13941e63410f221834a30e3a47babec29fc5fb074225",
+    "results/globalbench/forecasts.csv": "6159c1b0c843658e2972e31fa9d958bec7bdcfe18881f88b76933edbbc43d6c8",
+    "results/globalbench/issued.csv": "92cc0355377af1b692ce9188280e03186fb15a9d87467ff2eccbd9a014b6599f"
+  },
+  "global_primary": "A vs A_base",
+  "issued_primary": "K vs USGS",
+  "loss_target": 0.01
+}

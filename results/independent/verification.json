@@ -1,0 +1,37 @@
+{
+  "forecast_lock": "b6896bd77f38f496941375d0637c8cc8f710a12deefb31c729c1b4176bc97a8e",
+  "issued_product": "418d06e4b50c7474b0a8b0e8470dcf791f284d63a02bfcdaaecb3bf307a012ab",
+  "primary": {
+    "sha256": "d744919a457ec7ea42065c7932264efe30d50a2ed23429d361a54169b34583dd",
+    "generated": "2026-11-24T16:01:14.000Z",
+    "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-10-01&endtime=2026-11-01&minmagnitude=2.5&orderby=time-asc&limit=20000",
+    "rows": 2606,
+    "m4_events": [],
+    "y": 0
+  },
+  "crosscheck": {
+    "sha256": "3128b9e43e2d46a58db0f6818df388da6d084d76f0b63dc8e3f40e4cca370576",
+    "reconciled": "2026-12-16T13:18:39.000+00:00",
+    "rows": 7144,
+    "partitions": [
+      {
+        "start": "2026-10-15T12:18:52.000Z",
+        "end": "2026-10-22T12:18:52.000Z",
+        "source_digest": "fd2ba4aceab6152d00fae1c0b6d96be9e7d4e49e1b7231044afd99610bfb4450"
+      },
+      {
+        "start": "2026-10-15T13:18:39.000Z",
+        "end": "2026-10-22T13:18:39.000Z",
+        "source_digest": "077e85c76484a246b62f0c77c6dfeda29e5c3d0d6dde4abbcddd719e8e336f63"
+      },
+      {
+        "start": "2026-10-22T12:18:52.000Z",
+        "end": "2026-10-29T12:18:52.000Z",
+        "source_digest": "78150e10b7edd3d6a3f97997dd19e89dba836b6df8a3aeed93cac1fb81df8d44"
+      }
+    ],
+    "m4_events": [],
+    "y": 0
+  },
+  "agreed": true
+}

@@ -1,0 +1,153 @@
+{
+  "active_rule": "At least one M3+ aftershock in the issued history",
+  "maturity_rule": "At least 28 days from weekly end to extraction start",
+  "extract_started_utc": "2026-11-10T08:54:58Z",
+  "latest_mature_end_utc": "2026-10-13T08:54:58Z",
+  "latest_mature_start_utc": "2026-10-06T08:54:58Z",
+  "selection_start_utc": "2024-12-01T00:00:00Z",
+  "ids_before_selection_start": 0,
+  "eligible_release_versions": 1022,
+  "first_issue_ids": 173,
+  "prior_manifest_ids_including_embargo": 162,
+  "prior_exact_matches": 162,
+  "prior_embargo_ids": 10,
+  "prior_active_ids_excluding_embargo": 47,
+  "prior_first_start_utc": "2024-12-02T11:00:00Z",
+  "prior_last_start_utc": "2026-09-25T14:00:00Z",
+  "autumn_manifest_status": {
+    "ok": 12,
+    "outside": 4,
+    "late": 3
+  },
+  "autumn_manifest_overlap_prior_ids": [
+    "us6000tx38"
+  ],
+  "autumn_public_without_new_match": [
+    "us7000twyw"
+  ],
+  "new_release_versions": 65,
+  "new_first_issue_ids": 11,
+  "new_without_public_match": [],
+  "new_public_ids": 11,
+  "new_public_overlap_prior_ids": [],
+  "new_public_active_ids": 2,
+  "new_public_mature_ids": 2,
+  "new_public_mature_active_ids": 0,
+  "new_public_issues": [
+    {
+      "event": "nc75444322",
+      "vid": "nc75444322/1790855207889",
+      "index_utc": "2026-10-01T11:46:51.632000Z",
+      "start_utc": "2026-10-01T12:00:00Z",
+      "end_utc": "2026-10-08T12:00:00Z",
+      "mature_from_utc": "2026-11-05T12:00:00Z",
+      "n3": 0
+    },
+    {
+      "event": "uw714111952",
+      "vid": "uw714111952/1790889359889",
+      "index_utc": "2026-10-01T21:16:04.591000Z",
+      "start_utc": "2026-10-01T22:00:00Z",
+      "end_utc": "2026-10-08T22:00:00Z",
+      "mature_from_utc": "2026-11-05T22:00:00Z",
+      "n3": 0
+    },
+    {
+      "event": "us6000tzl0",
+      "vid": "us6000tzl0/1791325415605",
+      "index_utc": "2026-10-06T22:27:45.691000Z",
+      "start_utc": "2026-10-06T23:00:00Z",
+      "end_utc": "2026-10-13T23:00:00Z",
+      "mature_from_utc": "2026-11-10T23:00:00Z",
+      "n3": 0
+    },
+    {
+      "event": "aka2026tuxgky",
+      "vid": "aka2026tuxgky/1791485079520",
+      "index_utc": "2026-10-08T18:44:43.544000Z",
+      "start_utc": "2026-10-08T19:00:00Z",
+      "end_utc": "2026-10-15T19:00:00Z",
+      "mature_from_utc": "2026-11-12T19:00:00Z",
+      "n3": 0
+    },
+    {
+      "event": "tx2026uacobs",
+      "vid": "tx2026uacobs/1791879306181",
+      "index_utc": "2026-10-13T08:15:11.553000Z",
+      "start_utc": "2026-10-13T09:00:00Z",
+      "end_utc": "2026-10-20T09:00:00Z",
+      "mature_from_utc": "2026-11-17T09:00:00Z",
+      "n3": 0
+    },
+    {
+      "event": "aka2026ukynnb",
+      "vid": "aka2026ukynnb/1792235834421",
+      "index_utc": "2026-10-17T11:17:19.816000Z",
+      "start_utc": "2026-10-17T12:00:00Z",
+      "end_utc": "2026-10-24T12:00:00Z",
+      "mature_from_utc": "2026-11-21T12:00:00Z",
+      "n3": 1
+    },
+    {
+      "event": "us6000u3lf",
+      "vid": "us6000u3lf/1792666252339",
+      "index_utc": "2026-10-22T10:50:56.590000Z",
+      "start_utc": "2026-10-22T11:00:00Z",
+      "end_utc": "2026-10-29T11:00:00Z",
+      "mature_from_utc": "2026-11-26T11:00:00Z",
+      "n3": 0
+    },
+    {
+      "event": "us7000ttke",
+      "vid": "us7000ttke/1793316267849",
+      "index_utc": "2026-10-29T23:24:33.072000Z",
+      "start_utc": "2026-10-30T00:00:00Z",
+      "end_utc": "2026-11-06T00:00:00Z",
+      "mature_from_utc": "2026-12-04T00:00:00Z",
+      "n3": 0
+    },
+    {
+      "event": "nc75458907",
+      "vid": "nc75458907/1793362278800",
+      "index_utc": "2026-10-30T12:11:27.603000Z",
+      "start_utc": "2026-10-30T13:00:00Z",
+      "end_utc": "2026-11-06T13:00:00Z",
+      "mature_from_utc": "2026-12-04T13:00:00Z",
+      "n3": 0
+    },
+    {
+      "event": "us7000tu3j",
+      "vid": "us7000tu3j/1793478286729",
+      "index_utc": "2026-10-31T20:24:53.369000Z",
+      "start_utc": "2026-10-31T21:00:00Z",
+      "end_utc": "2026-11-07T21:00:00Z",
+      "mature_from_utc": "2026-12-05T21:00:00Z",
+      "n3": 0
+    },
+    {
+      "event": "ci41572064",
+      "vid": "ci41572064/1793903858674",
+      "index_utc": "2026-11-05T18:37:43.038000Z",
+      "start_utc": "2026-11-05T19:00:00Z",
+      "end_utc": "2026-11-12T19:00:00Z",
+      "mature_from_utc": "2026-12-10T19:00:00Z",
+      "n3": 1
+    }
+  ],
+  "sha256": {
+    "manifest.csv": "9e7349cb882d7b24610ccffb59c59c136ceb107ace7a1495975864c97b4c0d60",
+    "catalog_download.json": "62d2569775098b46f1a5cffd5dcf2640eda1c3e8d2f9e5778aea52bd6985f90d",
+    "versions_qc.csv.gz": "af28c492ab520c9f43a7a98c9cf2d65ef67b8a149c4bf20dcd47991fb83e4b65",
+    "scored.csv.gz": "4e1738d2ca43030d7c89bac0de1a52dd09d0eed7fa6100a04812d0cd51fcda2e",
+    "v5.24/manifest.csv": "0f7bebcbf317a5d9cacc12f5b22caa482ce5887e91f7c81aad6df1f87e435269"
+  },
+  "scored_columns": [
+    "vid",
+    "kind",
+    "label",
+    "mag",
+    "above_main",
+    "t0",
+    "t1"
+  ]
+}

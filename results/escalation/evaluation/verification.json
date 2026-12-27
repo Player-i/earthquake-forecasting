@@ -1,0 +1,7 @@
+{
+  "hashes": {
+    "results/escalation/evaluation/global_outcomes.csv": "78d3694dd6b1827842942af2dba65df52ee0569b858236e710299a4077dbcf2a",
+    "results/escalation/evaluation/issued_outcomes.csv": "0fcf11cc792fad11ba5ca5e930c18a87684c443d7a672cc87007ab902321af09",
+    "results/escalation/evaluation/prediction_lock.json": "4aa0f36bc264b526a3917f2e8e32a5e05bb1af3e75e5f42b5565023389145658"
+  }
+}

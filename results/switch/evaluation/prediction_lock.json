@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "results/switch/dev/selection.json": "040855a4c1c25ca2e6ecab469497cc591799d78f40014be0bde435a6e35ecdac",
+    "results/switch/evaluation/forecasts.csv": "842f13c511b305ece2ebe388037d0098ef5f296582e45c87ce93a7734b8011d8",
+    "results/switch/evaluation/histories.csv": "730e575b7587893f32c83cdc445f712459fcedf1d5ec4e11e258a7c484485076",
+    "results/switch/evaluation/issues.csv": "34b79fbc7dbe8815729e315aed1f17d3373aeefd1257d9c395832fe51d48be2c",
+    "results/switch/evaluation/overlap_geometry.csv": "881423511fad0fcab7a8c8bb7c817ae86b90506b824ac359373475488708eb1f"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "archive": {
+    "repository": "tjnewton/llm-aftershock-forecast",
+    "revision": "8417592480cfe9dcf6aa5100a1ca912175d280f4",
+    "original_sha256": "7e37eacfcc694ba29369cce11165a81c5d4a02eaaff1e1a131fb5033534e258e",
+    "manifest_sha256": "42a8cf93a7471a3331887d155efd4a7413a3576d80fe61ed70c6745738697486",
+    "rows": 23937,
+    "forecast_json": 14230,
+    "forecast_data_json": 0,
+    "ids": 260,
+    "historical_or_v523_ids": 241,
+    "reserved_ids": 8,
+    "overlap_ids": 2,
+    "remaining_ids": 13
+  },
+  "cutoff_ms": 1792854000000,
+  "nominal_hours_open": [
+    23,
+    169
+  ],
+  "event_exclusions": {
+    "late_update_and_index": 4,
+    "protected_2026_cap": 2,
+    "nominal_window_before_cutoff": 7
+  },
+  "events": [
+    {
+      "event": "aka2026xuzgkh",
+      "geojson_sha256": "0fc50124bb376ae8537440aecc162f164d6bde37463bf9eb772c7008ab0db772",
+      "exclusion": "late_update_and_index",
+      "products": 8
+    },
+    {
+      "event": "ci41395584",
+      "geojson_sha256": "aca3dea2436a948e63af6016004f64fefbf7ba7d20b0333c3450f9ac322c84f2",
+      "exclusion": "protected_2026_cap"
+    },
+    {
+      "event": "ci41581136",
+      "geojson_sha256": "ef7e03f3775401ebf52d0ec10b388936e71181c3fc599e325f225440dbec4f01",
+      "exclusion": "protected_2026_cap"
+    },
+    {
+      "event": "nc75308927",
+      "geojson_sha256": "a14a1858bc27af49c162f77e345bc7ec23a5ff05c5140eb5d3b9f5e8360ebe4c",
+      "exclusion": "nominal_window_before_cutoff"
+    },
+    {
+      "event": "nn00887532",
+      "geojson_sha256": "818dc24600f645e5788a4677afc5c8ebbf10eeca703c16a9d11dbf837ded8a44",
+      "exclusion": "nominal_window_before_cutoff"
+    },
+    {
+      "event": "us6000p6iz",
+      "geojson_sha256": "0c0b75ab273579cbe4f4053f41c733cb10ae34df1755bbf7de95d675fdc9b798",
+      "exclusion": "nominal_window_before_cutoff"
+    },
+    {
+      "event": "us6000p6s7",
+      "geojson_sha256": "6ae1cf558e338c180a345e99622d6ff11f79e65fdfb523f23910ed450bc79d45",
+      "exclusion": "nominal_window_before_cutoff"
+    },
+    {
+      "event": "us6000rpht",
+      "geojson_sha256": "46828e6818d28912dcb775cb853b2bc4fd55a8c01f6aa71117a5e1a38eac5230",
+      "exclusion": "nominal_window_before_cutoff"
+    },
+    {
+      "event": "us6000u3jd",
+      "geojson_sha256": "725d6d01a0034a95ead804dacce0fdb2565b3a6fb9749a7f28b4d9aab9ccc267",
+      "exclusion": "late_update_and_index",
+      "products": 3
+    },
+    {
+      "event": "us6000ud73",
+      "geojson_sha256": "0c86b510daf785fab13b36cccec7668a74942233a32a199d7b1b2ff0bf6b6b91",
+      "exclusion": "late_update_and_index",
+      "products": 7
+    },
+    {
+      "event": "us6000ufaf",
+      "geojson_sha256": "12ae85b917400ee97a22cd77b61c8511606ea6615a3a11ade5bc459f4f95ef5d",
+      "exclusion": "late_update_and_index",
+      "products": 7
+    },
+    {
+      "event": "us7000nrw7",
+      "geojson_sha256": "6cf63ca4907c526f26aaa62f347d70cdf2755e557869053bee210a1c31686f1b",
+      "exclusion": "nominal_window_before_cutoff"
+    },
+    {
+      "event": "us7000nsce",
+      "geojson_sha256": "2477c268ee5df382e4bf917a4cfd8f3eda81762841ab793fcbb2c598b325e75d",
+      "exclusion": "nominal_window_before_cutoff"
+    }
+  ],
+  "candidate_products": 25,
+  "distinct_event_starts": 24,
+  "timely_products": 0,
+  "recovered_autumn_product": {
+    "event": "us7000twyw",
+    "index_time": 1794339048442,
+    "status": "ok",
+    "update_time": 1794339043790,
+    "t0": 1794340800000,
+    "t1": 1794945600000,
+    "forecast_sha256": "cb1b86fcd4731508cde75693097dcc20c16305a2953ecef4321070c598f1e7e5",
+    "n3": 0,
+    "exclusion": "inactive"
+  }
+}

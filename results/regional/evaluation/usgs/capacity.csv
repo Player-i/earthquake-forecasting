@@ -1,0 +1,13 @@
+panel,k,screened_versions,eligible_versions,eligible_ids,included_forecasts,expected
+matched_early,4,47,0,0,0,0.0
+matched_early,5,47,12,12,12,0.0619326
+matched_early,6,47,36,36,36,0.06888547
+matched_late,4,386,0,0,0,0.0
+matched_late,5,386,133,20,133,0.10903425
+matched_late,6,386,343,61,343,0.088864419
+broad_first_1to3days,4,196,0,0,0,0.0
+broad_first_1to3days,5,196,69,24,24,0.21065699999999998
+broad_first_1to3days,6,196,155,54,54,0.15944163
+broad_first_any_age,4,6229,0,0,0,0.0
+broad_first_any_age,5,6229,2070,48,48,0.330106056
+broad_first_any_age,6,6229,5435,138,138,0.3485864286

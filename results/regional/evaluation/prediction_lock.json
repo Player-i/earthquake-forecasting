@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "results/regional/dev/selection.json": "56ba342abff629e83dbb4ee91a41721db319746669d5547364f0d9beaf4240c9",
+    "results/regional/evaluation/forecasts.csv": "d9dd4bbbb7ec15f04f644df53faeb19158c70c353ebaaddd1006d40c50879380",
+    "results/regional/evaluation/histories.csv": "0bb3479b4e8adbd61e579879396a4f44b7331871aaa9b2cc3dc4b954e4993f7f",
+    "results/regional/evaluation/issues.csv": "1eb795f74cbb0cf8724cb0a71767433391db3fd7ccb28bcfd519b075c476dbf0",
+    "results/regional/evaluation/overlap_geometry.csv": "881423511fad0fcab7a8c8bb7c817ae86b90506b824ac359373475488708eb1f"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "v25": {
+    "eligible_calendar": 15273,
+    "prior_trigger": 8048,
+    "protected_cap": 0,
+    "prior_id": 67,
+    "intersected_previous": 5,
+    "inactive": 6852,
+    "included": 301
+  },
+  "v26": {
+    "eligible_calendar": 10678,
+    "prior_trigger": 4944,
+    "protected_cap": 15,
+    "prior_id": 51,
+    "intersected_previous": 13,
+    "inactive": 5435,
+    "included": 220
+  }
+}

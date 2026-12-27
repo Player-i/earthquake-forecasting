@@ -1,0 +1,18 @@
+{
+  "hashes": {
+    "results/mechanics/new.csv": "18aacb73f1735cb67aeaeab7cf7d0edc799cc8d321ca399b952f724e89995925",
+    "results/mechanics/history.csv": "d676c28b0b5b7723d91f4ce7931320c543f03401b90baf57f78b062f845cf950",
+    "results/mechanics/screen.json": "3c7fa08c9f4c564f36e75b08e8989546f5369c24b85189c31c7ad62fc970186c",
+    "results/mechanics/weights.json": "4fb93368601e6024ef3417d76709475d3ad070aa204cc167f4862cac9703d57b",
+    "results/mechanics/plan.json": "b393228bc3bf5a695233e0d3aaa90ac0091a45efab1f0b42ce9e24f896742edd",
+    "results/mechanics/new_fields.csv": "7c6acd0738c6e4a1b6baf0cd7e389d0d10d71d534e807f8249e0c90537e61714",
+    "results/mechanics/new_availability.csv": "8b4420f791864257923babfe5da4ec497705e291b6aa619899329d7c23782893",
+    "results/mechanics/new_forecasts.csv": "17cd81650d1d4b6d0e760f9cd690e3ff5109764bb25a26cc143a895b385abb44",
+    "results/mechanics/issued_fields.csv": "509953d8874e0b80c82f591f3e64b62e914dc02e1181738c7c97be9e6dd3b525",
+    "results/mechanics/issued_availability.csv": "6b6e83fd06169cd014e23ed5f284e61e15865ed474f43e6e55399a9aab2c86e7",
+    "results/mechanics/issued_forecasts.csv": "cf1d568754c9190dc1d806bbcb91dbcb3867400ef7298ee11ae0b3838b0b50a1",
+    "results/mechanics/exclusions.csv": "666c42d926b8e1669bef0fd47d9ab48792934354c65f954ac23faca05b7c56dd",
+    "results/globalbench/issued.csv": "92cc0355377af1b692ce9188280e03186fb15a9d87467ff2eccbd9a014b6599f",
+    "results/oaf/issues.csv": "5f5f975960f265a91b8b9e8dcd53d340fc34e491f7ee314f80ddc53b51c854e0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "results/stockman/initial.csv": "2a7e6e02fd909ff4fb84d2885b8c852475376427f9df4cd4df0888130861a9ec",
+  "results/stockman/fits/20_2005.json": "0e5d78d93d16a9db23004058518047290a41557f7b31efe9fafbd7a1617603ff",
+  "results/stockman/fits/20_2014.json": "4c0a2548d55170121477c57f2d0604f3fc26cd3d41e8365482fce926fca6a9d6",
+  "results/stockman/fits/25_2005.json": "fd4c50e13caf6b79469e29ccc5ae630b1316b290734965cdf969ae28600cf1d5",
+  "results/stockman/fits/25_2014.json": "eeb7c4bb409fb51dc1513acb962b2eb3a2601473298b222463e3b6bbfb2c133d",
+  "results/stockman/fits/30_2005.json": "d380061a5c821e61fdc6bf3edadd9b5ea4354bebebc24568a393999ce777c07b",
+  "results/stockman/fits/30_2014.json": "32436b39f861922927c8a61802ea15f1f93fc837a47e27b4bbc64c6c5a27a94e",
+  "stockman/PROTOCOL.md": "a74cf7587b07833855aeebb5730be138099726b0e862f8df071fb735916e319e",
+  "stockman/catalog.py": "ed6b26d528384eff4a9ac368a88dcc327a0f893efe95f3da2be1d0db453fac84",
+  "stockman/panel.py": "b374242c91c0436833285081edf9c9e1b0ae1c868a2dfd6c02c3ee85a1876124",
+  "stockman/model.py": "fa9c596d3e2a397ddec7fb3b226b94921bcd5fc1dee565057db4bea46dc4cb11",
+  "stockman/fit.py": "8ef4b0ba6170ebb08abdae446cd3fb505ffd8ad9a66d83634296912659c4396e",
+  "stockman/extra.py": "505de34fdb210c88dd05189e22d94d4b5b69bab3a1e2eb60891c3af5cf8ea11d",
+  "stockman/initial.py": "b52d702870a8471a51af557f081f1f0e6653032452e8fdbee7e1456f9e85768e"
+}

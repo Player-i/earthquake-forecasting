@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "results/crossfield/weights.json": "8685a3086a2f300b519e88aaf0ab7497539ad6b05c7e403c3ec3f871f8588d12",
+    "results/crossfield/validation.csv": "004a46e8dcc1585e655f7991a2d7f16be5d3e0c661b25744852f90784ff6b4ec",
+    "results/crossfield/issued.csv": "0221bf5f661aadfc1c531bf0e83943b5410a7d8b71e4041b72c50d3dbeebe4e0",
+    "results/crossfield/test.csv": "954db3d19d8037578679c09287135aee9dffe276feddd6d6604817457d6ab3da",
+    "results/crossfield/test_screen.json": "9f8969da930901ded67f8daed763e3ba9922457ed883a86bf32a6f5bb6e8f2cb"
+  },
+  "primary": "all 47 historical issues vs issued USGS",
+  "validation": "all isolated replay sequences vs previous frozen candidate",
+  "target": 1.3
+}

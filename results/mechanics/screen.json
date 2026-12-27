@@ -1,0 +1,14 @@
+[
+  {
+    "eligible": 1913,
+    "prior_ID": 1427,
+    "excluded": 1427,
+    "kept": 486
+  },
+  {
+    "eligible": 322,
+    "prior_ID": 93,
+    "excluded": 116,
+    "kept": 206
+  }
+]

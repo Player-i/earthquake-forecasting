@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "results/pulse/dev/selection.json": "951ade0ba03e70068e76d6e132b9636cedc0edad497126328bd5914530d9b541",
+    "results/pulse/evaluation/forecasts.csv": "d87db9f1e5dc35406db68215701c966054f0a88252c4d1899993d5f8be8bd52f",
+    "results/pulse/evaluation/histories.csv": "a3ba00cadd71e8ac4fcec0686a8720e936b2aab255f1fedce5064829884ea52a",
+    "results/pulse/evaluation/issues.csv": "a384e7fd19823a5bf45cee708c757a2232d1220c3725a3e461be34a61a2671e5",
+    "results/pulse/evaluation/overlap_geometry.csv": "881423511fad0fcab7a8c8bb7c817ae86b90506b824ac359373475488708eb1f"
+  }
+}

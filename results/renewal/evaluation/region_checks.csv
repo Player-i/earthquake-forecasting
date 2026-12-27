@@ -1,0 +1,4 @@
+task,k,reference,south,north,west,east,inside,hits_inside,share_net_gain,n_remaining,hits_remaining,remaining_gain_pct
+cross,5,spatial,40,60,150,170,173,16,0.6852007267047715,695,15,9.401371568742656
+four_to_five,5,spatial,40,60,150,170,173,16,0.6901975598198901,357,14,9.985069231304067
+issued_any,4,usgs,50,60,-180,-160,101,9,0.9553970216495413,285,4,1.1303149865678042

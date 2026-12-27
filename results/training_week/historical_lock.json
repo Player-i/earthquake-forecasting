@@ -1,0 +1,10 @@
+{
+  "recipe_sha256": "89e7c7c552e4b80c16fca0287f97c858e35884b6fbcfeaf70180a84a0f34785f",
+  "hashes": {
+    "training_week/TRANSFER.md": "ddeee263ed77fcd033296b21e86708357ab0100f701a571d4237e6dad53b2af6",
+    "training_week/transfer_check.py": "bfaa16ea325536ba148562cddb6b4e6e616eed56ea34c6fe86158ba2f234aefd",
+    "results/oaf/issues.csv": "5f5f975960f265a91b8b9e8dcd53d340fc34e491f7ee314f80ddc53b51c854e0",
+    "results/oaf/base.csv": "cbe26c0d1f86c6503c775fc0b34d1cd47d7811ffe588216bb71ee0da505ef78f",
+    "results/training_week/historical_predictions.csv": "8f34e31bfdcd9426a0138d8d1d78f4943aff28ccd6c15cebe78df8eda10526bd"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "hashes": {
+    "cascade/PROTOCOL.md": "5b78b6d5f73eaad3cc80c42bf6cf846c3cd1e54f1e54bb5feaef1de44a6696d4",
+    "cascade/data.py": "6ee096848a092499b24e9350f8deb2b0e3b61490e9a27c39fd82a3f862093d23",
+    "cascade/frozen.py": "f9988982c64035eb7fc7465df0739b43d7471f6f8ae93bf3f5c70f66ba2d9bf0",
+    "cascade/replay.py": "9d2c81227d89183ad91003fb0f12d07cbf29c86651b5124c45d0591e6d3145e7",
+    "cascade/score.py": "76207c932226ae4c188d042f9e65cd413aa1adab74871806a6d0368f325d5f7f",
+    "results/cascade/dev/frozen.json": "04c96c0790fb43e877fbf8acfe140ca14c3c4e46f8445c0a1888aa9a87e31b41",
+    "results/cascade/dev/selection.json": "0bb73b03f2d5eaa82f252f345d684909e24a9fe9d3277b337a164830a7a74c3f",
+    "results/cascade/dev/transfer_sources.json": "d4c7f9a927acfd7cea2534db69772523ce86d96dfca1afb0bb8c2d7be6ec88b4",
+    "results/cascade/evaluation/overlap_geometry.csv": "881423511fad0fcab7a8c8bb7c817ae86b90506b824ac359373475488708eb1f",
+    "results/cascade/evaluation/transfer/history.csv": "e178fb729e22d2a121e841b5fb827401dc6d0c8ac662a1ea3734257e57e022ef",
+    "results/cascade/evaluation/transfer/issues.csv": "15729b4149a7cccca0f6db682767692962a3b2cc53510b270c9617fd5b59495b",
+    "results/cascade/evaluation/transfer/probs.csv": "19f3554ee93379efa517912c3c48b937c5e1beb993de93b39d26e313f545afb0"
+  }
+}

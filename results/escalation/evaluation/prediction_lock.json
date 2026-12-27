@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "results/escalation/dev/selection.json": "1a3376be098028ae106df8c32920f4a147cdb3d60bd70dff8a4b527d56797bd2",
+    "results/escalation/evaluation/global.csv": "47abdd8b51fed994d63a4efb2419a799df070ebb0c5e61686fcdf99210192528",
+    "results/escalation/evaluation/global_forecasts.csv": "5d999121a3f225e1a4ee63bb75ec0ee98372cccee066509accff16b8f215f7b5",
+    "results/escalation/evaluation/history.csv": "bc534a2bb6db4f4250a4054b776911f7ddb011c10c0b1106311d7658704334bf",
+    "results/escalation/evaluation/issued.csv": "2a764228cad46feb7bb259f72ce021bc1fa97bf0f26530afb7ef4ef54203fe74",
+    "results/escalation/evaluation/issued_forecasts.csv": "92b9ce09362f5817204b2f3211b10b88daffcd7b53263b34db8ae343a16eaef8",
+    "results/escalation/evaluation/previous_geometry.csv": "48b751ff17f007366245756ee36ec3dfb796220bdd6150f0bc4a27a515649367",
+    "results/escalation/evaluation/screen.json": "b1b3438028040c1e6cdcf6be1dd9acb91f633dc156836d7ee531292e64282e42"
+  }
+}

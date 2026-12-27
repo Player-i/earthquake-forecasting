@@ -1,0 +1,36 @@
+{
+  "scope": "Retrospective single case only. No pooling. V5.24 pair still pending.",
+  "coverage": "1 of 2 active issues, M4+ only. M3.0 catalog misses M2.95 to <3.0.",
+  "vid": "ci41572064/1793903858674",
+  "aliases": [
+    "ci41572064",
+    "ew1793730460",
+    "us7000tvs2"
+  ],
+  "t0": "2026-11-05T19:00:00.000Z",
+  "t1_exclusive": "2026-11-12T19:00:00.000Z",
+  "mature_from_utc": "2026-12-10T19:00:00.000Z",
+  "query": {
+    "start": 1791138451000,
+    "end": 1796946900000,
+    "lat": 32.4308,
+    "lon": -115.1797,
+    "radius": 16.9,
+    "required_km": 11.267060707319768
+  },
+  "retrieved_utc": "2026-12-10T23:56:23.132481Z",
+  "catalog_rows": 5,
+  "manifest_sha256": "3ecd016a4b3c733d89277a856529fd6aa913d090e71d502a41bdbcd7c40d78e5",
+  "forecast_sha256": "549dae4c396de24099e48dda0193fae5625e665c7c393baa5f90b73d6ecda9cd",
+  "catalog_sha256": "8cf2b71141111f7064460d5c65cb0ade125e662e8fa6bbebff549e450e23aecf",
+  "forecasts_sha256": "d6b2e01b4f84ba7190e4d33d2490efdbde458f467ed64747a3d7e0ac9101993d",
+  "lock_sha256": {
+    "m4": "9dbd4bbb910e47d00bc93dc5899e348359689e0b1fd077ef89e7532474821ba5",
+    "m4binary": "7cf6fb59df61cd414d850ced194048edc83e5ed1fcc93408a93f433cfd038002"
+  },
+  "scores_sha256": "d68f7a768ccae003d3a29cc58d3eb22e1a2cb3542320c3c68fc3f73842f448be",
+  "archive_sha256": {
+    "versions_qc.csv.gz": "af28c492ab520c9f43a7a98c9cf2d65ef67b8a149c4bf20dcd47991fb83e4b65",
+    "scored.csv.gz": "4e1738d2ca43030d7c89bac0de1a52dd09d0eed7fa6100a04812d0cd51fcda2e"
+  }
+}

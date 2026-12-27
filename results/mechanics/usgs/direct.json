@@ -1,0 +1,92 @@
+[
+  {
+    "key": "comcat",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2026-11-20&endtime=2026-12-21",
+    "utc": "2026-12-22T05:35:09.265655+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "fcfeed",
+    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.geojson",
+    "utc": "2026-12-22T05:35:09.266536+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "data_cite",
+    "url": "https://api.datacite.org/dois?query=aftershock%20forecasts%20USGS&page%5Bsize%5D=100",
+    "utc": "2026-12-22T05:35:09.267120+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "sciencebase",
+    "url": "https://www.sciencebase.gov/catalog/items?q=USGS%20aftershock%20forecasts&format=json",
+    "utc": "2026-12-22T05:35:09.267640+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "zenodo",
+    "url": "https://zenodo.org/api/records?q=USGS%20aftershock%20forecasts",
+    "utc": "2026-12-22T05:35:09.268176+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "usgs_data",
+    "url": "https://data.usgs.gov/datacatalog/",
+    "utc": "2026-12-22T05:35:09.286512+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "usgs_oaf",
+    "url": "https://earthquake.usgs.gov/data/oaf/",
+    "utc": "2026-12-22T05:35:09.287881+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "iris",
+    "url": "https://service.iris.edu/fdsnws/event/1/",
+    "utc": "2026-12-22T05:35:09.288223+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "crossref",
+    "url": "https://api.crossref.org/works?query=USGS%20aftershock%20forecasts&rows=50",
+    "utc": "2026-12-22T05:35:09.295202+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "us7000tz1a_forecast_url",
+    "url": "https://earthquake.usgs.gov/product/oaf/us7000tz1a/us/1795191422389/forecast.json",
+    "utc": "2026-12-22T05:35:09.295922+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "us7000tz1a_history_url",
+    "url": "https://earthquake.usgs.gov/product/oaf/us7000tz1a/us/1795191422389/forecast_data.json",
+    "utc": "2026-12-22T05:35:09.306528+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "us7000tz1a_metadata_url",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=us7000tz1a&includesuperseded=true",
+    "utc": "2026-12-22T05:35:09.307204+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "us7000tz1c_forecast_url",
+    "url": "https://earthquake.usgs.gov/product/oaf/us7000tz1c/us/1795192474838/forecast.json",
+    "utc": "2026-12-22T05:35:09.308153+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "us7000tz1c_history_url",
+    "url": "https://earthquake.usgs.gov/product/oaf/us7000tz1c/us/1795192474838/forecast_data.json",
+    "utc": "2026-12-22T05:35:09.308878+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "key": "us7000tz1c_metadata_url",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=us7000tz1c&includesuperseded=true",
+    "utc": "2026-12-22T05:35:09.309736+00:00",
+    "err": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  }
+]

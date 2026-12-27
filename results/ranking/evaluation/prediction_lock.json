@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "results/ranking/dev/selection.json": "2e10de507f745948d61445cc747867896aad3c668a4bf9cbb89a34eec92fe2ff",
+    "results/ranking/evaluation/forecasts.csv": "c5556eb842e98bb32d1121231bcccecfa9cc07263b619f50acf7f809120413c2",
+    "results/ranking/evaluation/histories.csv": "32ac5036ffa32ba7d63752de848ae9362d20707f6a7e93d4a454cba30d20da35",
+    "results/ranking/evaluation/issues.csv": "e181b2ab133f0e09279dca210a0ee14b3e4ef442e807cb96ec9ecbce8ef326fc",
+    "results/ranking/evaluation/overlap_geometry.csv": "881423511fad0fcab7a8c8bb7c817ae86b90506b824ac359373475488708eb1f"
+  }
+}

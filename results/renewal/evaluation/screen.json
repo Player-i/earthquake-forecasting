@@ -1,0 +1,26 @@
+{
+  "early": {
+    "prior": {
+      "active": 1929,
+      "new_ids": 1068,
+      "disjoint": 995
+    },
+    "rep25": {
+      "active": 961,
+      "new_ids": 649,
+      "disjoint": 616
+    },
+    "rep26": {
+      "active": 747,
+      "new_ids": 517,
+      "disjoint": 473
+    }
+  },
+  "late": {
+    "available": 393,
+    "events": 72,
+    "retained": 386,
+    "clusters": 69,
+    "increments": 204
+  }
+}

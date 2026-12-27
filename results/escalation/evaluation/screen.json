@@ -1,0 +1,14 @@
+{
+  "early": {
+    "active": 4348,
+    "old_id": 1848,
+    "retained": 2500,
+    "no_previous_overlap": 2415
+  },
+  "late": {
+    "active": 678,
+    "old_id": 308,
+    "retained": 370,
+    "no_previous_overlap": 320
+  }
+}

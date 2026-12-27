@@ -1,0 +1,61 @@
+fold,component,train_n,solver,success,status,iterations,objective
+2015,r01,394,minimize,True,Optimization terminated successfully.,7.0,141.38248136818896
+2015,r02,394,minimize,True,CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL,7.0,139.5855960194401
+2015,r03,394,minimize,True,Optimization terminated successfully.,8.0,131.76521705013116
+2015,r04,394,minimize,True,CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL,5.0,141.7777931947925
+2015,r05,394,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,6.0,141.48616389790604
+2015,r06,394,minimize_scalar,True,Solution found.,10.0,142.42153535767412
+2015,r07,394,minimize,True,Optimization terminated successfully.,5.0,141.65661539636162
+2015,r08,394,fixed,,,,
+2015,r09,394,minimize,True,CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL,3.0,142.1506235793821
+2015,r10,394,minimize,True,Optimization terminated successfully,3.0,141.98235245822943
+2015,r11,394,fixed,,,,
+2015,r12,394,minimize,True,Optimization terminated successfully,5.0,146.17326963478365
+2016,r01,780,minimize,True,Optimization terminated successfully.,8.0,311.48384369607777
+2016,r02,780,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,10.0,305.0465509934979
+2016,r03,780,minimize,True,Optimization terminated successfully.,10.0,292.07469379223886
+2016,r04,780,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,5.0,315.5736041422771
+2016,r05,780,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,7.0,312.3385601762054
+2016,r06,780,minimize_scalar,True,Solution found.,10.0,321.4435850183338
+2016,r07,780,minimize,True,Optimization terminated successfully.,5.0,313.3909297930193
+2016,r08,780,fixed,,,,
+2016,r09,780,minimize,True,CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL,4.0,320.9315718997857
+2016,r10,780,minimize,True,Optimization terminated successfully,4.0,318.3787026345718
+2016,r11,780,fixed,,,,
+2016,r12,780,minimize,True,Optimization terminated successfully,7.0,313.23520102629504
+2022,r01,1216,minimize,True,Optimization terminated successfully.,8.0,457.10207573077525
+2022,r02,1216,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,9.0,452.39804730457496
+2022,r03,1216,minimize,True,Optimization terminated successfully.,10.0,438.8350331700802
+2022,r04,1216,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,5.0,461.5124884331206
+2022,r05,1216,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,8.0,458.367728071239
+2022,r06,1216,minimize_scalar,True,Solution found.,9.0,469.5153966175102
+2022,r07,1216,minimize,True,Optimization terminated successfully.,5.0,458.4947054182667
+2022,r08,1216,fixed,,,,
+2022,r09,1216,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,4.0,468.36003794500283
+2022,r10,1216,minimize,True,Optimization terminated successfully,4.0,465.31116438255646
+2022,r11,1216,fixed,,,,
+2022,r12,1216,minimize,True,Optimization terminated successfully,9.0,460.67470537254235
+2023,r01,1584,minimize,True,Optimization terminated successfully.,8.0,580.7884401032595
+2023,r02,1584,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,9.0,577.916069162837
+2023,r03,1584,minimize,True,Optimization terminated successfully.,9.0,563.1106346044769
+2023,r04,1584,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,5.0,585.6044950590814
+2023,r05,1584,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,8.0,582.4926135222671
+2023,r06,1584,minimize_scalar,True,Solution found.,9.0,597.3934790122745
+2023,r07,1584,minimize,True,Optimization terminated successfully.,5.0,582.2123268010961
+2023,r08,1584,fixed,,,,
+2023,r09,1584,minimize,True,CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL,5.0,596.1296605767834
+2023,r10,1584,minimize,True,Optimization terminated successfully,4.0,592.1657891302912
+2023,r11,1584,fixed,,,,
+2023,r12,1584,minimize,True,Optimization terminated successfully,11.0,588.0039020627511
+refit,r01,2054,minimize,True,Optimization terminated successfully.,8.0,724.6282263406684
+refit,r02,2054,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,9.0,724.3128804239785
+refit,r03,2054,minimize,True,Optimization terminated successfully.,9.0,701.8392869097278
+refit,r04,2054,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,6.0,727.5293523735318
+refit,r05,2054,minimize,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,8.0,727.8430833056178
+refit,r06,2054,minimize_scalar,True,Solution found.,9.0,741.3648726192547
+refit,r07,2054,minimize,True,Optimization terminated successfully.,5.0,724.5265645020141
+refit,r08,2054,fixed,,,,
+refit,r09,2054,minimize,True,CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL,5.0,738.7743136614966
+refit,r10,2054,minimize,True,Optimization terminated successfully,4.0,736.5819283131358
+refit,r11,2054,fixed,,,,
+refit,r12,2054,minimize,True,Optimization terminated successfully,12.0,734.9571143079808

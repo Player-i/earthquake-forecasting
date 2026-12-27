@@ -1,0 +1,36 @@
+{
+  "archive": "https://github.com/azaho/sci-archive1/releases/download/sci-06/06f1084f1a744733582e3a63a15947e064177f533a4b86e4f26b2d410d2df3b2.zip",
+  "manifest_revision": "036ca0b552a45c4dedbe0774b14c1ec6b448d29f:results/v5.23/manifest.csv",
+  "sources_sha256": {
+    "issues.csv": "5f5f975960f265a91b8b9e8dcd53d340fc34e491f7ee314f80ddc53b51c854e0",
+    "manifest.csv": "9e7349cb882d7b24610ccffb59c59c136ceb107ace7a1495975864c97b4c0d60",
+    "versions_qc.csv.gz": "af28c492ab520c9f43a7a98c9cf2d65ef67b8a149c4bf20dcd47991fb83e4b65",
+    "version_params.csv.gz": "39643ef67eb53696e8cf7d262a3f4322f973ef4bf133940af95ce8cdaf6ca9be",
+    "scored.csv.gz": "4e1738d2ca43030d7c89bac0de1a52dd09d0eed7fa6100a04812d0cd51fcda2e"
+  },
+  "projected_columns_scored": [
+    "vid",
+    "event",
+    "update_time",
+    "reg_radius",
+    "t0",
+    "t1",
+    "mag",
+    "kind",
+    "label",
+    "above_main",
+    "prob"
+  ],
+  "selection": "n3 >= 1, issued, 1 Week, fixed bins",
+  "thresholds": [
+    4,
+    5,
+    6
+  ],
+  "rows": 47,
+  "csv_sha256": "2a764228cad46feb7bb259f72ce021bc1fa97bf0f26530afb7ef4ef54203fe74",
+  "raw_products_missing": [
+    "nc75095651"
+  ],
+  "raw_products_verified": 46
+}

@@ -1,0 +1,503 @@
+{
+  "checked_utc": "2026-12-23 03:28:18 UTC",
+  "channel": "GitHub default-branch searches and metadata-only source checks",
+  "default_branches": [
+    {
+      "repo_full_name": "tjnewton/llm-aftershock-forecast",
+      "base": "8417592480cfe9dcf6aa5100a1ca912175d280f4",
+      "head": "main",
+      "status": "identical",
+      "ahead_by": 0,
+      "files": []
+    },
+    {
+      "repo_full_name": "Player-i/earthquake-forecasting",
+      "base": "339a3d6fe458f6d45d6b8ef67f70c8e7d0edc047",
+      "head": "main",
+      "status": "identical",
+      "ahead_by": 0,
+      "files": []
+    },
+    {
+      "repo_full_name": "indahl-ai/indahl.ai",
+      "base": "a2a209dacd8e0f62c57ed8fb400ffb8a5f61c648",
+      "head": "main",
+      "status": "identical",
+      "ahead_by": 0,
+      "files": []
+    },
+    {
+      "repo_full_name": "azaho/sci-archive1",
+      "base": "ae983f492270fa5e88a87cceb57465e08790bf22",
+      "head": "main",
+      "status": "identical",
+      "ahead_by": 0,
+      "files": []
+    },
+    {
+      "repo_full_name": "Lsace/global-aftershock-forecast-benchmark",
+      "base": "816a1c100a0a47ff8b114da3ed6b14dda03c4fa2",
+      "head": "main",
+      "status": "identical",
+      "ahead_by": 0,
+      "files": []
+    }
+  ],
+  "other_branches": [
+    {
+      "repo_full_name": "tjnewton/llm-aftershock-forecast",
+      "base": "8417592480cfe9dcf6aa5100a1ca912175d280f4",
+      "head": "live",
+      "status": {
+        "type": "text",
+        "text": "GitHub API error 404: {\"message\":\"No common ancestor between 8417592480cfe9dcf6aa5100a1ca912175d280f4 and live.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#compare-two-commits\",\"status\":\"404\"}"
+      }
+    },
+    {
+      "repo_full_name": "tjnewton/llm-aftershock-forecast",
+      "base": "8417592480cfe9dcf6aa5100a1ca912175d280f4",
+      "head": "gh-pages",
+      "status": {
+        "type": "text",
+        "text": "GitHub API error 404: {\"message\":\"No common ancestor between 8417592480cfe9dcf6aa5100a1ca912175d280f4 and gh-pages.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#compare-two-commits\",\"status\":\"404\"}"
+      }
+    },
+    {
+      "repo_full_name": "tjnewton/llm-aftershock-forecast",
+      "base": "8417592480cfe9dcf6aa5100a1ca912175d280f4",
+      "head": "post-submission",
+      "status": "behind",
+      "ahead_by": 0,
+      "files": []
+    },
+    {
+      "repo_full_name": "Lsace/global-aftershock-forecast-benchmark",
+      "base": "816a1c100a0a47ff8b114da3ed6b14dda03c4fa2",
+      "head": "automation/publish-v2.1.0",
+      "status": "diverged",
+      "ahead_by": 1,
+      "files": [
+        ".github/workflows/publish-v2.1.0-release.yml"
+      ]
+    }
+  ],
+  "default_settings": [
+    {
+      "url": "https://github.com/opensha/opensha-oaf/blob/287978f775f757f43da83e3bc6b7e4b621189c74/deployment/scripts/prodcfg/ActionConfig_usa.json",
+      "sha": "5f839b130adcb3355b9c5a7b14995fa6e3ae0d75",
+      "regions": [
+        [
+          "CAL-NCSS",
+          3.95,
+          3.75
+        ],
+        [
+          "CAL-SCSN",
+          3.95,
+          3.75
+        ],
+        [
+          "ALASKA",
+          4.95,
+          4.5
+        ],
+        [
+          "PUERTO-RICO",
+          4.95,
+          4.5
+        ],
+        [
+          "GUAM-MARIANAS",
+          4.95,
+          4.5
+        ],
+        [
+          "AMERICAN-SAMOA",
+          4.95,
+          4.5
+        ],
+        [
+          "USA",
+          3.95,
+          3.75
+        ]
+      ],
+      "forecast_lags": [
+        "P0DT0H10M0S",
+        "P0DT0H30M0S",
+        "P0DT0H50M0S",
+        "P0DT2H0M0S",
+        "P0DT4H0M0S",
+        "P0DT6H0M0S",
+        "P0DT12H0M0S",
+        "P0DT18H0M0S",
+        "P1D",
+        "P2D",
+        "P3D",
+        "P4D"
+      ]
+    },
+    {
+      "url": "https://github.com/opensha/opensha-oaf/blob/287978f775f757f43da83e3bc6b7e4b621189c74/src/main/resources/org/opensha/oaf/aafs/ActionConfig.json",
+      "sha": "cf0dcfd7f115482f2a3fc3f374fd0c0a97f34107",
+      "regions": [
+        [
+          "CAL-NCSS",
+          3.95,
+          3.75
+        ],
+        [
+          "CAL-SCSN",
+          3.95,
+          3.75
+        ],
+        [
+          "ALASKA",
+          4.95,
+          4.75
+        ],
+        [
+          "HAWAII",
+          4.95,
+          4.75
+        ],
+        [
+          "PUERTO-RICO",
+          4.95,
+          4.75
+        ],
+        [
+          "GUAM-MARIANAS",
+          4.95,
+          4.75
+        ],
+        [
+          "AMERICAN-SAMOA",
+          4.95,
+          4.75
+        ],
+        [
+          "USA",
+          3.95,
+          3.75
+        ],
+        [
+          "WORLD",
+          5.95,
+          5.75
+        ]
+      ],
+      "forecast_lags": [
+        "P0DT0H10M0S",
+        "P0DT0H30M0S",
+        "P0DT0H50M0S",
+        "P0DT2H0M0S",
+        "P0DT4H0M0S",
+        "P0DT6H0M0S",
+        "P0DT12H0M0S",
+        "P0DT18H0M0S",
+        "P1D",
+        "P2D",
+        "P3D",
+        "P4D"
+      ]
+    }
+  ],
+  "filter_source": {
+    "url": "https://github.com/opensha/opensha-oaf/blob/287978f775f757f43da83e3bc6b7e4b621189c74/src/main/java/org/opensha/oaf/aafs/ExGenerateForecast.java#L394-L435",
+    "sha": "4b4a29f18440a21f2fc9b79f279475c801b9c11b"
+  },
+  "repository_queries": {
+    "USGS aftershock forecast": [
+      "harshadulshan/aftershock-forecaster",
+      "tjnewton/llm-aftershock-forecast",
+      "zargaranfa-bit/Iran-aftershock-forecast",
+      "x1n0x/central-asia-aftershocks",
+      "Lokesh-Sai-Dasari/quake-situation-tracker",
+      "VictorBouchenot/natural-hazard-forecast-lab",
+      "Vaishu2524/quake-pipeline",
+      "Abdulkadir-khalif/earthquake-streaming-analytics",
+      "diyajain0902/Aftershock-Watch",
+      "nmlemus/sismo-alerta",
+      "Gervik002/Forecast-Gempa-Susulan-di-Indonesia",
+      "Procure88/cyxhunter-earthquake-pulse",
+      "ismoilovdevml/seismicity-atlas",
+      "HalcyonVector/Fault-line"
+    ],
+    "\"USGS OAF\"": [],
+    "\"aftershock forecasts\"": [
+      "opensha/opensha-oaf",
+      "omitakahiro/AftFore",
+      "bogdan-seismo/aftershock_forecasting",
+      "noxcenary/AEAFM",
+      "mbarall/aafs-dev",
+      "harshadulshan/aftershock-forecaster",
+      "vaynetian/Aftershock",
+      "djozinovi/cascadeNN",
+      "Bacs16/Earthquake",
+      "GPeng00/Early-aftershock-forecasts",
+      "Bacs16/HYSEIS",
+      "frzuniga/AftFore",
+      "stuartcooley/quakecast",
+      "novicecoder10/seismograph",
+      "Dhileep-an/seismopulse",
+      "ioannis-vm/opensha-oaf",
+      "pmpowers-usgs/opensha-oaf",
+      "seiszhang/opensha-oaf",
+      "x1n0x/central-asia-aftershocks",
+      "lakshmikanthavl/earthquake-aftershock-forecasting",
+      "Lsace/global-aftershock-forecast-benchmark",
+      "zargaranfa-bit/Iran-aftershock-forecast",
+      "Lesz-Xi/tectonic-strain-ratchet-analyzer",
+      "JalilSynth/sismo-forecast-mx",
+      "ShreyaJari/InSAR-fault-deformation",
+      "Abdulkadir-khalif/earthquake-streaming-analytics",
+      "inside4trading-coder/schumannlatam",
+      "Procure88/cyxhunter-earthquake-pulse",
+      "Gervik002/Forecast-Gempa-Susulan-di-Indonesia"
+    ],
+    "\"Operational aftershock\"": [
+      "opensha/opensha-oaf",
+      "ioannis-vm/opensha-oaf",
+      "pmpowers-usgs/opensha-oaf",
+      "seiszhang/opensha-oaf"
+    ],
+    "\"USGS\" \"aftershock\" \"archive\"": [],
+    "\"aftershock\" \"ComCat\"": [
+      "kalchikee/seismic-sequence-animation",
+      "Gervik002/Forecast-Gempa-Susulan-di-Indonesia"
+    ],
+    "\"aftershock\" \"USGS\" \"operational\"": [
+      "tjnewton/llm-aftershock-forecast"
+    ],
+    "\"aftershock\" \"forecast\" \"benchmark\"": [
+      "Lsace/global-aftershock-forecast-benchmark",
+      "tjnewton/llm-aftershock-forecast",
+      "Gervik002/Forecast-Gempa-Susulan-di-Indonesia"
+    ]
+  },
+  "code_queries": [
+    {
+      "query": "\"aboveMainshockMag\" extension:json -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 0
+    },
+    {
+      "query": "\"regionCenterLon\" \"magMain\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 6
+    },
+    {
+      "query": "\"earthquake.usgs.gov/product/oaf/\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 19
+    },
+    {
+      "query": "\"forecast_data.json\" \"oaf\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 12
+    },
+    {
+      "query": "\"advisoryTimeFrame\" \"creationTime\" extension:json -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 6
+    },
+    {
+      "query": "\"advisoryTimeFrame\" \"creationTime\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 19
+    },
+    {
+      "query": "\"advisoryTimeFrame\" \"aboveMainshockMag\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 7
+    },
+    {
+      "query": "\"OAF\" \"USGS\" \"forecast.json\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 67
+    },
+    {
+      "query": "\"OAF\" \"USGS\" \"forecast\" \"archive\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 100
+    },
+    {
+      "query": "\"OAF\" \"USGS\" \"published forecasts\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 9
+    },
+    {
+      "query": "\"us6000uee5\" \"oaf\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 18
+    },
+    {
+      "query": "\"us7000tz1a\" \"oaf\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 2
+    },
+    {
+      "query": "\"us7000tz1c\" \"oaf\" -repo:tjnewton/llm-aftershock-forecast -repo:opensha/opensha-oaf",
+      "results_returned": 1
+    }
+  ],
+  "candidate_metadata": [
+    {
+      "url": "https://github.com/m-ad/claude_forecasting_auto/blob/9de46eea46a6199018d870bb18c3accc703bbe43/questions/2026-12-14-mc47084-m4-0-larger-earthquake-occur-within-175/forecast.md",
+      "sha": "ba59a5bf92a3ab930b173d11ee3afefe55cebebb",
+      "present": [
+        "forecast.json"
+      ],
+      "paths": [
+        "product/oaf/us6000uee5/us/1797218266053/forecast.json"
+      ],
+      "total_paths": 1
+    },
+    {
+      "url": "https://github.com/wd7512/venezuela-earthquake-ml/blob/2b03a06239e9b6fb74c1115ed19fb40c92fbf186/data.json",
+      "sha": "252759ebb0d007f122c06833221fea38febeb09d",
+      "present": [
+        "forecast.json"
+      ],
+      "paths": [
+        "product/oaf/us6000t7zp/us/1784907768346/forecast.json"
+      ],
+      "total_paths": 1
+    },
+    {
+      "url": "https://github.com/edisonymy/forecast-scaffold/blob/ca6b628155c3284f3f1aa63d758722dcb69274a3/bot/journal/traces/2026-12-14-26120267.json",
+      "sha": "7ea6c99ec8f349ab03a68f7cf5ad353afdcf3a17",
+      "present": [
+        "forecast.json"
+      ],
+      "paths": [
+        "product/oaf/us6000uee5/us/1797218266053/forecast.json"
+      ],
+      "total_paths": 1
+    },
+    {
+      "url": "https://github.com/edisonymy/forecast-scaffold/blob/ca6b628155c3284f3f1aa63d758722dcb69274a3/bot/journal/traces/2026-12-01-7456e0df.json",
+      "sha": "3df4f369afa1e4b49f1bf1332f0625ec15c6250a",
+      "present": [
+        "Mcat",
+        "forecast.json"
+      ],
+      "paths": [
+        "product/oaf/ci41581136/us/1796060432302/forecast.json"
+      ],
+      "total_paths": 1
+    },
+    {
+      "url": "https://github.com/priteshvirat24/BeaconOS/blob/0183bcf3cc0294c3845bb3be0a6d53d43bf6c017/scratch/fixtures/usgs_ridgecrest_2019_m71.json",
+      "sha": "b151b66696dc0dff9e50b945a9d5474a0446e53d",
+      "present": [
+        "indexTime",
+        "forecast_data.json",
+        "forecast.json"
+      ],
+      "paths": [
+        "product/oaf/ci38457511/us/1783135804295/forecast.json",
+        "product/oaf/ci38457511/us/1783135804295/forecast_data.json"
+      ],
+      "total_paths": 2
+    },
+    {
+      "url": "https://github.com/geektechlive/observatory/blob/e17c8bdc9ee038bc6a15dc7cc374c3975f180cd5/tests/unit/functions/fixtures/oaf-detail.json",
+      "sha": "585fc8f948d833ab14e199f40eb84f5a8be54469",
+      "present": [
+        "forecast.json"
+      ],
+      "paths": [
+        "product/oaf/us6000u18k/us/1793030666272/forecast.json"
+      ],
+      "total_paths": 1
+    },
+    {
+      "url": "https://github.com/ToukoUrsin/clify/blob/0d8d271cd48f1331c77bf20df2569d94d49c8efd/clify/specs/earthquake-usgs.json",
+      "sha": "22dfe357c4d5da82a0e08b4fb9ac87a993bb2d18",
+      "present": [
+        "creationTime",
+        "advisoryTimeFrame",
+        "forecast.json"
+      ],
+      "paths": [],
+      "total_paths": 0
+    },
+    {
+      "url": "https://github.com/ToukoUrsin/clify/blob/0d8d271cd48f1331c77bf20df2569d94d49c8efd/clify/proofs/sites/earthquake-usgs.spec.json",
+      "sha": "22dfe357c4d5da82a0e08b4fb9ac87a993bb2d18",
+      "present": [
+        "creationTime",
+        "advisoryTimeFrame",
+        "forecast.json"
+      ],
+      "paths": [],
+      "total_paths": 0
+    },
+    {
+      "url": "https://github.com/jdColonia/databridge-hack-sismo-cali/blob/ad7bb3738ab4f9f157ad50b28f93f699968c9203/docs/data_dictionary.md",
+      "sha": "9d9f08e1ddbbcac44a5841330d75d51e8c09c351",
+      "present": [
+        "1 Week",
+        "forecast.json"
+      ],
+      "paths": [],
+      "total_paths": 0
+    },
+    {
+      "url": "https://github.com/mazzalaialan/SurvTools/blob/b994f432bddb601720c4462e1b4058e442fc5b41/docs/FUENTES-DE-DATOS.md",
+      "sha": "1b183b8918b37067077cbd649d68776990134b00",
+      "present": [
+        "forecast.json"
+      ],
+      "paths": [],
+      "total_paths": 0
+    },
+    {
+      "url": "https://github.com/Thiha08/Cassia-Library/blob/a5a285fbeb37f3583afc78689ecd8360fe07db5a/clf.app/src/assets/geojson/earthquake/us7000pn9s.geojson",
+      "sha": "72e9ea9cbb8230f040b1632f3877e06824ec6ad7",
+      "present": [
+        "indexTime",
+        "forecast.json"
+      ],
+      "paths": [
+        "product/oaf/us7000pn9s/us/1743717622526/forecast.json"
+      ],
+      "total_paths": 1
+    },
+    {
+      "url": "https://github.com/shawnmittal/dib-watch/blob/130f7468b11e6d13feabd5acce544c6470426a39/tests/fixtures/earthquakes/detail_us6000uee5.json",
+      "sha": "04c1fa1c3f55714f9a2527a945006422627d282d",
+      "present": [
+        "indexTime"
+      ],
+      "paths": [],
+      "total_paths": 0
+    }
+  ],
+  "study_docs": [
+    {
+      "url": "https://github.com/tjnewton/llm-aftershock-forecast/blob/8417592480cfe9dcf6aa5100a1ca912175d280f4/docs/adr/0017-live-pipeline.md",
+      "sha": "c3d4677735ad907053ce945d9e06423128abc740"
+    },
+    {
+      "url": "https://github.com/tjnewton/llm-aftershock-forecast/blob/8417592480cfe9dcf6aa5100a1ca912175d280f4/docs/preregistration-v2.md",
+      "sha": "e84114808ee9505abd1438a08d5c50bf419a86e9"
+    },
+    {
+      "url": "https://github.com/tjnewton/llm-aftershock-forecast/blob/8417592480cfe9dcf6aa5100a1ca912175d280f4/src/laf/live_watch.py",
+      "sha": "346227d37acb331b2775189c1b3b54764b32e481"
+    }
+  ],
+  "leads": [
+    {
+      "event_id": "us7000tz1a",
+      "update_ms": 1795191422389,
+      "index_ms": 1795191427376
+    },
+    {
+      "event_id": "us7000tz1c",
+      "update_ms": 1795192474838,
+      "index_ms": 1795192479682
+    }
+  ],
+  "summary": {
+    "usable_new_verified_issues_found": 0,
+    "scope": "Search of accessible metadata. No assertion of completeness or zero real issues.",
+    "criteria": "Active aftershock history through 48 h. Weekly forecast starting next full UTC hour. Match issued probabilities, public clock, geometry and depth. Seed and observed maxima below k-0.05 for first crossing.",
+    "official_access": "USGS FDSN OAF count, version and documentation requests failed with HTTP 403 at the network tunnel on both attempts. See usgs_default.json and usgs_retry.json.",
+    "existing": "The earlier 47 active issues were previously analyzed. The later 10–60 day renewals are outside the requested horizon. Generic and Bayesian offline OpenSHA models are simulations.",
+    "other_sources": "Default revisions unchanged in five earlier sources. Cut-down public links fail to contain matched original fields. The live research branch lists 26 sealed markers for 7 sequences. The schedule in docs/adr/0017-live-pipeline.md lines 92–93 specifies first plus days 1,3,7,14,28. The dry-run log contains update/index metadata but no USGS forecast bins. It provides new index evidence for two existing unverified leads, not new matched forecasts.",
+    "eligibility": "Bundled OpenSHA ActionConfig supports P2D. Under normal ExGenerateForecast filtering the lowest seed magnitude is 3.95. This rules out first M4 on the same seed magnitude under those defaults. WORLD threshold is 5.95. Deployment, analyst exceptions and revisions may differ.",
+    "access": "No study labels or evaluation rows accessed."
+  }
+}

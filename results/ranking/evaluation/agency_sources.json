@@ -1,0 +1,67 @@
+{
+  "fixtures": [
+    {
+      "source": "https://github.com/BraydinPG/planit-control-swamphacks/blob/cc64dda2375013ce8bea203a131682716390e4d8/ml/fixtures/event_outlooks/ridgecrest-oaf.json",
+      "blob": "68e06ecc353a6465285297ea81e290ee62679c4a",
+      "file": "ridgecrest-oaf.json",
+      "created": 1788405593040,
+      "start": 1788408000000,
+      "end": 1789012800000,
+      "thresholds": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "geometry": true,
+      "product_update_ms": 1788406203671,
+      "product_update_minus_start_s": -1796.329,
+      "metadata_source": "https://github.com/BraydinPG/planit-control-swamphacks/blob/cc64dda2375013ce8bea203a131682716390e4d8/ml/fixtures/event_outlooks/ridgecrest-oaf.json.receipt.json"
+    },
+    {
+      "source": "https://github.com/AngelP17/PanaPulse/blob/8b74febe9e0225a8d48e685166aae229f56ae921/backend/tests/fixtures/oaf_us6000u18k.json",
+      "blob": "b11360a5d79330d78bd2a219899a3d1868083c14",
+      "file": "oaf_us6000u18k.json",
+      "created": 1791820529045,
+      "start": 1791820828116,
+      "end": 1792425628116,
+      "thresholds": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": false,
+      "product_update_ms": 1791821024407,
+      "product_update_minus_start_s": 196.291,
+      "metadata_source": "https://github.com/AngelP17/PanaPulse/blob/8b74febe9e0225a8d48e685166aae229f56ae921/src/data/usgs_snapshot.json"
+    },
+    {
+      "source": "https://github.com/m0t0r/bvalue-tracker/blob/dc4e0885205d4fdca9bbe8cb967d046124310b10/test/fixtures/usgs-us6000tjl2-oaf-forecast-2026-09-24.json",
+      "blob": "f19dcf891358c297d26c760a15fdbb6bc139a12a",
+      "file": "usgs-us6000tjl2-oaf-forecast-2026-09-24.json",
+      "created": 1790013791563,
+      "start": 1790006431849,
+      "end": 1790611231849,
+      "thresholds": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "geometry": true,
+      "product_update_ms": 1790014817636,
+      "product_update_minus_start_s": 8385.787,
+      "metadata_source": "https://github.com/m0t0r/bvalue-tracker/blob/dc4e0885205d4fdca9bbe8cb967d046124310b10/test/fixtures/usgs-us6000tjl2-detail-2026-09-24.json"
+    }
+  ],
+  "secondary_excerpt": {
+    "source": "https://github.com/ranazaeem-1/international-weather-network/blob/eeef9761093717467c7f808bddfdadc6e2c05a9b/carver-weather-desk/episodes/2026-11-29-carver-manhattan-beach-quake/research/facts.csv",
+    "line": "E03,USGS,2026-11-29 11:40 UTC,1-week OAF,\"Nov 29 03:40 PST to Dec 6 03:40 PST. At least one M5+ 3.932%, M6+ 0.4005%, M7+ 0.04012% (about one in 2,500).\",https://earthquake.usgs.gov/product/oaf/ci41581136/us/1795952434996/forecast.json",
+    "reason": "Only an excerpt in a factsheet. No geometry, issuance receipt, or M4 probability."
+  }
+}
