@@ -1,0 +1,32 @@
+{
+  "status": "acquisition_complete",
+  "stage": "await_target_ledger_commit",
+  "target_values_parsed": false,
+  "assessment_score": null,
+  "forecast_ledger_sha256": "e520be716be2e9bf63ea2b54b0bb8ea87cb9b902c1f7a06ff4f1859b199e48ac",
+  "source_ledger_sha256": "07c9e57d8d9aed9ea2dd39eef056331d992da9aa5d4d72a00f2b145969bde1ea",
+  "prior_target_ledger_sha256": "f107d1f093bb1d3b9d2e00a394d1c5b77d2ad54133fae683f93b123e0f5721ba",
+  "old_target_ledger_sha256": "f107d1f093bb1d3b9d2e00a394d1c5b77d2ad54133fae683f93b123e0f5721ba",
+  "old_WFS_receipt_verified": true,
+  "old_FDSN_receipt_verified": true,
+  "FDSN_refetched": false,
+  "source_copy_verified": true,
+  "records": [
+    {
+      "file": "targets.xml",
+      "url": "https://service.geonet.org.nz/fdsnws/event/1/query?starttime=2026-07-01T00%3A00%3A00&endtime=2026-11-01T00%3A00%3A00&minmagnitude=4.9&eventtype=earthquake&format=xml",
+      "http_status": 200,
+      "status": "ok",
+      "bytes": 6505316,
+      "sha256": "6f1356cf1b83b2af3a364d1eb962517092d64be64d93dce3464be53086d7159c"
+    },
+    {
+      "file": "targets.csv",
+      "url": "https://wfs.geonet.org.nz/geonet/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=geonet%3Aquake_search_v1&outputFormat=csv&maxFeatures=20000&cql_filter=origintime%3E%3D%272026-07-01%27+AND+origintime%3C%272026-11-01%27+AND+magnitude%3E%3D4.9+AND+eventtype%3Dearthquake",
+      "http_status": 200,
+      "status": "ok",
+      "bytes": 3783,
+      "sha256": "4dd27f056b8dd5fe61e82fc2764344f85b6904603f0529a0ce03bbbb8df48c29"
+    }
+  ]
+}
