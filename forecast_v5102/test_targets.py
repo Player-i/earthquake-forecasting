@@ -74,6 +74,7 @@ class TestRepair(unittest.TestCase):
             self.assertFalse(result["target_values_parsed"])
             self.assertEqual(result["records"][0],records[1])
             self.assertEqual(result["prior_target_ledger_sha256"],th)
+            self.assertEqual(result["old_target_ledger_sha256"],th)
             self.assertEqual((cache/"targets.xml").read_bytes(),(old_cache/"targets.xml").read_bytes())
             self.assertEqual((cache/name).read_bytes(),b)
             self.assertEqual((cache/"targets.csv").read_bytes(),b"new synthetic WFS")

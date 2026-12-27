@@ -76,7 +76,8 @@ def run(old_cache, cache, source_ledger, forecast_ledger, old_target_ledger, out
     receipt = {
         "status": "blocked", "stage": "target_hash_only", "target_values_parsed": False,
         "assessment_score": None, "forecast_ledger_sha256": FORECAST_LEDGER_SHA256,
-        "source_ledger_sha256": SOURCE_LEDGER_SHA256, "prior_target_ledger_sha256": OLD_TARGET_LEDGER_SHA256,
+        "source_ledger_sha256": SOURCE_LEDGER_SHA256,
+        "prior_target_ledger_sha256": OLD_TARGET_LEDGER_SHA256, "old_target_ledger_sha256": OLD_TARGET_LEDGER_SHA256,
         "old_WFS_receipt_verified": False, "old_FDSN_receipt_verified": False,
         "FDSN_refetched": False, "source_copy_verified": False, "records": rows,
     }

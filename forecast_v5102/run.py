@@ -66,7 +66,7 @@ def verified_targets(cache,ledger,fg,source,active):
     score.need(score.digest(fg)=="e520be716be2e9bf63ea2b54b0bb8ea87cb9b902c1f7a06ff4f1859b199e48ac","original forecast lock changed")
     old=load(prior)
     x=load(ledger)
-    score.need(x.get("old_target_ledger_sha256")==score.digest(prior),"original target receipt not referenced")
+    score.need(x.get("prior_target_ledger_sha256")==score.digest(prior),"original target receipt not referenced")
     expected_fdsn=next(r for r in old["records"] if r["file"]=="targets.xml")
     score.need([r for r in x["records"] if r["file"]=="targets.xml"]==[expected_fdsn],"original FDSN receipt not preserved")
     score.need(x.get("status")=="acquisition_complete" and x.get("target_values_parsed") is False and
