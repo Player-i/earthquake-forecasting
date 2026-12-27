@@ -1,0 +1,13 @@
+round,agent,proposal,hypothesis,eligible_steps,step,trimmed_gain_nats,seed_weight,forward_gain,forward_brier,weight
+1,method01,r01,Meteorological precipitation occurrence regression with zero indicator and cube root of counts,3,0.5,0.006353811099664496,0.5,1.0065431495172887,0.10589692669060105,0.25
+2,method02,r02,Monotone beta calibration shrunk toward identity,0,0.0,0.0,0.5,1.0065431495172887,0.10589692669060105,0.0
+3,method03,r03,Rare-event Firth logistic regression with intercept correction,3,0.5,0.006167531013146058,0.25,1.0131080645517239,0.10438497024989916,0.5
+4,method04,r04,Actuarial credibility pooling accounting for variable detection of small events,0,0.0,0.0,0.25,1.0131080645517239,0.10438497024989916,0.0
+5,method05,r05,Reliability engineering gamma frailty with a fitted heterogeneity coefficient,0,0.0,0.0,0.25,1.0131080645517239,0.10438497024989916,0.0
+6,method06,r06,Epidemiology renewal model with first-day to second-day counts and persistence,0,0.0,0.0,0.25,1.0131080645517239,0.10438497024989916,0.0
+7,method07,r07,Ecological detection and occupancy applied to observed count ratios,0,0.0,0.0,0.25,1.0131080645517239,0.10438497024989916,0.0
+8,method08,r08,Credit risk shrinkage and evidence weighting of magnitude and depth,0,0.0,0.0,0.25,1.0131080645517239,0.10438497024989916,0.0
+9,method09,r09,Clinical dynamic landmark regression using first-day activity when available,0,0.0,0.0,0.25,1.0131080645517239,0.10438497024989916,0.0
+10,method10,r10,Forecast combination via a simplex-constrained regularized logarithmic pool,0,0.0,0.0,0.25,1.0131080645517239,0.10438497024989916,0.0
+11,method11,r11,Sports forecasting partial pooling for surprise in second-day M4 counts,0,0.0,0.0,0.25,1.0131080645517239,0.10438497024989916,0.0
+12,method12,r12,Robust contamination model for extreme probability errors,0,0.0,0.0,0.25,1.0131080645517239,0.10438497024989916,0.0

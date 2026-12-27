@@ -1,0 +1,25 @@
+{
+  "proxies": {
+    "Greece": 0.365805995962678,
+    "Italy": 0.3233465257377203,
+    "Japan": 0.3108474782996017
+  },
+  "params": {
+    "b": 1.2105334696728578,
+    "events": 194,
+    "sampled_events": 194,
+    "pairs_total": 2607,
+    "pairs_used": 2607,
+    "sequences_sampled": 0,
+    "mu": 0.0023129357673453512,
+    "n": 0.99,
+    "alpha": 0.0,
+    "c": 0.03299762295727085,
+    "p": 1.14496727093091,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 22,
+    "conditional_time_nll": 351.64438835217516
+  },
+  "n": 230
+}

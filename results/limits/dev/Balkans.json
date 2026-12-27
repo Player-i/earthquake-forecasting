@@ -1,0 +1,25 @@
+{
+  "proxies": {
+    "Japan": 0.35451280073215313,
+    "Santander": 0.3372747336522357,
+    "Chile": 0.3082124656156111
+  },
+  "params": {
+    "b": 0.8822317224003231,
+    "events": 97,
+    "sampled_events": 97,
+    "pairs_total": 353,
+    "pairs_used": 353,
+    "sequences_sampled": 0,
+    "mu": 0.01983069835418848,
+    "n": 0.99,
+    "alpha": 0.1267096127496004,
+    "c": 1.0,
+    "p": 1.0877161653941743,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 27,
+    "conditional_time_nll": 353.5525380459982
+  },
+  "n": 224
+}

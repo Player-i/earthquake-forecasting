@@ -1,0 +1,103 @@
+{
+  "status": "geometry_diagnostic_complete",
+  "geometry_only": true,
+  "rate_values_interpreted": false,
+  "calibration_payload_read": false,
+  "target_payload_read": false,
+  "assessment_score": null,
+  "PPE": {
+    "all_cells": 6344,
+    "active_cells": 6344,
+    "inactive_cells": 0,
+    "all_bins": 260104,
+    "active_bins": 260104,
+    "native_all_vs_canonical": {
+      "first": 6344,
+      "second": 6343,
+      "common": 6343,
+      "first_only": 1,
+      "second_only": 0,
+      "equal": false
+    },
+    "native_active_vs_canonical": {
+      "first": 6344,
+      "second": 6343,
+      "common": 6343,
+      "first_only": 1,
+      "second_only": 0,
+      "equal": false
+    },
+    "all_cell_sha256": "7a5e502650e0e761db6c93238ab9e514471d4db0df6a2910f7e8c41f49e423f2",
+    "active_cell_sha256": "7a5e502650e0e761db6c93238ab9e514471d4db0df6a2910f7e8c41f49e423f2",
+    "active_bin_sha256": "44cd80cf577c7c457bf3e197f6f10e6dfa13d84201ccc623c5bfdf6188754638",
+    "terminal_upper_edge_min": "10.05",
+    "terminal_upper_edge_max": "10.05"
+  },
+  "SUP": {
+    "all_cells": 6344,
+    "active_cells": 6344,
+    "inactive_cells": 0,
+    "all_bins": 260104,
+    "active_bins": 260104,
+    "native_all_vs_canonical": {
+      "first": 6344,
+      "second": 6343,
+      "common": 6343,
+      "first_only": 1,
+      "second_only": 0,
+      "equal": false
+    },
+    "native_active_vs_canonical": {
+      "first": 6344,
+      "second": 6343,
+      "common": 6343,
+      "first_only": 1,
+      "second_only": 0,
+      "equal": false
+    },
+    "all_cell_sha256": "7a5e502650e0e761db6c93238ab9e514471d4db0df6a2910f7e8c41f49e423f2",
+    "active_cell_sha256": "7a5e502650e0e761db6c93238ab9e514471d4db0df6a2910f7e8c41f49e423f2",
+    "active_bin_sha256": "44cd80cf577c7c457bf3e197f6f10e6dfa13d84201ccc623c5bfdf6188754638",
+    "terminal_upper_edge_min": "10.05",
+    "terminal_upper_edge_max": "10.05"
+  },
+  "canonical": {
+    "cells": 6343,
+    "mask_sha256": "8b719ff43f08476d8ac6b693bd01887669a8252d3a2e7f39e6c263f7c379d779"
+  },
+  "PPE_SUP": {
+    "all": {
+      "first": 6344,
+      "second": 6344,
+      "common": 6344,
+      "first_only": 0,
+      "second_only": 0,
+      "equal": true
+    },
+    "active": {
+      "first": 6344,
+      "second": 6344,
+      "common": 6344,
+      "first_only": 0,
+      "second_only": 0,
+      "equal": true
+    },
+    "all_bins": {
+      "first": 260104,
+      "second": 260104,
+      "common": 260104,
+      "first_only": 0,
+      "second_only": 0,
+      "equal": true
+    },
+    "active_bins": {
+      "first": 260104,
+      "second": 260104,
+      "common": 260104,
+      "first_only": 0,
+      "second_only": 0,
+      "equal": true
+    },
+    "terminal_edges_match": true
+  }
+}

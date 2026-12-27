@@ -1,0 +1,92 @@
+{
+  "outputs": {
+    "blocks.csv": "7876b216f9858c4f4c98425920e18eec83bff706c447a3559cc90d3a430275e5",
+    "joint.csv": "53158e867661396ddcd894d3c0fbde831fb9513d7f63a02dc4ad53a7dc64a931",
+    "summary.csv": "b74082ca19b6366530a99f79b5a988b28096c379f6558ac4a2f4f31e20ac8ebf"
+  },
+  "quadrature": {
+    "SCEDC_20": {
+      "adaptive": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "m_ref": 1.95,
+        "max_log_change": 0.00017375041932264174,
+        "trigger_order": 2
+      },
+      "regional": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "m_ref": 1.95,
+        "max_log_change": 9.336155712066109e-05,
+        "trigger_order": 2
+      },
+      "supplied": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "m_ref": 2.0,
+        "max_log_change": 4.5282140929119724e-05,
+        "trigger_order": 2
+      }
+    },
+    "SCEDC_25": {
+      "adaptive": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "m_ref": 2.45,
+        "max_log_change": 4.7289201187067535e-05,
+        "trigger_order": 2
+      },
+      "regional": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "m_ref": 2.45,
+        "max_log_change": 2.549263680438357e-05,
+        "trigger_order": 2
+      },
+      "supplied": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "m_ref": 2.5,
+        "max_log_change": 1.8292621129097168e-05,
+        "trigger_order": 2
+      }
+    },
+    "SCEDC_30": {
+      "adaptive": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "m_ref": 2.95,
+        "max_log_change": 8.345072683866076e-06,
+        "trigger_order": 2
+      },
+      "regional": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "m_ref": 2.95,
+        "max_log_change": 5.137305411004709e-06,
+        "trigger_order": 2
+      },
+      "supplied": {
+        "background_order": 6,
+        "checked": 128,
+        "clipped": 0,
+        "m_ref": 3.0,
+        "max_log_change": 4.964008264520523e-06,
+        "trigger_order": 2
+      }
+    }
+  },
+  "sources": {
+    "forecast_comparison/PROTOCOL.md": "2ac3ea3c964cc842498db991a33e02a322d7790b15dd318e256cedeea8847606",
+    "forecast_comparison/run.py": "217f6949e0135546ba3573bf1897af05e85d59ba3ccb97e76becb275c8a42bfd",
+    "results/v5.10/benchmark/manifest.json": "afb5c48b75d6b924058771c20e60283fb17ec8fd00b31ed5ca2e9a1087e13b4f"
+  }
+}

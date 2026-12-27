@@ -1,0 +1,12 @@
+{
+  "weights": {
+    "parent": 0.25,
+    "a01": 0.25,
+    "a05": 0.5
+  },
+  "hashes": {
+    "results/adaptive/dev/metrics.csv": "0cb2a07cca3829a9faf2122101e9de528f0ea904b52c886fbfcb598bc4c3738b",
+    "results/adaptive/dev/plan.json": "9143a7881a615c00bd094d3805a3525998e0d2108d4c2fb95454502746b248a0",
+    "results/adaptive/dev/rounds.csv": "49e7d1a904ff5352f52258efc6232540279b7f7a4747aa4507f8b383601cfaba"
+  }
+}

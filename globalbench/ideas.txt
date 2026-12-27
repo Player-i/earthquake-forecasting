@@ -1,0 +1,12 @@
+01 Regularized logit using early M4 counts, mainshock magnitude and depth with Omori offset
+02 Empirical Bayes productivity combined with Gutenberg-Richter magnitude frequencies
+03 Nonlinear small gradient boosted trees on available issue features
+04 Robust temporal renewal signature from timing, recency and first-day counts
+05 Regional detection and saturation with shrunk conditional magnitude mix
+06 Geophysical interactions of mainshock, depth and plate context
+07 Smoothed nonparametric conditional rates with multiresolution credibility
+08 Additive nonlinear risk with penalized splines on physical predictors
+09 ETAS residual hazard blending with recent activity and radiant energy
+10 Partial pooling of first-day and second-day spatial aftershock signatures
+11 Extremely randomized shallow tree ensemble with probability shrinkage
+12 Robust surprise and upper magnitude tail prediction

@@ -1,0 +1,25 @@
+{
+  "proxies": {
+    "Taiwan": 0.3402131437873793,
+    "Turkey": 0.3348450505581393,
+    "NewZealand": 0.3249418056544815
+  },
+  "params": {
+    "b": 1.090958880248682,
+    "events": 47,
+    "sampled_events": 47,
+    "pairs_total": 231,
+    "pairs_used": 231,
+    "sequences_sampled": 0,
+    "mu": 9.999999999999994e-08,
+    "n": 0.7418226081563978,
+    "alpha": 0.07043791338637047,
+    "c": 0.22695378289303506,
+    "p": 1.3210606119925337,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 38,
+    "conditional_time_nll": 115.06837831501551
+  },
+  "n": 60
+}

@@ -1,0 +1,80 @@
+{
+  "protocol_commit": "fa8ca967428d15c2340f0021544cec306f864c0b",
+  "inputs": {
+    "forecast.xml": {
+      "source": "https://raw.githubusercontent.com/cseptesting/italy2010_experiment/c452c25862b56cf99a9e2688d1ec6914f72ddbaf/models/chan.HZA_TI.italy.10yr.2010-01-01.xml",
+      "bytes": 16312154,
+      "git_blob_sha1": "ffd3828bf97ad4e215a4a088582b223f81ead798",
+      "sha256": "246c1c3476ea118fcf6a519cf7ceafbe75b297d46a7d28fbb05e9405f301e7f0",
+      "status": "verified"
+    },
+    "mask.xml": {
+      "source": "https://raw.githubusercontent.com/cseptesting/pycsep/bd727aa37c3260431445bf7d98fbc2a96a8b1cd1/csep/artifacts/Regions/forecast.italy.M5.xml",
+      "bytes": 11887599,
+      "git_blob_sha1": "c326bb71ec113bd8e03e6fca530e35770db5bda4",
+      "sha256": "1b4217250793840baf53206181d6f0149c9ca2c393dd2fe5d38449ed81cc0a2f",
+      "status": "verified"
+    },
+    "catalog.json": {
+      "source": "https://raw.githubusercontent.com/cseptesting/italy2010_experiment/c452c25862b56cf99a9e2688d1ec6914f72ddbaf/src/total/catalog.json",
+      "bytes": 4014,
+      "git_blob_sha1": "2194be01687337e44225ccdea8412cc915d0051c",
+      "sha256": "c20b52b40c0f70519eaa8449689cf63a2b88a13130a54d779fa3b5738692457b",
+      "status": "verified"
+    }
+  },
+  "result": {
+    "report_count": 24,
+    "expected_baseline": 18.2088876687929,
+    "expected_candidate": 17.298443285353255,
+    "count_ll_baseline": -3.3477816668188183,
+    "count_ll_candidate": -3.668376348680397,
+    "delta_nats": -0.320594681861568,
+    "gain_per_report": 0.9867307118852564,
+    "gain_per_year": 0.9684489884619913,
+    "paired_95_per_report": [
+      0.9671115400160492,
+      2.361155431985988
+    ],
+    "paired_95_per_year": [
+      0.8431997792186454,
+      1.0897138173795418
+    ],
+    "zero_report_bootstrap_draws": 96,
+    "geo_blocks": 34,
+    "geo_paired_95_per_report": [
+      0.968323105273998,
+      1.379516572496107
+    ],
+    "geo_zero_report_draws": 125,
+    "leave_block_out_gain_range": [
+      0.9792726778940003,
+      1.0217759658842551
+    ],
+    "active_year_delta_nats": -0.775816873581391,
+    "quiet_year_delta_nats": 0.4552221917198229,
+    "joint_ll_baseline": -259.65983901713315,
+    "joint_ll_candidate": -259.98043369899466,
+    "joint_support": true,
+    "conditional_spatial_magnitude_delta": 0,
+    "subperiods": [
+      {
+        "start": 2010,
+        "end_exclusive": 2015,
+        "reports": 14,
+        "delta_nats": -0.26288392970588514,
+        "gain_per_report": 0.9813977739674062
+      },
+      {
+        "start": 2015,
+        "end_exclusive": 2020,
+        "reports": 10,
+        "delta_nats": -0.05771075215568287,
+        "gain_per_report": 0.9942455454505947
+      }
+    ],
+    "promising_gate": false,
+    "diagnostic_1_30_gate": false
+  },
+  "status": "completed"
+}

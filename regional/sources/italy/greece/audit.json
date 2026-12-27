@@ -1,0 +1,62 @@
+{
+  "provider": "greece",
+  "mirror": "https://raw.githubusercontent.com/researchdocs-math/seismic-memory/6a9b34e70881d7a5daaa1002f5c19915b2a120fe/",
+  "source_manifest_sha256": "fa5ee3c1340ab243c38cae115e6eb2fd470bdd54309a91128d8abe1a82f12156",
+  "bounds_south_north_west_east": [
+    33,
+    42,
+    19,
+    29
+  ],
+  "stats": {
+    "source_rows": 398125,
+    "excluded_below_2.95": 331675,
+    "excluded_geography": 393
+  },
+  "annual_records": {
+    "2000": 1727,
+    "2001": 2153,
+    "2002": 1953,
+    "2003": 2610,
+    "2004": 2458,
+    "2005": 4246,
+    "2006": 4329,
+    "2007": 4933,
+    "2008": 6498,
+    "2009": 6247,
+    "2010": 5532,
+    "2011": 1395,
+    "2012": 1021,
+    "2013": 1233,
+    "2014": 1633,
+    "2015": 1265,
+    "2016": 994,
+    "2017": 1544,
+    "2018": 2494,
+    "2019": 1488,
+    "2020": 1911,
+    "2021": 2250,
+    "2022": 1146,
+    "2023": 983,
+    "2024": 1015,
+    "2025": 2999
+  },
+  "magnitude_types": {
+    "ML": 66057
+  },
+  "exact_times_for_submillisecond_rows": {},
+  "files": {
+    "train.parquet": {
+      "rows": 50227,
+      "sha256": "c541be91fe9bd123961fa4b966eeb2136e9aeb36aa05d595eb522fd772c8cdfd",
+      "first_t": 946689568300,
+      "last_t": 1483227866700
+    },
+    "test.parquet": {
+      "rows": 15830,
+      "sha256": "b605d5e76f6629159ed73b399a4152799594214220b8bf887e950170e8d6f736",
+      "first_t": 1483248423000,
+      "last_t": 1767155299900
+    }
+  }
+}

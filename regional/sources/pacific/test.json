@@ -1,0 +1,51 @@
+{
+  "network": "Taiwan CWA GDMS",
+  "mirror_commit": "d6fd490d98cbe60e35d5219c1cc06811c002d3d9",
+  "start_utc_inclusive": "2017-01-01T00:00:00Z",
+  "end_utc_exclusive": "2026-01-01T00:00:00Z",
+  "minimum_ML_inclusive": 2.95,
+  "source_bounds": {
+    "lat_deg_N": [
+      21,
+      26
+    ],
+    "lon_deg_E": [
+      119,
+      123
+    ],
+    "depth_km": [
+      0,
+      70
+    ]
+  },
+  "inputs": {
+    "GDMS_2016-2017.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2016-2017.csv",
+      "sha256": "815a81e3a1b2f30ebab5ef43a2b8a0813eef58fee14f77dda621897d7e10baab"
+    },
+    "GDMS_2018-2019.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2018-2019.csv",
+      "sha256": "51b691ff760f9127e74f7489e7de2bd8bca5975931d3c6a90fc79630a2974b21"
+    },
+    "GDMS_2020-2021.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2020-2021.csv",
+      "sha256": "b9a8a6cb7efae8d56435dee933b01b44fc74e16b326b1e205c3888af326f1a82"
+    },
+    "GDMS_2022-2023.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2022-2023.csv",
+      "sha256": "7c48ed09c02be831bc0c15fb2ef228a1fff210f2594e1c6f3a44f349b0f8a3e1"
+    },
+    "GDMS_2024-2025.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2024-2025.csv",
+      "sha256": "5c7bd4c5500565778ca2c55e77bade64744ef7de6fb1f25662d7e5cc07ffc310"
+    },
+    "資料索引.md": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/%E8%B3%87%E6%96%99%E7%B4%A2%E5%BC%95.md",
+      "sha256": "2ef5a367b327ead332eed31852c295f278078e8fd1b43e73fc14f86dde3f6ed5"
+    }
+  },
+  "output": "test.parquet",
+  "rows": 21643,
+  "sha256": "fec703b791c37c01749145167c653d7f9079b9bd405aef463e34c2c7a45aefae",
+  "pyarrow": "22.0.0"
+}

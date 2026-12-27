@@ -1,0 +1,20 @@
+{
+  "source": "Japan Meteorological Agency, Seismological Bulletin of Japan (https://www.data.jma.go.jp/eqev/data/bulletin/hypo.html)",
+  "mirror": "https://github.com/u1oishi-hallows/quake-timeline/tree/965ad8bfc77b2ae583c8f02d7a7b519dbbe8da51",
+  "processing": "JMA data decoded by u1oishi-hallows/quake-timeline. The earthquake-forecasting project selected natural earthquakes with published magnitude 1 >= 2.95, converted JST to UTC, and generated source-row identifiers. This derivative was prepared independently of JMA.",
+  "sources_json_sha256": "a6f26ef1a07f3b5626111f04cd4a1f668142e7a1f354ad135c9dc6e580776847",
+  "outputs": {
+    "train.parquet": {
+      "start_utc": "2000-01-01T00:00:00Z",
+      "end_exclusive_utc": "2017-01-01T00:00:00Z",
+      "rows": 136117,
+      "sha256": "9144bea38b02af6859c19f98415609003dafb5a5782c9dd7c6e5080aff1b2bd5"
+    },
+    "test.parquet": {
+      "start_utc": "2017-01-01T00:00:00Z",
+      "end_exclusive_utc": "2023-12-31T15:00:00Z",
+      "rows": 42371,
+      "sha256": "117b76fc3b3ea130e0549269a13bbe2a050dc41f10cb4f293bdcbd0c63e3fbbb"
+    }
+  }
+}

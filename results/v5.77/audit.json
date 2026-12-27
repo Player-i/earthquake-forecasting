@@ -1,0 +1,33 @@
+{
+  "error": "",
+  "isf_cache_authenticated": true,
+  "isf_events": 1,
+  "isf_qualifying_pairs": 1,
+  "matching_rule": "event-and-origin-ID+precision",
+  "paired": true,
+  "prior_xml_bytes_recovered": false,
+  "prior_xml_sha256": "0b0fabc833d4c329f1234611bd5a9d1c38aa0815cb38504cd1d65b8528ab5166",
+  "requests": {
+    "isf2": {
+      "error": "",
+      "http_status": 200,
+      "n_bytes": 699,
+      "response_sha256": "935a8768afe376e191c85e3ce1c0c0720be492eb92fe2dad9cdac3cd24d6edf3",
+      "retrieved_utc": "2026-12-23T13:19:14.514934+00:00",
+      "url": "https://www.isc.ac.uk/fdsnws/event/1/query?starttime=2026-09-29T14%3A00%3A00&endtime=2026-10-29T14%3A00%3A00&latitude=12.0362&longitude=143.8288&maxradius=0.10979121670266377&includeallorigins=true&includeallmagnitudes=true&format=isf2&nodata=204"
+    },
+    "xml": {
+      "error": "",
+      "http_status": 200,
+      "n_bytes": 3745,
+      "response_sha256": "dfa4f4b5f0d6979f5f91059c23712ea4a3d75626e5093fe472a922dd4acf5b1f",
+      "retrieved_utc": "2026-12-23T13:22:26.631414+00:00",
+      "url": "https://www.isc.ac.uk/fdsnws/event/1/query?starttime=2026-09-29T14%3A00%3A00&endtime=2026-10-29T14%3A00%3A00&latitude=12.0362&longitude=143.8288&maxradius=0.10979121670266377&includeallorigins=true&includeallmagnitudes=true&format=xml&nodata=204"
+    }
+  },
+  "service_framing_removed": true,
+  "status": "paired fresh vintage",
+  "vid": "us7000tgb6/1790689098552",
+  "xml_events": 1,
+  "xml_qualifying_pairs": 1
+}

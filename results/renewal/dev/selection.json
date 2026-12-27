@@ -1,0 +1,22 @@
+{
+  "weights": {
+    "early": {
+      "base": 0.28125,
+      "r01": 0.28125,
+      "r05": 0.1875,
+      "r11": 0.25
+    },
+    "late": {
+      "base": 0.0625,
+      "r01": 0.0625,
+      "r02": 0.125,
+      "r06": 0.25,
+      "r09": 0.5
+    }
+  },
+  "hashes": {
+    "results/renewal/dev/metrics.csv": "59c4aec32d38a06e5e7b8b79a83d9c40ee07aaed0ab3603fac7f56a2657780c8",
+    "results/renewal/dev/plan.json": "04b63321ef15a2b99d1e1c6337edff2306ad25a35983d0492bbf21fa94d79a92",
+    "results/renewal/dev/rounds.csv": "c7601a31ec3acde0595716e6d483ac921d1b89feb6b2d1b45b99fdf177783003"
+  }
+}

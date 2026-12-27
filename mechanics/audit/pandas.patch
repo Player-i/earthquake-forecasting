@@ -1,0 +1,11 @@
+--- original
++++ fixed
+@@ -27,7 +27,7 @@
+                       for s in PRIOR],ignore_index=True)
+ 
+ def unused(f,old):
+-    bad=f.id.isin(old.id).to_numpy()
++    bad=f.id.isin(old.id).to_numpy(copy=True)
+     v=xyz(f.lat,f.lon)
+     u=xyz(old.lat,old.lon)
+     lo,hi,rad=old.ms_time.values,old.t1.values,old.radius.values

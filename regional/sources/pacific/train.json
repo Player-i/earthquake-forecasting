@@ -1,0 +1,67 @@
+{
+  "network": "Taiwan CWA GDMS",
+  "mirror_commit": "d6fd490d98cbe60e35d5219c1cc06811c002d3d9",
+  "start_utc_inclusive": "2000-01-01T00:00:00Z",
+  "end_utc_exclusive": "2017-01-01T00:00:00Z",
+  "minimum_ML_inclusive": 2.95,
+  "source_bounds": {
+    "lat_deg_N": [
+      21,
+      26
+    ],
+    "lon_deg_E": [
+      119,
+      123
+    ],
+    "depth_km": [
+      0,
+      70
+    ]
+  },
+  "inputs": {
+    "GDMS_2000-2001.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2000-2001.csv",
+      "sha256": "57e2984a42857216215b1879b0a35f8d930aa3b41457128168b177c9be3293de"
+    },
+    "GDMS_2002-2003.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2002-2003.csv",
+      "sha256": "1e8b4ba25d34b8a8c2691e4fe7f19925a60960d510f17aee19d74910ac9dbb22"
+    },
+    "GDMS_2004-2005.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2004-2005.csv",
+      "sha256": "0db854e909c9b23b92c38dca1cb4d76ef17816279d66d2c2f927b93ab063c246"
+    },
+    "GDMS_2006-2007.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2006-2007.csv",
+      "sha256": "522f4e734493855c82cc6ae7184dc803e5de6406af62b3ef694287eda1ff9d20"
+    },
+    "GDMS_2008-2010.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2008-2010.csv",
+      "sha256": "afaf3b6de5e01beb464feac9d3ce3c9a2d64e29d4358205e3d8abac1c00742d6"
+    },
+    "GDMS_2011.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2011.csv",
+      "sha256": "89e2aa6f7e608ad56322b78fff2beac18d03f33bd011f59a015f0d07cca3aa2c"
+    },
+    "GDMS_2012-2013.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2012-2013.csv",
+      "sha256": "ddf0283344cb3bea7a788acffca0fa632f427364f89d0691e12b391014617f6f"
+    },
+    "GDMS_2014-2015.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2014-2015.csv",
+      "sha256": "c3f7eb7a9fca3df289623b1b51dc36fb1f588fecc6cc6f4d5cffccadc3f03bec"
+    },
+    "GDMS_2016-2017.csv": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/GDMS_2016-2017.csv",
+      "sha256": "815a81e3a1b2f30ebab5ef43a2b8a0813eef58fee14f77dda621897d7e10baab"
+    },
+    "資料索引.md": {
+      "url": "https://raw.githubusercontent.com/jimmymochi/taiwan-seismicity-analysis/d6fd490d98cbe60e35d5219c1cc06811c002d3d9/%E5%9C%B0%E9%9C%87%E7%9B%AE%E9%8C%84/%E8%B3%87%E6%96%99%E7%B4%A2%E5%BC%95.md",
+      "sha256": "2ef5a367b327ead332eed31852c295f278078e8fd1b43e73fc14f86dde3f6ed5"
+    }
+  },
+  "output": "train.parquet",
+  "rows": 26774,
+  "sha256": "1a14221ac5bf4c192ec0f8e14b1b52cca03439c91bd170cb2905738454f80928",
+  "pyarrow": "22.0.0"
+}

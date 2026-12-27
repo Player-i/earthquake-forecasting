@@ -1,0 +1,39 @@
+{
+  "weights": {
+    "matched": 4.100513028446359e-19,
+    "f01": 8.77996900136838e-20,
+    "f02": 9.472924588348704e-19,
+    "f03": 0.0,
+    "f04": 1.791620328239344e-19,
+    "f05": 0.10870273076187809,
+    "f06": 4.417408838886952e-19,
+    "f07": 0.4501440021627987,
+    "f08": 0.01597439088954917,
+    "f09": 0.08772554391836988,
+    "f10": 0.28107551359964034,
+    "f11": 0.0,
+    "f12": 0.0,
+    "joint": 0.05637781866776381
+  },
+  "lead": "f07",
+  "hashes": {
+    "results/pulse/dev/iterations.csv": "715ade542bd09fe88fdf289214d770942abb2a0ff0a8ee23bacbcadd5ad8ad03",
+    "results/pulse/dev/metrics.csv": "7b05d094dc2064049e4b6c460d615360e137d22ec0ab65cb44538c4f14652bb7",
+    "results/pulse/dev/path.csv": "9846e60e2f4ecc33d8b65e244b3aee0e0ac45ab3bdbf0cf1eeaee90522cd8466",
+    "results/pulse/dev/plan.json": "8de23633c33bcad2917a6bd03ab15e7d941693752a1a7ee108726c1421aa23aa",
+    "results/pulse/dev/streams/f01.csv": "e30c184ec930219e8803b853dc870b99a50de5c6e80e60ae01c4e56e717a0648",
+    "results/pulse/dev/streams/f02.csv": "a29d253aacc0bfe6e54f690a80d2935ff05c3297415d704f182adcd86e6b4bbf",
+    "results/pulse/dev/streams/f03.csv": "7489f2c0209c95ea66f529fe7b4a8dd70898a2bbc9b7c074d0171e02e9cceb10",
+    "results/pulse/dev/streams/f04.csv": "61c0dcabd3d0786fbb589e21048cbcb3d46f22cc4fe7ae8f7eabaaf757b234fc",
+    "results/pulse/dev/streams/f05.csv": "4139ad9cee0f602ff2c499f15d6da415bbbf0efb0afadb5f58f2531478c29954",
+    "results/pulse/dev/streams/f06.csv": "28be1776ffd3c50831f970b7245e64623105c0f79db2fa99a778f3ae2fd8c52b",
+    "results/pulse/dev/streams/f07.csv": "6e200c305a614b0e2a05957d7a597043fc338e4add937be411b7cad69008ed0e",
+    "results/pulse/dev/streams/f08.csv": "a526fe64110bf8cfe9aceff1363e72c01db55ec1385679c3449dcbf56ec11c12",
+    "results/pulse/dev/streams/f09.csv": "70273a15d2bdd470dcdb06086ba59c18ca0afc7a9dfcb16fe88758a5cf5c17df",
+    "results/pulse/dev/streams/f10.csv": "4c446d10ce7055de1c82d88eace5b794bc7080ccb49f3992002c6ab99cfe3ba3",
+    "results/pulse/dev/streams/f11.csv": "5f07e3fd54f38227a6368dffa46d12f6487d3ed1d96fc359d5ac0b2f9a4edb76",
+    "results/pulse/dev/streams/f12.csv": "139ca87b9b4a40be09115ade7479075f3088027b0a027e92c2a39da42c6bb004",
+    "results/pulse/dev/streams/joint.csv": "403b787f61586d5e32c3dbe1d4f41767df1e33b5a81a9458e6bbeefc8ff7d8e6",
+    "results/pulse/dev/streams/matched.csv": "817f33346e098eaa3dcf69755317f9f1b3657a72a5887e6b2883e889acbc8114"
+  }
+}

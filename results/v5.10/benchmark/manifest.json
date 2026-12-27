@@ -1,0 +1,146 @@
+{
+  "inputs": {
+    "annual": {
+      "2020": "af5ca0450775bc2cda023d2d3ab58d7e4ac7382a15844eb91e9624df13c17ed6",
+      "2021": "101748ed6daa1fdb5ef6b931346878eeb1973d1dcbe681556d75f709ec115e44",
+      "2022": "fca45e5c3e8df6dbe05f33d38b00ed688f896af9b32ece42dd3514860694a144",
+      "2023": "f45e9a377586646c5f8d9455a3b1f5d6793339019e9761db3671c95ddbd4130c",
+      "2024": "31d48de01cfa91f21fd3f8d8489a7b65074dc1488b36df8d297b1e533ccfd1d6",
+      "2025": "96c251d0b6275a3d72ffc1326baeafbff0b99d9d8d4c01e88c79690bd2202d03"
+    },
+    "benchmark": {
+      ".cache/forecast_v4/npp_bench/repo/Datasets/ComCat/ComCat_catalog.csv": "5380f71c826e0026634f4e044e18fcbc3e755dd041a031fbc72853e29a748c98",
+      ".cache/forecast_v4/npp_bench/repo/Datasets/ComCat/california_shape.npy": "ef0346ad838fb35a3ac2f95bf22d97280ebef05f8647b4ebe51aebb9e688768c",
+      ".cache/forecast_v4/npp_bench/repo/Datasets/QTM/SaltonSea_catalog.csv": "4430d653d163f1eea85767a3258f5b71ee3e6496a875810ca0ea3f113421b072",
+      ".cache/forecast_v4/npp_bench/repo/Datasets/QTM/SaltonSea_shape.npy": "18a31dd72fd689db71ec61b3856fa95e6d4aa9b743ba98e05c523de6826d3c1d",
+      ".cache/forecast_v4/npp_bench/repo/Datasets/QTM/SanJac_catalog.csv": "611c18758e2e3b5f7dd703d86ccbbd8b49eff06fe1a2fede2943c807475c877f",
+      ".cache/forecast_v4/npp_bench/repo/Datasets/QTM/SanJac_shape.npy": "49aadf8446ec49e3a79551212959bda3f208e3b7ffd5a648cd09bbcf3b637a17",
+      ".cache/forecast_v4/npp_bench/repo/Datasets/SCEDC/SCEDC_catalog.csv": "6893ee79594672caf5a0629e59804b01e29177cd0f369a0aeb007a44962bb2b8",
+      ".cache/forecast_v4/npp_bench/repo/Datasets/SCEDC/SCEDC_shape.npy": "cef0c4dc75c897f6c3f134dab2c22e0928614b94f9ec157feaddbc357e29ffc2",
+      ".cache/forecast_v4/npp_bench/repo/Datasets/WHITE/WHITE_catalog.csv": "b5cbd405e9678f0b9cfd3091923460a23633d1b2888f3f297227f0ddaa86666c",
+      ".cache/forecast_v4/npp_bench/repo/Datasets/WHITE/WHITE_shape.npy": "d52ebad7d658a5d76402fe3ea8428df01d04111df279a5417fa86c72b9623fef",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/ComCat_25.json": "86d41f722637c154487f73d5cf2aa8859b689ecab3f82b67110fad8042e8df23",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SCEDC_20.json": "dd9ea4d4cb57f68302cd1ecded90211f39a3ee5df48e0ed2ee0c20ce4fc0d51b",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SCEDC_25.json": "3d5dfc7c9b6aacb94752296956a73bb13723e38c4b0375ee162238b07157a0c8",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SCEDC_30.json": "80f24a551bd1ce78fdff7441f8492b71fa09ab2ce1c413e2d67aa37167b15dde",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SaltonSea_10.json": "92c0406d793686cd9cb7ac37009cca02cc1e78960eaeb3e7dda95c995757376a",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SanJac_10.json": "1a5108b210ac486c521d1453fd7e1a7ef147d3679ba8c8974c4404f46e24dc69",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/WHITE_06.json": "c16f0fb5916c6bca2066aa33d83987d1d2a6ac262cbcb3761e9700ee49d48480",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_ComCat_25/augmented_catalog.csv": "80c8c5972fa75d2ed3be3e46a194e6f675e1a00e2ca8f72b77489db455eabd16",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_ComCat_25/ll_scores.json": "aeb1d55e03d4e55e6ee64cbbcd8b9343e9e28c8bf47f8ae1a276c5d3cce325d7",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_ComCat_25/parameters_0.json": "90c19386be2d11aa590a6380dc7ef327a367afa2c4d3869e63f957d34456df65",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_20/ll_scores.json": "0b3848fe9b1c4dba3e50067d39acf5ae21c60a9e2d1a774c183292e631396125",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_20/parameters_0.json": "a5c6724499b4e335408d53a7088e8f5bd7c93371679290d0f426454c0e48e1c1",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_25/ll_scores.json": "956b275a14abce2879f4da9f8189ee3ed0b002ca33f22aa6a698cb1eb1888595",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_25/parameters_0.json": "0cad569337ef46fb7a5f3005cbe1a82874955dd5e39d849d243c02eb84251acb",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_30/ll_scores.json": "0d1dce5bdab230e37a48375e4a4e9f247ff7f2ee27539dea1773e96af1b8b77c",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_30/parameters_0.json": "5b34c0d9db80682e6852aae2646d824c1554c650facd7c4a7cdc2ffbf647fdd9",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SaltonSea_10/ll_scores.json": "628d4c2e316ebb4456cc687fd7a1c589218ae2a22a264b8c839aaffb7a26ef8b",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SaltonSea_10/parameters_0.json": "48177b379ede834c6755048d0ca5e73879274681b95e9aed5e1a5199a18678d6",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SanJac_10/ll_scores.json": "be808794ab7c2b064e6953e3d0ef6ff9bb41e59f284cbcebacbdc3452b070ebe",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SanJac_10/parameters_0.json": "c02fb77f62e471eebc5c818d46f915657bdcb719b835a5ac5ffbdb6ef032ffe6",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_WHITE_06/ll_scores.json": "95be70f54ce00366e5d521f8b8c2e8f34f87e9d006243eb28bbbbbe875e71039",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_WHITE_06/parameters_0.json": "48f9a203f2f4ae9297056b4434cf5512e88fb355d510d6de65fdf8d5f6a8f7f4",
+      ".cache/forecast_v4/npp_bench/repo/Experiments/out_metrics.csv": "f53a72b106017be272fe14d89d9c26c3f14cbee8630865ed9317b3e91befb1dd"
+    }
+  },
+  "outputs": {
+    "blocks.csv": "d096ebffda0f18dde6fc5c2ee12accf77c45290a01662bed773c54edfcbb5fde",
+    "diagnostics.csv": "fe3dc51e234c449ca54ecdda4e61e158bf5d7e8f2e8f62ea1308120987cadca2",
+    "effects.csv": "7a13076175a67c88cb7ed9f7023f9ade61a31c96725cfb2857c1811da5c9f485",
+    "state.csv": "3a432de41ff82f60efe4d524d83940a2480173d013282ad2402d665664242388",
+    "summary.csv": "3eeaab6f64b4f19bf2e5d5e9f653e91fffc9c6dfc5507d1542d4063ca028a935"
+  },
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "shapely": "2.2.0"
+  },
+  "python": "3.13.5",
+  "sources": {
+    "forecast_v510/PROTOCOL.md": "d19653349d56d5a2eb14fa26216f13a6b20a07d58ab03bb76bcee18adaa90be8",
+    "forecast_v510/exposure.py": "7b4c80da13168ea570ede87073a820e65f3124a67374a07d95a7e9b478ffb8e4",
+    "forecast_v510/run.py": "fa465714a13771e20ba0794d9ecd8e53fbeb141c055e956fdd196cc6bf1d8b9e",
+    "forecast_v54/archive.py": "3c0deb89b9316dddecfb26817c1f7b8d81229b155a202b3e444a5e925817cebc",
+    "forecast_v54/background.csv": "5beb8083d890487f3c9fd5929f7b707660b60b71888ca246b1f81ec2cfedb5b1",
+    "forecast_v54/releases.csv": "7a94ded1fc73aad8c9836f7ea144fd8926c51b7a6c2f19ae9ef157a889a3ca85",
+    "forecast_v55/PROTOCOL.md": "5214dd0286552a2106f06c49e428be5280798e0a4843f1709a5198e7987d4228",
+    "forecast_v55/ensemble.py": "9f09c84dd4b0bad12035bbb6430b9f82e4dfbd32bbafaa56d3e2595888d76961",
+    "forecast_v55/panel.py": "c8b43d7684577cc6126d78ce5951d71692f6ad00434188529d2850ab19e57ea3",
+    "forecast_v55/score.py": "7adf458c07a3f1e1fdf88d00ebca0d6857704b57805ba5209b41a5519358f294",
+    "forecast_v57/crossing.py": "d3680ff71bc97dcb725f3590ee326b98bdaf7154b17883d617bdcab23447684d",
+    "forecast_v58/FEEDBACK.md": "94f9d7350aef7d5bebdfdc4ea70c2ea02d80ad597810a0875b9fafeb6d513dd0",
+    "forecast_v58/PROTOCOL.md": "97fcb95c0249633e24f22eac42bdefd9cdd908eca07356a906254a2d2fb8f121",
+    "forecast_v58/feedback.py": "08fb9e667568357851dc076a67aa90ad55586b0f9eaca1061515d249f0822864",
+    "forecast_v58/run.py": "2288fca4f3ba3a5c1680977e959f228e18f963dccdea75ba6b8261da3dcc6a87",
+    "forecast_v59/PROTOCOL.md": "91fc69ab1c974d344dc9c0a9f1c1a14f36e136f711f74f99f79f932698244b3a",
+    "forecast_v59/extension.py": "62166701a948b72e32e713cfcea6e6bfa60dd0432762ad03cb46eb52a9d9fa5d",
+    "forecast_v59/run.py": "0925947c6da3bfe084ff4dca25a87243a111f0ba059f7a97a55a75ad0345523c",
+    "results/v5.4/benchmark/manifest.json": "e0a77155e6e1368cd60ce2779625f6fae07036c45fa06200eb9ef0e7d57be87c",
+    "results/v5.8/benchmark/manifest.json": "7870386cf21cce2f8065816da66b7db2051dae57f6caa87156364517ffa051c1"
+  },
+  "tasks": {
+    "SCEDC_20": {
+      "alpha": {
+        "context": 0.0770412651716086,
+        "geometry": 0.07446692342368284,
+        "joint": 0.07351703105022088,
+        "recovery": 0.0764196048333614,
+        "spatial": 0.0736897743759243,
+        "v3": 0.06740039527203037,
+        "visibility": 0.07503640017607317
+      },
+      "calibration_draws": {
+        "repeat": 21761,
+        "v510": 21761
+      },
+      "controls": 54432,
+      "end": 16436.0,
+      "replay_max_abs_block_nats": 5.448086426440568e-12,
+      "start": 14244.0,
+      "train_end": "2014-01-01 00:00:00"
+    },
+    "SCEDC_25": {
+      "alpha": {
+        "context": 0.13948446054126024,
+        "geometry": 0.13466766073443726,
+        "joint": 0.13554275220684223,
+        "recovery": 0.1362724657033643,
+        "spatial": 0.1332342366567586,
+        "v3": 0.11088709917782916,
+        "visibility": 0.13391255295065296
+      },
+      "calibration_draws": {
+        "repeat": 8553,
+        "v510": 8553
+      },
+      "controls": 21401,
+      "end": 16436.0,
+      "replay_max_abs_block_nats": 8.215650382226158e-13,
+      "start": 14244.0,
+      "train_end": "2014-01-01 00:00:00"
+    },
+    "SCEDC_30": {
+      "alpha": {
+        "context": 0.10095326658959933,
+        "geometry": 0.09540726044448006,
+        "joint": 0.09818605782154925,
+        "recovery": 0.09634630701605705,
+        "spatial": 0.09707558074567411,
+        "v3": 0.08324262783001064,
+        "visibility": 0.09521130532648933
+      },
+      "calibration_draws": {
+        "repeat": 2816,
+        "v510": 2816
+      },
+      "controls": 7053,
+      "end": 16436.0,
+      "replay_max_abs_block_nats": 1.9317880628477724e-13,
+      "start": 14244.0,
+      "train_end": "2014-01-01 00:00:00"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "provider": "italy",
+  "mirror": "https://raw.githubusercontent.com/researchdocs-math/seismic-memory/6a9b34e70881d7a5daaa1002f5c19915b2a120fe/",
+  "source_manifest_sha256": "fa5ee3c1340ab243c38cae115e6eb2fd470bdd54309a91128d8abe1a82f12156",
+  "bounds_south_north_west_east": [
+    36,
+    47,
+    6,
+    19
+  ],
+  "stats": {
+    "source_rows": 7680,
+    "excluded_author_contains_CSEM": 48,
+    "excluded_non_earthquake": 1
+  },
+  "annual_records": {
+    "2000": 366,
+    "2001": 248,
+    "2002": 480,
+    "2003": 498,
+    "2004": 247,
+    "2005": 152,
+    "2006": 180,
+    "2007": 124,
+    "2008": 180,
+    "2009": 454,
+    "2010": 149,
+    "2011": 230,
+    "2012": 472,
+    "2013": 279,
+    "2014": 213,
+    "2015": 193,
+    "2016": 1090,
+    "2017": 379,
+    "2018": 226,
+    "2019": 178,
+    "2020": 207,
+    "2021": 242,
+    "2022": 242,
+    "2023": 201,
+    "2024": 215,
+    "2025": 186
+  },
+  "magnitude_types": {
+    "Md": 1885,
+    "ML": 4894,
+    "M": 2,
+    "Mw": 829,
+    "mb": 19,
+    "Mwp": 2
+  },
+  "exact_times_for_submillisecond_rows": {
+    "40059611": "2024-08-13T06:43:04.000940+00:00"
+  },
+  "files": {
+    "train.parquet": {
+      "rows": 5555,
+      "sha256": "ce9c1a29fffd1443190c15ae164187838804962e57cdb88e4a039550105d61e2",
+      "first_t": 946698454710,
+      "last_t": 1483005899830
+    },
+    "test.parquet": {
+      "rows": 2076,
+      "sha256": "6177f36c84ba870742c69134c8f83dbef26a1dffacfaf0305b56f3eaf58043e6",
+      "first_t": 1483328173530,
+      "last_t": 1767125005370
+    }
+  }
+}

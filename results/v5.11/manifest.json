@@ -1,0 +1,11 @@
+{
+  "outputs": {
+    "ablation.csv": "af39cec4304cc19664f2bab8522884e840866db90873ac7d1be0155533eb21f0",
+    "summary.csv": "38e74bb896698b259d114a9f434fc757f2f7cbf86db69daf85cce14525982707"
+  },
+  "sources": {
+    "forecast_v511/PROTOCOL.md": "2bb6fa582845a407d6ce935802b32b970140a3be12fde1da6cff55e3793c4aa3",
+    "forecast_v511/run.py": "0c34a569658a31f441cda6a81e8d71e9320fe73592a3b1ef975d71e4511de24f",
+    "results/challenge_issue/manifest.json": "25eaec47b6603f01ba7571a9e99ddcbc4178ffff32dd06deae274a43988d7c09"
+  }
+}

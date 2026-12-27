@@ -1,0 +1,11 @@
+{
+  "weights": {
+    "parent": 0.5,
+    "s02": 0.5
+  },
+  "hashes": {
+    "results/switch/dev/metrics.csv": "2886a8b49508623ad9a2226e647e4f28e33861d9360eee5986f3217cd47fc49e",
+    "results/switch/dev/plan.json": "dc03e9d624ec1be5189a061401763b101e9cd0bef1f9184686663eb7eb922067",
+    "results/switch/dev/rounds.csv": "35305f67025cb91f8371fc1dd8e8541e5c0cc105fe3b52277ac27f433d2ec051"
+  }
+}

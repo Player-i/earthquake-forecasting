@@ -1,0 +1,13 @@
+{
+  "weights": {
+    "parent": 0.1875,
+    "c01": 0.0625,
+    "c03": 0.25,
+    "c04": 0.5
+  },
+  "hashes": {
+    "results/ranking/dev/metrics.csv": "36fe1632a4efdfb4a447e02cb5dee054d0566b047265cb50eff6de096165c5c1",
+    "results/ranking/dev/plan.json": "ee12391c12abc292e377c49aeec873c31b74355e33b440dbf5842e4e1b369720",
+    "results/ranking/dev/rounds.csv": "9cc1677ab709569567a465fd9813df83bd30b7da388ebb6865a8b42b7ee73e42"
+  }
+}

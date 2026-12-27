@@ -1,0 +1,23 @@
+{
+  "hashes": {
+    "results/crossfield/plan.json": "d4656a2e718f1c361f5d62847ef5124dd033ac67362f53f8c6dba56713efe375",
+    "results/crossfield/rounds.csv": "9482598fbfd467bcb0a272e86beb0bdbd26dc0ca43a6e948a085196d5751fef1"
+  },
+  "fit_n": 2054,
+  "forward_n": 1626,
+  "weights": {
+    "p": 0.25,
+    "r01": 0.25,
+    "r02": 0.0,
+    "r03": 0.5,
+    "r04": 0.0,
+    "r05": 0.0,
+    "r06": 0.0,
+    "r07": 0.0,
+    "r08": 0.0,
+    "r09": 0.0,
+    "r10": 0.0,
+    "r11": 0.0,
+    "r12": 0.0
+  }
+}

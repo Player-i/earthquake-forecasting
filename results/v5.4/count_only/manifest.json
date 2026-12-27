@@ -1,0 +1,23 @@
+{
+  "calibration_sha256": "ee4097a85575cca562c576c07f57fea2d13385d487f771eb7bfc1776d2b73ac7",
+  "outputs": {
+    "daily.csv": "513cae74776e057dfc21a1181c097b44c7afac6f77026ed8d3ff38b198d39408",
+    "summary.csv": "ffef5f599bd0d35924d237f887583d525c51bac882d025466da890165332434a"
+  },
+  "sources": {
+    "COUNT_ONLY.md": "4ecf1c83561ec390c439038a179289148842b207c320a1d00904da158252c417",
+    "archive.py": "3c0deb89b9316dddecfb26817c1f7b8d81229b155a202b3e444a5e925817cebc",
+    "background.csv": "5beb8083d890487f3c9fd5929f7b707660b60b71888ca246b1f81ec2cfedb5b1",
+    "complement.csv": "eba6a6e5f0e119f19c8b149d253bec03e0f8ffb1852fa3575334d37767c42911",
+    "confirmation.csv": "a836e2ed28805b7556e3d14843691aa9a5828d284033d7e0dff925b5ced0fe81",
+    "confirmation.py": "5b6de26b0347569286227572f46da99e22a8ddf74b6bd30dece723fa7e2b53df",
+    "count_only.py": "3784797c8a777f36a80c5e8a0a82e6bce92e866a10e08b12c2db74c3fc586b14",
+    "delay.py": "f00ad27a2e52f1b341a215c7081b5b98920bc44eda989a9ff79f633f1b582b5e",
+    "kernel.py": "d9816c78389ea10e59c583258c7bd46315218ee0ce26eae8318b7d7a2f210f35",
+    "metrics.py": "b7bd4f6393ea920497adfc1ba167c76a0d2dbf36e8921e54a0003a988e18ec23",
+    "releases.csv": "7a94ded1fc73aad8c9836f7ea144fd8926c51b7a6c2f19ae9ef157a889a3ca85",
+    "replay.py": "369e70fe74c339a3908af9e407e73757752ec3d05cbe65db1484d5557564ead4",
+    "response.py": "b83cdc53b8b2f1afff50e78300f258d0f0aa2a79c895f2ad5a4488393229d140"
+  },
+  "weeks": 66
+}

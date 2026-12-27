@@ -39,7 +39,8 @@ _lib.trig_pass.argtypes = [ci, _i64, _i32, _dp, _dp, _dp, ci, cd, cd, cd, cd, cd
 _lib.kde_var_at.argtypes = [ci, _dp, _dp, ci, _i64, _dp, _dp, _dp, _dp, _dp, cd, cd, _dp]
 _lib.fin_gauss_var.argtypes = [ci, _dp, _dp, _dp, ci, ci, ctypes.c_uint64, cd, ci, _dp, _dp, _dp]
 # etasfast's fused pass 2 of the expectation step (w <- P_ij, lhat, sums, maximization-step moments), own handle
-_ef = ctypes.CDLL(REPO_ROOT + "/etasfast/etasfast/libetasfast.so")
+from etasfast import core as _core  # Build the library on a clean checkout.
+_ef = ctypes.CDLL(_core.lib._name)
 _ef.hot_estep2m.argtypes = [ci, vp, vp, vp, vp, vp, vp, vp, vp, vp, cd, cd, cd, vp, vp]
 _ef.hot_estep2m.restype = None
 C_ = lambda x, t=np.float64: np.ascontiguousarray(x, dtype=t)

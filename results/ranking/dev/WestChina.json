@@ -1,0 +1,25 @@
+{
+  "proxies": {
+    "Turkey": 0.38401758337316716,
+    "Japan": 0.3176542678902961,
+    "Greece": 0.29832814873653674
+  },
+  "params": {
+    "b": 0.8407941169646959,
+    "events": 242,
+    "sampled_events": 242,
+    "pairs_total": 6021,
+    "pairs_used": 6021,
+    "sequences_sampled": 0,
+    "mu": 0.0026782010482447756,
+    "n": 0.99,
+    "alpha": 0.34854741491989216,
+    "c": 0.010105220672258889,
+    "p": 1.0965593100815063,
+    "converged": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "iterations": 34,
+    "conditional_time_nll": 304.2415839347508
+  },
+  "n": 255
+}

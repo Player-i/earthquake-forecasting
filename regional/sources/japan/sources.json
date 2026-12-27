@@ -1,0 +1,1730 @@
+{
+  "2000-01": {
+    "file": "events/2000/2000-01.csv",
+    "bytes": 304574,
+    "rows": 5361,
+    "sha256": "4aa493ac8a62bd8afc1cd575cee724a3c58694dff05937f119b8b6c3eb3c91f1"
+  },
+  "2000-02": {
+    "file": "events/2000/2000-02.csv",
+    "bytes": 285402,
+    "rows": 5033,
+    "sha256": "4b31babab7bfa29de9ed1067666d8a53e83ab4f69e298de2b8b2fc5d5ac347eb"
+  },
+  "2000-03": {
+    "file": "events/2000/2000-03.csv",
+    "bytes": 403393,
+    "rows": 7116,
+    "sha256": "08e1d666bf43db531f8d1689c0205e06e99660c8d6534dbe655ed1b5b2452076"
+  },
+  "2000-04": {
+    "file": "events/2000/2000-04.csv",
+    "bytes": 346124,
+    "rows": 6100,
+    "sha256": "ac0ef47957db712ecc564d243081a5bcf29a0ba85890fdc5b231a73caa57d752"
+  },
+  "2000-05": {
+    "file": "events/2000/2000-05.csv",
+    "bytes": 359739,
+    "rows": 6333,
+    "sha256": "b8c0afd5634652532cc86f4a32b77f73878eb0d1635a4c6ea7af749265612266"
+  },
+  "2000-06": {
+    "file": "events/2000/2000-06.csv",
+    "bytes": 652598,
+    "rows": 11483,
+    "sha256": "8d1536911d0601fd4a539ad6b976f41afbbad833f88a68644e52d259c884d41d"
+  },
+  "2000-07": {
+    "file": "events/2000/2000-07.csv",
+    "bytes": 835149,
+    "rows": 14550,
+    "sha256": "a649d75cc831de82c6ba75486571d9388cc2e8b7d9c2eeb848e70e07a3066cde"
+  },
+  "2000-08": {
+    "file": "events/2000/2000-08.csv",
+    "bytes": 584486,
+    "rows": 10221,
+    "sha256": "ed96fef85f1ac8de11b89a16ab40886715ebb74e116c10fe8ba9cdeb44c50c41"
+  },
+  "2000-09": {
+    "file": "events/2000/2000-09.csv",
+    "bytes": 375200,
+    "rows": 6597,
+    "sha256": "f5b80769ed8142862779ea463a810cf335fe206e73fccad988d0cd696d89e683"
+  },
+  "2000-10": {
+    "file": "events/2000/2000-10.csv",
+    "bytes": 857619,
+    "rows": 15105,
+    "sha256": "c7b51ebe70ba6a44e3e4810c0fd46b0159d58e10770c4b892694dbdb7fc0d3cf"
+  },
+  "2000-11": {
+    "file": "events/2000/2000-11.csv",
+    "bytes": 621509,
+    "rows": 10962,
+    "sha256": "b0946bd9402ff89f370e5eb7a3e7ba89e5b85ab6cfa1e9c8707e8b7dba5819cc"
+  },
+  "2000-12": {
+    "file": "events/2000/2000-12.csv",
+    "bytes": 582715,
+    "rows": 10267,
+    "sha256": "7f1a5074b918684bd5ce7b37ec7e608e1f2c2e8702007e97c0e7e8156a8d7be2"
+  },
+  "2001-01": {
+    "file": "events/2001/2001-01.csv",
+    "bytes": 618058,
+    "rows": 10895,
+    "sha256": "ba5771c8599986ee41bd78860864e358a472cf4bd2d8b822c9fd234c8767a077"
+  },
+  "2001-02": {
+    "file": "events/2001/2001-02.csv",
+    "bytes": 546199,
+    "rows": 9635,
+    "sha256": "09e4f951a6f9c7957be229f218d5f53552d0d8e91b67d463d1942c7a511dc3b8"
+  },
+  "2001-03": {
+    "file": "events/2001/2001-03.csv",
+    "bytes": 484071,
+    "rows": 8520,
+    "sha256": "7e94ea68e3a64e151b9ebf4839cf6174d8b3853d7ba28c354f93473b46cc7da3"
+  },
+  "2001-04": {
+    "file": "events/2001/2001-04.csv",
+    "bytes": 490847,
+    "rows": 8631,
+    "sha256": "9fad20696f100215014d27df35cdf7e1c155d61d573faa0ab970bfc4431548be"
+  },
+  "2001-05": {
+    "file": "events/2001/2001-05.csv",
+    "bytes": 562326,
+    "rows": 9897,
+    "sha256": "f5f371044fd25c28bac8a28f17a801b55ae38ac20a42d23770ce4c2c078c2ed8"
+  },
+  "2001-06": {
+    "file": "events/2001/2001-06.csv",
+    "bytes": 586271,
+    "rows": 10336,
+    "sha256": "dd90f39d529f025c10f2c6eca8c486699752f3ee4080693c2ed1156923c572b0"
+  },
+  "2001-07": {
+    "file": "events/2001/2001-07.csv",
+    "bytes": 573555,
+    "rows": 10109,
+    "sha256": "97c046e36c06f2205ab40212aa6a37e4b4bc481415430903fb3888d8c2e1e36e"
+  },
+  "2001-08": {
+    "file": "events/2001/2001-08.csv",
+    "bytes": 633750,
+    "rows": 11155,
+    "sha256": "ab3abb08df482c65d29516a8b87ac74bc062e889a74d955fe7133772693e8024"
+  },
+  "2001-09": {
+    "file": "events/2001/2001-09.csv",
+    "bytes": 535882,
+    "rows": 9425,
+    "sha256": "a2291cca36c0740dd7ca033e77409a836a5f049f9347471492d62e3a3375475d"
+  },
+  "2001-10": {
+    "file": "events/2001/2001-10.csv",
+    "bytes": 591666,
+    "rows": 10415,
+    "sha256": "8a9ed23aae2fc8f3c6dfde98c1895834423acc24af08472729fe6de04d256458"
+  },
+  "2001-11": {
+    "file": "events/2001/2001-11.csv",
+    "bytes": 539905,
+    "rows": 9509,
+    "sha256": "bae2b4383cf875016695b2b4fc2a84e11dbe5cbd74087eb4a31d75a6d449f7f5"
+  },
+  "2001-12": {
+    "file": "events/2001/2001-12.csv",
+    "bytes": 646860,
+    "rows": 11446,
+    "sha256": "006910cea1d413912aecfd02c443dfc68fb2afda1f2aad5fbe5414fc0746d866"
+  },
+  "2002-01": {
+    "file": "events/2002/2002-01.csv",
+    "bytes": 669944,
+    "rows": 11814,
+    "sha256": "f82bf2b43908a015dea9c35276d340b02b5dc35f0a379ff590afea0eb9b1c7ed"
+  },
+  "2002-02": {
+    "file": "events/2002/2002-02.csv",
+    "bytes": 539724,
+    "rows": 9513,
+    "sha256": "46e67f4b1477ca6dc802ca127d85695f59d8b416371edbbd3be983cdd179e0c5"
+  },
+  "2002-03": {
+    "file": "events/2002/2002-03.csv",
+    "bytes": 585131,
+    "rows": 10310,
+    "sha256": "8f7fa70a7ca8a34a6ea580718de574b547dbff6f3a255c568c52d7d181290aa9"
+  },
+  "2002-04": {
+    "file": "events/2002/2002-04.csv",
+    "bytes": 551210,
+    "rows": 9712,
+    "sha256": "d315fa58d9f9523982b92774877541137045d7fbb6057ce46736f60673163642"
+  },
+  "2002-05": {
+    "file": "events/2002/2002-05.csv",
+    "bytes": 654825,
+    "rows": 11545,
+    "sha256": "e9267627a767808a5dd70faa4f5e2b323813b5c8a917d94e44ba5b87099b8072"
+  },
+  "2002-06": {
+    "file": "events/2002/2002-06.csv",
+    "bytes": 623095,
+    "rows": 10978,
+    "sha256": "842def6f170b5908d1febd7ccb7b94aa7b9ca984e4da4b7adbb1642b1f4457d9"
+  },
+  "2002-07": {
+    "file": "events/2002/2002-07.csv",
+    "bytes": 559479,
+    "rows": 9862,
+    "sha256": "cfb6297a29901b36e40f585fbada85d03f93ed8e0f16b0fa55676144004e48ea"
+  },
+  "2002-08": {
+    "file": "events/2002/2002-08.csv",
+    "bytes": 605613,
+    "rows": 10657,
+    "sha256": "f67930fcaa6f38b7a1804fa3e191ad6f43a95eefc8884b44981cb43efd44a0fb"
+  },
+  "2002-09": {
+    "file": "events/2002/2002-09.csv",
+    "bytes": 697445,
+    "rows": 12281,
+    "sha256": "bef3a071fcaedc59feaf5ea4721a51d67bfd84532edd8022ddc35f172409d7a6"
+  },
+  "2002-10": {
+    "file": "events/2002/2002-10.csv",
+    "bytes": 633517,
+    "rows": 11182,
+    "sha256": "1bcaa4de972d11e87b73229fac3d5aad162a7b19689e01639f0b92f4a2fc0a06"
+  },
+  "2002-11": {
+    "file": "events/2002/2002-11.csv",
+    "bytes": 544237,
+    "rows": 9588,
+    "sha256": "e4e3cd75b0e797f3d68a8aafa23d459b9972f8122b052934d67b789e5a1fa12e"
+  },
+  "2002-12": {
+    "file": "events/2002/2002-12.csv",
+    "bytes": 567740,
+    "rows": 10002,
+    "sha256": "a2e1f700d106f179d35aba443a75885a755f1c2b8207f2b42f53e304c580d56c"
+  },
+  "2003-01": {
+    "file": "events/2003/2003-01.csv",
+    "bytes": 547504,
+    "rows": 9644,
+    "sha256": "2dff6b860fb235fce72c0f0eb57994b2a4394fad16b0eb0919a95bab173056af"
+  },
+  "2003-02": {
+    "file": "events/2003/2003-02.csv",
+    "bytes": 557932,
+    "rows": 9837,
+    "sha256": "bfde349943c8c5cf5ba78ea23f79ef6bd3ba35c111df6f3cb4f921f351ab08ac"
+  },
+  "2003-03": {
+    "file": "events/2003/2003-03.csv",
+    "bytes": 515505,
+    "rows": 9082,
+    "sha256": "e581f524062bff044a1987d2db3139a576fd390efbd3cd07028a6aa2e92f1094"
+  },
+  "2003-04": {
+    "file": "events/2003/2003-04.csv",
+    "bytes": 539529,
+    "rows": 9519,
+    "sha256": "1d785822ab2e882db24a46a08b82cc7993358823ccd5c080a6c539adeb4bc869"
+  },
+  "2003-05": {
+    "file": "events/2003/2003-05.csv",
+    "bytes": 866917,
+    "rows": 15210,
+    "sha256": "664295cc635955ad170a7a57731b2be814c2556d4d4e9d6b78e10c818af37e3b"
+  },
+  "2003-06": {
+    "file": "events/2003/2003-06.csv",
+    "bytes": 854131,
+    "rows": 14995,
+    "sha256": "beddf62e9e03b2f20a7855fe8ce890ef43af40ee67926e3be69e78a17c5729a7"
+  },
+  "2003-07": {
+    "file": "events/2003/2003-07.csv",
+    "bytes": 808561,
+    "rows": 14192,
+    "sha256": "e5afe8449342f570e063694e729d06c16fab5ae9722350c7ab68842469551dc9"
+  },
+  "2003-08": {
+    "file": "events/2003/2003-08.csv",
+    "bytes": 737958,
+    "rows": 12968,
+    "sha256": "c69257e38a1ca8f8e2c7d7ce6bec925d2728ca8e07f75edbde74332cc2a037ad"
+  },
+  "2003-09": {
+    "file": "events/2003/2003-09.csv",
+    "bytes": 682114,
+    "rows": 11987,
+    "sha256": "511ada256cad81ef6be08a92a1fbdc9067c67d5a17776152645ca53838239b88"
+  },
+  "2003-10": {
+    "file": "events/2003/2003-10.csv",
+    "bytes": 745839,
+    "rows": 13120,
+    "sha256": "98b2373b7410a10efb0caa9d2288bb777c65034fa1c4f4c7e9741fc664d08f0f"
+  },
+  "2003-11": {
+    "file": "events/2003/2003-11.csv",
+    "bytes": 662489,
+    "rows": 11681,
+    "sha256": "42580d758b3c39ea66ac8f6296ae32e150071d518b6e987d5e9561cbccff3d02"
+  },
+  "2003-12": {
+    "file": "events/2003/2003-12.csv",
+    "bytes": 685755,
+    "rows": 12105,
+    "sha256": "1f991c9f12c951d182c8228e756471157d782785aede36ca012e125ba9be91cb"
+  },
+  "2004-01": {
+    "file": "events/2004/2004-01.csv",
+    "bytes": 621366,
+    "rows": 10950,
+    "sha256": "dc8cb05d9620d163e7767b62f009a33d7ee83f2259ae6c33ee712c0d89e758df"
+  },
+  "2004-02": {
+    "file": "events/2004/2004-02.csv",
+    "bytes": 530818,
+    "rows": 9355,
+    "sha256": "ff639cd05868501c2e5db87c1b6933374b5c8d05a26358bf83fc36c862de5c80"
+  },
+  "2004-03": {
+    "file": "events/2004/2004-03.csv",
+    "bytes": 569764,
+    "rows": 10042,
+    "sha256": "60a504eb149fde70aa995b9a70d0e1634a1e3d0d1358398622b502f76aacbcca"
+  },
+  "2004-04": {
+    "file": "events/2004/2004-04.csv",
+    "bytes": 674205,
+    "rows": 11933,
+    "sha256": "ca192292e073af8c1f7c77f7a0d764164860846f0b703dffcd12137080e7cfc2"
+  },
+  "2004-05": {
+    "file": "events/2004/2004-05.csv",
+    "bytes": 618745,
+    "rows": 10938,
+    "sha256": "b79e54e21c1b1fc771adf49eff9456710d031a147a12e62be1b288b12d120b2e"
+  },
+  "2004-06": {
+    "file": "events/2004/2004-06.csv",
+    "bytes": 620530,
+    "rows": 10925,
+    "sha256": "dc36e7bbbc05a17f255ab4e33a940f7feab60d0a2534f6ae8a59978886e35a19"
+  },
+  "2004-07": {
+    "file": "events/2004/2004-07.csv",
+    "bytes": 617674,
+    "rows": 10882,
+    "sha256": "07b7957c4b403073ae2da5f6f505cae9744618ee391f2388e9417403cf8662d7"
+  },
+  "2004-08": {
+    "file": "events/2004/2004-08.csv",
+    "bytes": 574041,
+    "rows": 10111,
+    "sha256": "c5956c31649a6042acb29e8d76eae83f323111ad0eda32c431236b09b4436285"
+  },
+  "2004-09": {
+    "file": "events/2004/2004-09.csv",
+    "bytes": 651773,
+    "rows": 11503,
+    "sha256": "0ebce56dbcf516023d38b6da635aea9c2f0ab86960950c46a5a00c09795ed348"
+  },
+  "2004-10": {
+    "file": "events/2004/2004-10.csv",
+    "bytes": 665425,
+    "rows": 11705,
+    "sha256": "b808b924824c47c5f88414bc48f7d28aa10dbe5c12a12cbe86e19268535c0167"
+  },
+  "2004-11": {
+    "file": "events/2004/2004-11.csv",
+    "bytes": 729653,
+    "rows": 12850,
+    "sha256": "2d18939b41bb8f13a889aa22e1511e644269190e92c2777c2e19e750137cd5f4"
+  },
+  "2004-12": {
+    "file": "events/2004/2004-12.csv",
+    "bytes": 828035,
+    "rows": 14617,
+    "sha256": "10472eed40aff049fd3216eeedcdb24bf42309a0979888201c01973324901248"
+  },
+  "2005-01": {
+    "file": "events/2005/2005-01.csv",
+    "bytes": 596937,
+    "rows": 10514,
+    "sha256": "e95bd7993ead5cc05d093218b729bb3f4bd6a87cd3b0b69df2d5be9b5ad785bd"
+  },
+  "2005-02": {
+    "file": "events/2005/2005-02.csv",
+    "bytes": 485653,
+    "rows": 8562,
+    "sha256": "513e2fed579bd31d5a8d2f2646d58f1eb147788b491c167570306a69aebe2869"
+  },
+  "2005-03": {
+    "file": "events/2005/2005-03.csv",
+    "bytes": 754409,
+    "rows": 13283,
+    "sha256": "8468cd104297be0ff6da57d9a0867a430f3f4db4748a9dabf7e45657f03bb304"
+  },
+  "2005-04": {
+    "file": "events/2005/2005-04.csv",
+    "bytes": 749345,
+    "rows": 13205,
+    "sha256": "8f0ba89eeb6595a5ed8174813f72cccd3dea4d3dd203e2066afd7f0e3d180c17"
+  },
+  "2005-05": {
+    "file": "events/2005/2005-05.csv",
+    "bytes": 637350,
+    "rows": 11200,
+    "sha256": "860d146e2ab4c013e9ed90e7961bac499ed880e1815be3d15fc7ba7d1d50a888"
+  },
+  "2005-06": {
+    "file": "events/2005/2005-06.csv",
+    "bytes": 682762,
+    "rows": 11993,
+    "sha256": "062757a09a991c39520c31c0cba512b8725a19c843d4e5a0d00f39019c1e726f"
+  },
+  "2005-07": {
+    "file": "events/2005/2005-07.csv",
+    "bytes": 650203,
+    "rows": 11444,
+    "sha256": "a452b763007b928a5a720d69bc161ea4d3a2276cf3f00a76f4ae43ee971080fc"
+  },
+  "2005-08": {
+    "file": "events/2005/2005-08.csv",
+    "bytes": 727474,
+    "rows": 12792,
+    "sha256": "490df8ae4919a50e44c0a3688d519133f2bc9f376c61da7a4b9e5f0c88324ac5"
+  },
+  "2005-09": {
+    "file": "events/2005/2005-09.csv",
+    "bytes": 556419,
+    "rows": 9789,
+    "sha256": "3b4d5fc77d7af463aea43747a05c7a84ba572ed046ed53d82290a30a6f4dcf29"
+  },
+  "2005-10": {
+    "file": "events/2005/2005-10.csv",
+    "bytes": 634198,
+    "rows": 11142,
+    "sha256": "4b8f7982ed78e748a21bd046817c71d657235545aaa734492309f70cd1372f63"
+  },
+  "2005-11": {
+    "file": "events/2005/2005-11.csv",
+    "bytes": 575133,
+    "rows": 10145,
+    "sha256": "955bbb03e4ad5ee12931cc0cc03b54f94ab6beb09d1d3a82ced6cd5a38a57c3d"
+  },
+  "2005-12": {
+    "file": "events/2005/2005-12.csv",
+    "bytes": 504448,
+    "rows": 8894,
+    "sha256": "eba6cc97194a6845ba2822179abf6c8e02e27960b0aa961fbcbcd8d1ce0eb809"
+  },
+  "2006-01": {
+    "file": "events/2006/2006-01.csv",
+    "bytes": 565858,
+    "rows": 9942,
+    "sha256": "0ac8c84231763f606f918058c6180f6871ef9b671f0a6b2fd344646a723b886d"
+  },
+  "2006-02": {
+    "file": "events/2006/2006-02.csv",
+    "bytes": 519808,
+    "rows": 9141,
+    "sha256": "9ba932146c4577b29ce2fe4261dc4d7bb4b0aad607a0b40e174e5b09539aaa5c"
+  },
+  "2006-03": {
+    "file": "events/2006/2006-03.csv",
+    "bytes": 522345,
+    "rows": 9183,
+    "sha256": "d9ae9443804e408dc7f86a7a2cfe4af6ec1b6a1f8c6cd037390effd0476ace5c"
+  },
+  "2006-04": {
+    "file": "events/2006/2006-04.csv",
+    "bytes": 643603,
+    "rows": 11328,
+    "sha256": "999d71f128b8256cba844543a443fdeaceb97bc478a540c131228d3b27844a59"
+  },
+  "2006-05": {
+    "file": "events/2006/2006-05.csv",
+    "bytes": 569661,
+    "rows": 10018,
+    "sha256": "e1fd8b653ee0d61d338acf20b84c56f60fb33976a53e1c4f480e099d8c714ef4"
+  },
+  "2006-06": {
+    "file": "events/2006/2006-06.csv",
+    "bytes": 571062,
+    "rows": 10044,
+    "sha256": "bb709006dd9d57c6716b7be927bf11fefb1dcdf5eea698b392576b4777f6657a"
+  },
+  "2006-07": {
+    "file": "events/2006/2006-07.csv",
+    "bytes": 512216,
+    "rows": 8996,
+    "sha256": "5299a48f5822f58648e246fd4a236d2c5374f642bae116b0b885efead59dc024"
+  },
+  "2006-08": {
+    "file": "events/2006/2006-08.csv",
+    "bytes": 592573,
+    "rows": 10411,
+    "sha256": "5278a67e13eaa49e3559c2c7e9b3a7e3ae08efe958a1fc7467ed4d05eb26d364"
+  },
+  "2006-09": {
+    "file": "events/2006/2006-09.csv",
+    "bytes": 486040,
+    "rows": 8548,
+    "sha256": "e24d674a39bc578b0aec11c2f69352205eb4cd173c058b5dc30b8d5881b9b0e7"
+  },
+  "2006-10": {
+    "file": "events/2006/2006-10.csv",
+    "bytes": 514622,
+    "rows": 9051,
+    "sha256": "8c32e14041b2f032f918e07ff180c7d0f7262db8f76d8bfc4d77263d3d61003e"
+  },
+  "2006-11": {
+    "file": "events/2006/2006-11.csv",
+    "bytes": 528049,
+    "rows": 9306,
+    "sha256": "1797bdb57c9c0573274b20444100756dc439f38de479efc1f171ea4d42add5f4"
+  },
+  "2006-12": {
+    "file": "events/2006/2006-12.csv",
+    "bytes": 507029,
+    "rows": 8921,
+    "sha256": "f2326e5f23ea4d2e5a8ec9cf7191b7c75acf91ece1c349bb9d395c0976e6abe0"
+  },
+  "2007-01": {
+    "file": "events/2007/2007-01.csv",
+    "bytes": 526148,
+    "rows": 9250,
+    "sha256": "19823a7aa56501935f2e311f58889fb1a6954749725e05b2e93ef570edeadc0b"
+  },
+  "2007-02": {
+    "file": "events/2007/2007-02.csv",
+    "bytes": 443190,
+    "rows": 7788,
+    "sha256": "f2fbaf2fabc30c69d9756a91247259f825b315121dca3c357be604f9b44aa964"
+  },
+  "2007-03": {
+    "file": "events/2007/2007-03.csv",
+    "bytes": 608859,
+    "rows": 10704,
+    "sha256": "24f27a05b151fb52499f60f550c8c598be80e6b5a34248fe4b854b2e3c2814dc"
+  },
+  "2007-04": {
+    "file": "events/2007/2007-04.csv",
+    "bytes": 763103,
+    "rows": 13447,
+    "sha256": "a013a4c14ea48271fed498abf7807468d70d8ad8467a49351d54f8273877e732"
+  },
+  "2007-05": {
+    "file": "events/2007/2007-05.csv",
+    "bytes": 640198,
+    "rows": 11273,
+    "sha256": "75f4adb290d6830d7ecdb3ce8f87083aa4d323b6483ccdb87105ec27cb155a7a"
+  },
+  "2007-06": {
+    "file": "events/2007/2007-06.csv",
+    "bytes": 706122,
+    "rows": 12429,
+    "sha256": "f597d3b9436624419b0d1c186f40d5b703b6c56430dda46dfb5a2e8e20ed947e"
+  },
+  "2007-07": {
+    "file": "events/2007/2007-07.csv",
+    "bytes": 713847,
+    "rows": 12523,
+    "sha256": "478635ddbc0c752e8899b8a88c9df8c56a403f8ecea3cff0d2f02536639d1945"
+  },
+  "2007-08": {
+    "file": "events/2007/2007-08.csv",
+    "bytes": 698369,
+    "rows": 12264,
+    "sha256": "6d241c430d858c257099455afd73f93692c1c1c7afa29de832b7ac67a598245e"
+  },
+  "2007-09": {
+    "file": "events/2007/2007-09.csv",
+    "bytes": 547772,
+    "rows": 9615,
+    "sha256": "f260f95feb3e62e31712f17fd6ae5118b48c444b2ea556f897ceb0f458410e1f"
+  },
+  "2007-10": {
+    "file": "events/2007/2007-10.csv",
+    "bytes": 566852,
+    "rows": 9950,
+    "sha256": "0a70646e639ca133c228deaceb4e6b2fb09ba626e1463c19861cde688403a411"
+  },
+  "2007-11": {
+    "file": "events/2007/2007-11.csv",
+    "bytes": 496570,
+    "rows": 8718,
+    "sha256": "1dac35553c921693bd953aecc0b659cf0510a2b836bcd631a8354a47443c6606"
+  },
+  "2007-12": {
+    "file": "events/2007/2007-12.csv",
+    "bytes": 518132,
+    "rows": 9091,
+    "sha256": "80fbdc5bdc4b969badb80ed8bae52d716fb7fa7564123d885cd0884d859f4d37"
+  },
+  "2008-01": {
+    "file": "events/2008/2008-01.csv",
+    "bytes": 534866,
+    "rows": 9389,
+    "sha256": "a2b6b5a86766b3353c4c6305ba62e12c2c63192329cb36e95664dcb516b62c48"
+  },
+  "2008-02": {
+    "file": "events/2008/2008-02.csv",
+    "bytes": 431710,
+    "rows": 7580,
+    "sha256": "cf517ec71da019db19ffd85577fc02364bafee5e135c48343d3e72d75fe8fd5d"
+  },
+  "2008-03": {
+    "file": "events/2008/2008-03.csv",
+    "bytes": 541588,
+    "rows": 9518,
+    "sha256": "0cbef1df37de5e468b9c9612f9356e8b7a8c9a751eb8718e6e13f00c8e5b418a"
+  },
+  "2008-04": {
+    "file": "events/2008/2008-04.csv",
+    "bytes": 503182,
+    "rows": 8843,
+    "sha256": "93439cf4c579a45e1766deb3da6483a7bc5ac75916781e0bfccada2e5c087fea"
+  },
+  "2008-05": {
+    "file": "events/2008/2008-05.csv",
+    "bytes": 624846,
+    "rows": 11008,
+    "sha256": "f10c70a80ad7b60b05cbc2de7f6300ea88a593214a296b238364c382f13f51af"
+  },
+  "2008-06": {
+    "file": "events/2008/2008-06.csv",
+    "bytes": 821668,
+    "rows": 14440,
+    "sha256": "9d3ac2df6964973778a3e18490ae6f6e9f490bc7ee23a42bd8631b4306c7b932"
+  },
+  "2008-07": {
+    "file": "events/2008/2008-07.csv",
+    "bytes": 757613,
+    "rows": 13314,
+    "sha256": "be24840c04631b10171691f5254bd1eb9967ee742eed73bedadeb40d2ba8a181"
+  },
+  "2008-08": {
+    "file": "events/2008/2008-08.csv",
+    "bytes": 662555,
+    "rows": 11646,
+    "sha256": "2c51dba228f2fef5ce6fd9d281ae021937c08e36ff4cdcd2e0043fd331125f32"
+  },
+  "2008-09": {
+    "file": "events/2008/2008-09.csv",
+    "bytes": 661306,
+    "rows": 11623,
+    "sha256": "9f5886c0f23a97377bf799d89e160ef9926daf0a00d1abd58dd4635e6b597913"
+  },
+  "2008-10": {
+    "file": "events/2008/2008-10.csv",
+    "bytes": 631470,
+    "rows": 11099,
+    "sha256": "5961bd0925a860bda70729a60c93f2af814285478b31b6091faf1983ba38c226"
+  },
+  "2008-11": {
+    "file": "events/2008/2008-11.csv",
+    "bytes": 588521,
+    "rows": 10340,
+    "sha256": "15aca6a9dff6cd01af5369f4beb4ce5ccfa0f3552825ff69841dda8257bc1120"
+  },
+  "2008-12": {
+    "file": "events/2008/2008-12.csv",
+    "bytes": 589731,
+    "rows": 10388,
+    "sha256": "eef83e0d1b5369336b8c4d182d6b75d2da9cc7370894fe822e5855edbcb4efaa"
+  },
+  "2009-01": {
+    "file": "events/2009/2009-01.csv",
+    "bytes": 566196,
+    "rows": 9955,
+    "sha256": "3923d95b8b2cc3a552a66fc112ab9125433be68f6056174fe6bad53d2ab6f7cf"
+  },
+  "2009-02": {
+    "file": "events/2009/2009-02.csv",
+    "bytes": 562431,
+    "rows": 9886,
+    "sha256": "8007a2523314957e3ff4d8b72239cf5023ade99c8fd38497a7488ec06af7f85c"
+  },
+  "2009-03": {
+    "file": "events/2009/2009-03.csv",
+    "bytes": 569557,
+    "rows": 10017,
+    "sha256": "be31d85fd707b66f383cd846a61b811841ef671283c2a31e865cce75d4e1599c"
+  },
+  "2009-04": {
+    "file": "events/2009/2009-04.csv",
+    "bytes": 605246,
+    "rows": 10652,
+    "sha256": "c4744a63908f0d128f914ca59cb60b8429d1ad847f77b2d684b809221be48509"
+  },
+  "2009-05": {
+    "file": "events/2009/2009-05.csv",
+    "bytes": 644564,
+    "rows": 11320,
+    "sha256": "6014ff725f75b3422f9e05e10ba4fa59280b39e65be0834d7b277437d3bb5dfe"
+  },
+  "2009-06": {
+    "file": "events/2009/2009-06.csv",
+    "bytes": 738415,
+    "rows": 12943,
+    "sha256": "81013d83641110baaf610302a02e6215cee77e1a9e7afa1e7e434b92741609e7"
+  },
+  "2009-07": {
+    "file": "events/2009/2009-07.csv",
+    "bytes": 648936,
+    "rows": 11391,
+    "sha256": "3033779c071aabca1216e20062b2d721820c7de5d7d51959959c95bbfa2a4f61"
+  },
+  "2009-08": {
+    "file": "events/2009/2009-08.csv",
+    "bytes": 849223,
+    "rows": 14924,
+    "sha256": "0886ed42cc4c1aa25e2604880e23ba19f5af8d05b1c58f57510917ee4121190c"
+  },
+  "2009-09": {
+    "file": "events/2009/2009-09.csv",
+    "bytes": 747660,
+    "rows": 13172,
+    "sha256": "0acb6164a2f6f9660e72d0921b920c92d5daf8c6527fb4a30bf78316fd1c307d"
+  },
+  "2009-10": {
+    "file": "events/2009/2009-10.csv",
+    "bytes": 675548,
+    "rows": 11872,
+    "sha256": "4ff27b2a463bba888f9d7265e54c131ab2fc43266a526b4f7b470cfc520904c7"
+  },
+  "2009-11": {
+    "file": "events/2009/2009-11.csv",
+    "bytes": 545597,
+    "rows": 9583,
+    "sha256": "eeab675624a2d61f0f8a24490eddfc2f2ecf50a9e37354eb9f2b8f822e1c4235"
+  },
+  "2009-12": {
+    "file": "events/2009/2009-12.csv",
+    "bytes": 886792,
+    "rows": 15629,
+    "sha256": "552d4c8bdcbf61b93d298e8e028aca05f62dab94034d23a2736e32f99779a3b9"
+  },
+  "2010-01": {
+    "file": "events/2010/2010-01.csv",
+    "bytes": 616744,
+    "rows": 10846,
+    "sha256": "8619acbfd6e95c9144c58cd05b13052601e3423d106fef9d8f41590c66113ffc"
+  },
+  "2010-02": {
+    "file": "events/2010/2010-02.csv",
+    "bytes": 560507,
+    "rows": 9867,
+    "sha256": "830e1821f3a4ff42a206688850a23d60b50790a5f64990c08d159e91f52e6190"
+  },
+  "2010-03": {
+    "file": "events/2010/2010-03.csv",
+    "bytes": 607337,
+    "rows": 10702,
+    "sha256": "2f465f6e0d392cd267b076c65a2fbdd2dc9783e3be2d89b1053d009d37197c2f"
+  },
+  "2010-04": {
+    "file": "events/2010/2010-04.csv",
+    "bytes": 549324,
+    "rows": 9655,
+    "sha256": "351fbe5a42a702c022a24e30164a4fd236e9a28728a7cefbbf63fcc200d2b631"
+  },
+  "2010-05": {
+    "file": "events/2010/2010-05.csv",
+    "bytes": 666187,
+    "rows": 11732,
+    "sha256": "ec4c77d64319f2c795ff6abf6dc2fe8c8d52b01778520423391aa555069f0b75"
+  },
+  "2010-06": {
+    "file": "events/2010/2010-06.csv",
+    "bytes": 646619,
+    "rows": 11379,
+    "sha256": "51d2cb248965d7dbbdbd75a14428a1b63cefe225492a0b9e9168f2b657885097"
+  },
+  "2010-07": {
+    "file": "events/2010/2010-07.csv",
+    "bytes": 684348,
+    "rows": 12015,
+    "sha256": "05c74086ed52050f7d77ad8fbaff999c800b3caf9d1453af100a7739727d1d1f"
+  },
+  "2010-08": {
+    "file": "events/2010/2010-08.csv",
+    "bytes": 735432,
+    "rows": 12922,
+    "sha256": "34ce2419c1f956caa5b79f5d3b866dbd14de3d2fa980c9904f3e16f80003158f"
+  },
+  "2010-09": {
+    "file": "events/2010/2010-09.csv",
+    "bytes": 693556,
+    "rows": 12208,
+    "sha256": "20e8114ab4965349733dec8d56052932df0bc1395807d574261c245c9765a598"
+  },
+  "2010-10": {
+    "file": "events/2010/2010-10.csv",
+    "bytes": 718184,
+    "rows": 12653,
+    "sha256": "11ad21f1e17842e8bdf975c616210cce8a9e641a72ada20c8d62d152f848280a"
+  },
+  "2010-11": {
+    "file": "events/2010/2010-11.csv",
+    "bytes": 602713,
+    "rows": 10592,
+    "sha256": "6e3b036cf4f02b70bc75203c3b1a7cd77de29566689cf0233fb1daf1607bb8b5"
+  },
+  "2010-12": {
+    "file": "events/2010/2010-12.csv",
+    "bytes": 558567,
+    "rows": 9850,
+    "sha256": "a934c1891d443a6e1eb9eb38ef0c8ad5ca078eb3f29c18a26af7075a25289d58"
+  },
+  "2011-01": {
+    "file": "events/2011/2011-01.csv",
+    "bytes": 570744,
+    "rows": 10053,
+    "sha256": "8243aec021e26c808086f01ec56667b3d1d3a285fe6b3ef1d122541df015cb57"
+  },
+  "2011-02": {
+    "file": "events/2011/2011-02.csv",
+    "bytes": 588134,
+    "rows": 10368,
+    "sha256": "822c0d1c205f521bb9a3d2c07d6d2c17175c85d70d3926fb4d56290114837932"
+  },
+  "2011-03": {
+    "file": "events/2011/2011-03.csv",
+    "bytes": 3134045,
+    "rows": 55257,
+    "sha256": "c12ef2f55eff032825e8b90264259d2afac207510c3457ed6d34d14c1a35a3f9"
+  },
+  "2011-04": {
+    "file": "events/2011/2011-04.csv",
+    "bytes": 3260159,
+    "rows": 57406,
+    "sha256": "efd54cd4a4b5ec9f02cb5635a59ea3e7c54666b64913fa998dd940abe4761f0c"
+  },
+  "2011-05": {
+    "file": "events/2011/2011-05.csv",
+    "bytes": 2020281,
+    "rows": 35527,
+    "sha256": "f3d97481e1a21da6ffba4c0c9a598e2f379c78fb15be0c97ec3593f837cfd7bd"
+  },
+  "2011-06": {
+    "file": "events/2011/2011-06.csv",
+    "bytes": 1238372,
+    "rows": 21762,
+    "sha256": "aeedbe5579f8310341a21250a4c7ae476c554b54cc6a85531c5657b31f0597b4"
+  },
+  "2011-07": {
+    "file": "events/2011/2011-07.csv",
+    "bytes": 1154648,
+    "rows": 20308,
+    "sha256": "be6e537596daad7e4bed7cd6a0de6e7ab4fc0a982c5334ab6998d0d38cab7519"
+  },
+  "2011-08": {
+    "file": "events/2011/2011-08.csv",
+    "bytes": 1228832,
+    "rows": 21605,
+    "sha256": "d03bcc50de8b7a046582bf954477fa244c59cb04b13d57e2e1c66618ae8e1efc"
+  },
+  "2011-09": {
+    "file": "events/2011/2011-09.csv",
+    "bytes": 1050727,
+    "rows": 18485,
+    "sha256": "aa4dbb929dc090ef92e499989cb75f9f0769488be7928855038bfb30c65f6d5f"
+  },
+  "2011-10": {
+    "file": "events/2011/2011-10.csv",
+    "bytes": 1159219,
+    "rows": 20394,
+    "sha256": "28678b3897a0cd3b29baefb226ec9b104f90ce00081b4901d23b14f71bb5e103"
+  },
+  "2011-11": {
+    "file": "events/2011/2011-11.csv",
+    "bytes": 1074782,
+    "rows": 18894,
+    "sha256": "7d10873f99b78145db6692e78e8dedadf1a70eee4c2439228b53e9927c48d55d"
+  },
+  "2011-12": {
+    "file": "events/2011/2011-12.csv",
+    "bytes": 1081385,
+    "rows": 19009,
+    "sha256": "00d158f90d13b3e6ed1c35d4c372f406794d83158323e004d24412efe4cfe0a9"
+  },
+  "2012-01": {
+    "file": "events/2012/2012-01.csv",
+    "bytes": 1036917,
+    "rows": 18207,
+    "sha256": "757af2a1fd9d78e2d39839080238d100bc424dec236196f14c25d5a64c121690"
+  },
+  "2012-02": {
+    "file": "events/2012/2012-02.csv",
+    "bytes": 906170,
+    "rows": 15912,
+    "sha256": "b6818e9f3f06bb85cb2cf177fa204be91da7d1db947065aabbb5c1f656934728"
+  },
+  "2012-03": {
+    "file": "events/2012/2012-03.csv",
+    "bytes": 1006397,
+    "rows": 17678,
+    "sha256": "44eb7bbff15f17e839d4f2130cb83265436758b78acb2f6ad1b0095b1be29dd0"
+  },
+  "2012-04": {
+    "file": "events/2012/2012-04.csv",
+    "bytes": 914753,
+    "rows": 16049,
+    "sha256": "e0f05efb6e95b3b7c7ec52ead60ecde3e7a1836c787196aaad35dc43c06a4782"
+  },
+  "2012-05": {
+    "file": "events/2012/2012-05.csv",
+    "bytes": 899390,
+    "rows": 15796,
+    "sha256": "c4dd34c7048fb0ec6716f2336d783d192ef91d65bb21f48d6e12b5b464bbc540"
+  },
+  "2012-06": {
+    "file": "events/2012/2012-06.csv",
+    "bytes": 866848,
+    "rows": 15207,
+    "sha256": "22fa88721c1096fdc8cd68ff2f69c1b9189e4933e72c4f73a2b5b7fe7a978068"
+  },
+  "2012-07": {
+    "file": "events/2012/2012-07.csv",
+    "bytes": 894701,
+    "rows": 15713,
+    "sha256": "acbab442c65b6e2f27e2ae42b6efe6b3acca22dcc8a8019a4ea47261a77c2027"
+  },
+  "2012-08": {
+    "file": "events/2012/2012-08.csv",
+    "bytes": 904406,
+    "rows": 15866,
+    "sha256": "8a5da8be0bbaeafe8aafb41546942143bf7437c8478682f31e3e2399929048b2"
+  },
+  "2012-09": {
+    "file": "events/2012/2012-09.csv",
+    "bytes": 833445,
+    "rows": 14634,
+    "sha256": "dcbb4da8d32c1deb442d25458e760246074ae0499780340efb82cf843887ce68"
+  },
+  "2012-10": {
+    "file": "events/2012/2012-10.csv",
+    "bytes": 831028,
+    "rows": 14604,
+    "sha256": "9ead0f760cc97b15bf7dc9ee0a7c0c34f59940a865d1b10bb33232162ab958da"
+  },
+  "2012-11": {
+    "file": "events/2012/2012-11.csv",
+    "bytes": 646141,
+    "rows": 11360,
+    "sha256": "501790e16e676d7ecd5eb7a185a9d6c8aee4079a3d6cc1a397a8dca052f8bdfd"
+  },
+  "2012-12": {
+    "file": "events/2012/2012-12.csv",
+    "bytes": 621207,
+    "rows": 10956,
+    "sha256": "acfa2f1a297deb68670568edf2f2bc0d75d6d715e96c3ee9ba52e352e2435363"
+  },
+  "2013-01": {
+    "file": "events/2013/2013-01.csv",
+    "bytes": 617459,
+    "rows": 10846,
+    "sha256": "a89e966bd0e747c32abb63fb9fd3ac3a3dca977c3fb26bb2e879ff64be8eceb7"
+  },
+  "2013-02": {
+    "file": "events/2013/2013-02.csv",
+    "bytes": 636950,
+    "rows": 11184,
+    "sha256": "69cf135cc2b8f6799665dc7271517940635bc6451a9898c53677d5a8cdee5def"
+  },
+  "2013-03": {
+    "file": "events/2013/2013-03.csv",
+    "bytes": 686400,
+    "rows": 12063,
+    "sha256": "886829bda6614cb14078bce60717ce8f6518f15b61fcda1d4addb746eba66c34"
+  },
+  "2013-04": {
+    "file": "events/2013/2013-04.csv",
+    "bytes": 729838,
+    "rows": 12851,
+    "sha256": "655b75cf91eef1581f1b87b63cd0d9b2f79cdd92cdc5ea8497ae808811a0af9a"
+  },
+  "2013-05": {
+    "file": "events/2013/2013-05.csv",
+    "bytes": 750488,
+    "rows": 13195,
+    "sha256": "bf54506b99a1bf6da70b583836c324350e57ecdec9a717b0515e9749e5af3198"
+  },
+  "2013-06": {
+    "file": "events/2013/2013-06.csv",
+    "bytes": 757737,
+    "rows": 13321,
+    "sha256": "819463f4961281cd1a34ab49525052fe4dd2103b525b7c59f7a2b99879986152"
+  },
+  "2013-07": {
+    "file": "events/2013/2013-07.csv",
+    "bytes": 737837,
+    "rows": 12964,
+    "sha256": "8e1b9111d6e330a0f10535618f10cfdea2f7035f9ca2f663f76bea770a6c64d4"
+  },
+  "2013-08": {
+    "file": "events/2013/2013-08.csv",
+    "bytes": 744007,
+    "rows": 13083,
+    "sha256": "2ddd16cbd78c1e3b0270ba7325aa6f704f917654d87f0ae6d7d977e1a6269906"
+  },
+  "2013-09": {
+    "file": "events/2013/2013-09.csv",
+    "bytes": 635057,
+    "rows": 11159,
+    "sha256": "63ea98e5e144bd826e5721edb29a310ea61d29e971accbb21091e1072d6ec64c"
+  },
+  "2013-10": {
+    "file": "events/2013/2013-10.csv",
+    "bytes": 604174,
+    "rows": 10623,
+    "sha256": "4dd1a4cfebaf2b6e6d04294728302dc9698f764bfff6b783790b01ae82ea0c43"
+  },
+  "2013-11": {
+    "file": "events/2013/2013-11.csv",
+    "bytes": 626027,
+    "rows": 11002,
+    "sha256": "529b71f294e0d89cf8a69384e96d490560f476724326785b4c5c0e645b31a7a7"
+  },
+  "2013-12": {
+    "file": "events/2013/2013-12.csv",
+    "bytes": 635438,
+    "rows": 11165,
+    "sha256": "845ca13a6f7ce5dbbeda8e79f4f33dbd05d28619a8f0dac60e630eac21fa99ca"
+  },
+  "2014-01": {
+    "file": "events/2014/2014-01.csv",
+    "bytes": 651998,
+    "rows": 11453,
+    "sha256": "7ad45175196432dd86677e169a19623a90d1f4656618a74c853ce1789c039341"
+  },
+  "2014-02": {
+    "file": "events/2014/2014-02.csv",
+    "bytes": 551635,
+    "rows": 9681,
+    "sha256": "e3334395930ff9065bfda74ac93655f07cbe183412e3d31669a77754952d6e7d"
+  },
+  "2014-03": {
+    "file": "events/2014/2014-03.csv",
+    "bytes": 582410,
+    "rows": 10223,
+    "sha256": "1656554117ace6a16ed9c7d58408d7a586af8eaf56566ee73634759a11a3fe57"
+  },
+  "2014-04": {
+    "file": "events/2014/2014-04.csv",
+    "bytes": 632700,
+    "rows": 11113,
+    "sha256": "6e02e439f9eec7ca9095ec902fc947c3e609b739d6a42ba0481175b2cb9794ee"
+  },
+  "2014-05": {
+    "file": "events/2014/2014-05.csv",
+    "bytes": 756516,
+    "rows": 13323,
+    "sha256": "c05805044bb888d1be2c0e143858f3cbd3a7f58cf7fbdf0fb6799e427b999a65"
+  },
+  "2014-06": {
+    "file": "events/2014/2014-06.csv",
+    "bytes": 681886,
+    "rows": 11995,
+    "sha256": "2f0583899073d65ef854b3e097dece9123a0c8d84b025bf31f58bbef215ff9d0"
+  },
+  "2014-07": {
+    "file": "events/2014/2014-07.csv",
+    "bytes": 822092,
+    "rows": 14445,
+    "sha256": "307be7fd71f7c9af9df8be2c7b404f9f8090596ae12ca2f57f0205bca2d622fe"
+  },
+  "2014-08": {
+    "file": "events/2014/2014-08.csv",
+    "bytes": 751082,
+    "rows": 13211,
+    "sha256": "dc05ff6f40be46be449a0f89b792f2b33a30e8a48d329b37f141c92a8dab9c6e"
+  },
+  "2014-09": {
+    "file": "events/2014/2014-09.csv",
+    "bytes": 727152,
+    "rows": 12776,
+    "sha256": "c64e2da1d309e0c88db1b55c2e1c4a885f4da774824427b892e66a02083b6ea4"
+  },
+  "2014-10": {
+    "file": "events/2014/2014-10.csv",
+    "bytes": 564238,
+    "rows": 9899,
+    "sha256": "85cb24a552d7ce5ed4b71610421b526d010d6c8d61d67309f43ce65b78f00b6f"
+  },
+  "2014-11": {
+    "file": "events/2014/2014-11.csv",
+    "bytes": 652817,
+    "rows": 11483,
+    "sha256": "8b50b3f00eb00760ae82a83eedd752746db628df7b536bbb2a66d7b58216b388"
+  },
+  "2014-12": {
+    "file": "events/2014/2014-12.csv",
+    "bytes": 592828,
+    "rows": 10426,
+    "sha256": "e3f08fc2d2282fdbc1685262355b6dbba7a4f8a1990aec5d7d73fe79b2d4d144"
+  },
+  "2015-01": {
+    "file": "events/2015/2015-01.csv",
+    "bytes": 596872,
+    "rows": 10477,
+    "sha256": "9070faf59c80d1505032047b10f125b21009b28b301a98235b1e0122eb3fdfff"
+  },
+  "2015-02": {
+    "file": "events/2015/2015-02.csv",
+    "bytes": 520081,
+    "rows": 9133,
+    "sha256": "fb931f4f9bc8400dc5c146393f483fc861f9443168246bbaec00842bf1518643"
+  },
+  "2015-03": {
+    "file": "events/2015/2015-03.csv",
+    "bytes": 587066,
+    "rows": 10306,
+    "sha256": "73759cb06b4eb6dff7beda027d63ea71ec9c489d48a7d306e6b3c876c89c006c"
+  },
+  "2015-04": {
+    "file": "events/2015/2015-04.csv",
+    "bytes": 532221,
+    "rows": 9343,
+    "sha256": "7d2b032c3aaf536c48cdd7612bdd78d1e8b570e93f43a964ee5dfcec7f0af315"
+  },
+  "2015-05": {
+    "file": "events/2015/2015-05.csv",
+    "bytes": 726655,
+    "rows": 12785,
+    "sha256": "42eddd45b3c4541d1eaeb00a618f9367bfbb2e89284aea67922fb2ee8a65f100"
+  },
+  "2015-06": {
+    "file": "events/2015/2015-06.csv",
+    "bytes": 600338,
+    "rows": 10553,
+    "sha256": "0f1a934a4fd2a5296cd58a7c4f819a75a3d48dd6122dc987b9b6b3bf0d132c43"
+  },
+  "2015-07": {
+    "file": "events/2015/2015-07.csv",
+    "bytes": 549801,
+    "rows": 9657,
+    "sha256": "cae2194c9f2473860d44c8576308df15094db9f9812ea76bf9cb30ec994f1648"
+  },
+  "2015-08": {
+    "file": "events/2015/2015-08.csv",
+    "bytes": 623514,
+    "rows": 10940,
+    "sha256": "ada078fdfb4d84d7e639155d23f73edd3ee6bf5496ef09b4904027affc4c878b"
+  },
+  "2015-09": {
+    "file": "events/2015/2015-09.csv",
+    "bytes": 552431,
+    "rows": 9707,
+    "sha256": "7ea9fc231406fe6868e38e023a17e6881f5b7c022cc6afb576591b4d0c3c29ce"
+  },
+  "2015-10": {
+    "file": "events/2015/2015-10.csv",
+    "bytes": 593720,
+    "rows": 10429,
+    "sha256": "6d67eeeeee0ad74e1831aedf2030e2bbb2ea7f6595b8c08371f8d70ed03280ca"
+  },
+  "2015-11": {
+    "file": "events/2015/2015-11.csv",
+    "bytes": 588694,
+    "rows": 10361,
+    "sha256": "d4d6b8e9a89a5f2e2021db6528a815a930351b5fc00d48ccd51fabe8f30df6fc"
+  },
+  "2015-12": {
+    "file": "events/2015/2015-12.csv",
+    "bytes": 573911,
+    "rows": 10091,
+    "sha256": "8b8637522d0780a630e9fa20fab28bd36c7d1c55815509953aac420799d32280"
+  },
+  "2016-01": {
+    "file": "events/2016/2016-01.csv",
+    "bytes": 604379,
+    "rows": 10645,
+    "sha256": "055bdcb61ebf55a3e0db9831a6f03e4a695495297e3597907f6a238eca72f721"
+  },
+  "2016-02": {
+    "file": "events/2016/2016-02.csv",
+    "bytes": 537015,
+    "rows": 9456,
+    "sha256": "3ae95758320d13f967ec813d0729dbac1090c7ebc05ccf025681b1a376f456a7"
+  },
+  "2016-03": {
+    "file": "events/2016/2016-03.csv",
+    "bytes": 559876,
+    "rows": 9840,
+    "sha256": "df4ea04d7c9561f603e6d42afab9e145f5f690650651cb1cffffd9c03edf74cc"
+  },
+  "2016-04": {
+    "file": "events/2016/2016-04.csv",
+    "bytes": 2409118,
+    "rows": 42332,
+    "sha256": "fb4ae4136411cc8b7791724165e9a9f70493adc120c69ffe2c56409ee706ab8c"
+  },
+  "2016-05": {
+    "file": "events/2016/2016-05.csv",
+    "bytes": 2252391,
+    "rows": 39577,
+    "sha256": "4bb9e57f460a4a2f4e1b9b0bcc18d17be9c1777aab082f03a7c356694d759439"
+  },
+  "2016-06": {
+    "file": "events/2016/2016-06.csv",
+    "bytes": 1633810,
+    "rows": 28745,
+    "sha256": "9808dd82786fd02e04e2eaa6a12a835e9106adf89e74d00ee99d287fd6ec16db"
+  },
+  "2016-07": {
+    "file": "events/2016/2016-07.csv",
+    "bytes": 1561590,
+    "rows": 27433,
+    "sha256": "c357a22de14c38f2d9e998fd090c7c0f0754e870f2ea5f9dba5e0ce7e17a2057"
+  },
+  "2016-08": {
+    "file": "events/2016/2016-08.csv",
+    "bytes": 1473903,
+    "rows": 25862,
+    "sha256": "75f01fb3f6bdf260c865eab7f59c75fe6798d18056cd28d41137e583b2a3943f"
+  },
+  "2016-09": {
+    "file": "events/2016/2016-09.csv",
+    "bytes": 1365350,
+    "rows": 23996,
+    "sha256": "dccccbf9052a40a5ef864ea8cd2df1ae3b0a1f50244a16bea50dcb51d018cf06"
+  },
+  "2016-10": {
+    "file": "events/2016/2016-10.csv",
+    "bytes": 1865673,
+    "rows": 32817,
+    "sha256": "258b0b6722c72736e60f4a1d7eae3908ffd810bf2ec39d21a955bba998d8e8a1"
+  },
+  "2016-11": {
+    "file": "events/2016/2016-11.csv",
+    "bytes": 1830149,
+    "rows": 32092,
+    "sha256": "e881760f3101c12a60963c5dbe4c1f17905458b3f17cdc2b06ed1acff2482548"
+  },
+  "2016-12": {
+    "file": "events/2016/2016-12.csv",
+    "bytes": 1741242,
+    "rows": 30561,
+    "sha256": "680c1fca81166182ab0c46543839ab73aa3af4d34a6b1358e81d07a2d17f4ac8"
+  },
+  "2017-01": {
+    "file": "events/2017/2017-01.csv",
+    "bytes": 1619443,
+    "rows": 28464,
+    "sha256": "6199ee76efdd21729e6a2dbce6e92984835581f02b77cdeebba09cfb6c5aec9b"
+  },
+  "2017-02": {
+    "file": "events/2017/2017-02.csv",
+    "bytes": 1179435,
+    "rows": 20731,
+    "sha256": "04ae3832d415558e6bae75bfc8b406ea42bc0e8ff6ed47b23a631480081e110f"
+  },
+  "2017-03": {
+    "file": "events/2017/2017-03.csv",
+    "bytes": 1372576,
+    "rows": 24118,
+    "sha256": "8c58e354d758bd9c4df1e89b4816e8d4bf0f904d3393525bbed1f883abfb87db"
+  },
+  "2017-04": {
+    "file": "events/2017/2017-04.csv",
+    "bytes": 1231131,
+    "rows": 21631,
+    "sha256": "59262d8e44d1e515aea0b9b011564cea8aac1abfd1be71b3846041a6d0213545"
+  },
+  "2017-05": {
+    "file": "events/2017/2017-05.csv",
+    "bytes": 1462009,
+    "rows": 25675,
+    "sha256": "51259823ca88bcb4118d4e7ffa314e1106a43fbb8f74c0909b399addfa5d4314"
+  },
+  "2017-06": {
+    "file": "events/2017/2017-06.csv",
+    "bytes": 1539544,
+    "rows": 27069,
+    "sha256": "1c0dcc71dd0a94bdeb3009083f9df1a82acdb98bffee9fab3d27829e980ccbc1"
+  },
+  "2017-07": {
+    "file": "events/2017/2017-07.csv",
+    "bytes": 1832042,
+    "rows": 32178,
+    "sha256": "00d20dd791221e83cf2c5dafac3188c1c2f325a19be88580e2d03754d0b419c4"
+  },
+  "2017-08": {
+    "file": "events/2017/2017-08.csv",
+    "bytes": 1687164,
+    "rows": 29694,
+    "sha256": "32b0cd06bd5b0007d399b8ca7e8c8eb6d5bba1a47d333c9f6e306c00c98aaf2b"
+  },
+  "2017-09": {
+    "file": "events/2017/2017-09.csv",
+    "bytes": 1275288,
+    "rows": 22439,
+    "sha256": "5e4d40460b83a64f2903cc880d5fdb42f53d2264ed5fb4bab10d123b962a8f8e"
+  },
+  "2017-10": {
+    "file": "events/2017/2017-10.csv",
+    "bytes": 1188153,
+    "rows": 20918,
+    "sha256": "14e3f3820d99c4b553dc05c04c0b5ba1e3ea79e708ac283b681548e40682c8dc"
+  },
+  "2017-11": {
+    "file": "events/2017/2017-11.csv",
+    "bytes": 1139106,
+    "rows": 20045,
+    "sha256": "f134f6da27291b278211659db0678f4112037a81bd22d6b20804a16d49d7888c"
+  },
+  "2017-12": {
+    "file": "events/2017/2017-12.csv",
+    "bytes": 1127889,
+    "rows": 19849,
+    "sha256": "c6085fc3f7de5ff4aefe1d0656bb2e68973580eb672ac97f50b05afcd94a6fb5"
+  },
+  "2018-01": {
+    "file": "events/2018/2018-01.csv",
+    "bytes": 1077904,
+    "rows": 18972,
+    "sha256": "069a7bc69ad9f8ddc07a985cd904e4e57db2f7edf32d5a4538f5ced7355512c6"
+  },
+  "2018-02": {
+    "file": "events/2018/2018-02.csv",
+    "bytes": 1040770,
+    "rows": 18344,
+    "sha256": "577d54e0eab03d80b32a6f24f797bda73301cdc604051a5e131bb622ae3410b7"
+  },
+  "2018-03": {
+    "file": "events/2018/2018-03.csv",
+    "bytes": 1281420,
+    "rows": 22524,
+    "sha256": "b5267785aeb74415d2b226f46d4e5d53433c213b5d15b5e443e5e9441e7b6757"
+  },
+  "2018-04": {
+    "file": "events/2018/2018-04.csv",
+    "bytes": 1258999,
+    "rows": 22091,
+    "sha256": "da32d0a753eb16f0adc2332cbdbf875ed1cce1c18d05bb4dfff46b145b84f2c4"
+  },
+  "2018-05": {
+    "file": "events/2018/2018-05.csv",
+    "bytes": 1260921,
+    "rows": 22157,
+    "sha256": "17653d272aa07b5ea1fbec6e7aae594f55df589cd6f6f66bfbeb2d56e510cf84"
+  },
+  "2018-06": {
+    "file": "events/2018/2018-06.csv",
+    "bytes": 1336797,
+    "rows": 23418,
+    "sha256": "624133eca14835dd1621cf33347dfd91a707050914e5599f76e6c29ed7e11ceb"
+  },
+  "2018-07": {
+    "file": "events/2018/2018-07.csv",
+    "bytes": 1345070,
+    "rows": 23555,
+    "sha256": "3a55123dbe24eff4cdf52a23186bddd54aaa5294c988d1c0cd7ddd2a08b2a345"
+  },
+  "2018-08": {
+    "file": "events/2018/2018-08.csv",
+    "bytes": 1150944,
+    "rows": 20208,
+    "sha256": "1188ed2cd419bc259890f35c221853afc8fea689ae50751a4ef45c49af0e596e"
+  },
+  "2018-09": {
+    "file": "events/2018/2018-09.csv",
+    "bytes": 1322289,
+    "rows": 23240,
+    "sha256": "2dd96eeeee112957f8cc52d0ae862a540602ac89c713547fdeefbbfdd2f2b10c"
+  },
+  "2018-10": {
+    "file": "events/2018/2018-10.csv",
+    "bytes": 1239836,
+    "rows": 21791,
+    "sha256": "07ef27296da79399f10562e58828aa93bf693f83af86de3a657db47f40948b3c"
+  },
+  "2018-11": {
+    "file": "events/2018/2018-11.csv",
+    "bytes": 1359919,
+    "rows": 23890,
+    "sha256": "7a9732c3e00ad74dd32fc09a20f6897fa1001ffb5565c5d627b02d5d33d2f2b4"
+  },
+  "2018-12": {
+    "file": "events/2018/2018-12.csv",
+    "bytes": 957236,
+    "rows": 16802,
+    "sha256": "bfd99fa878a2e467e5764b8e32ae8d6e33356a26ae952b9bbea252a105aea627"
+  },
+  "2019-01": {
+    "file": "events/2019/2019-01.csv",
+    "bytes": 1079365,
+    "rows": 18916,
+    "sha256": "e7fd73bc73896c1851c491cf058c2f4914d38181f58629c0fe9f55e6d1415f06"
+  },
+  "2019-02": {
+    "file": "events/2019/2019-02.csv",
+    "bytes": 1078918,
+    "rows": 18952,
+    "sha256": "f2c2b3d6b4c2cc32c5b98deb7529570161fd7498699811d30bb8467dfdb5ac22"
+  },
+  "2019-03": {
+    "file": "events/2019/2019-03.csv",
+    "bytes": 1125295,
+    "rows": 19701,
+    "sha256": "9bea85b9595c65033e6c9fcad5bf3bd4ae85314e5df817bc1b8f9aee374da344"
+  },
+  "2019-04": {
+    "file": "events/2019/2019-04.csv",
+    "bytes": 987938,
+    "rows": 17362,
+    "sha256": "b1cf5374cadd74732da1c5074888d19752bf510ed0ff4dced5fa68725e4a1ba2"
+  },
+  "2019-05": {
+    "file": "events/2019/2019-05.csv",
+    "bytes": 1142328,
+    "rows": 20011,
+    "sha256": "d9f0807778d0b1555f40ff6db5f95891c3e575540cc718368dd020378a588139"
+  },
+  "2019-06": {
+    "file": "events/2019/2019-06.csv",
+    "bytes": 1193125,
+    "rows": 20890,
+    "sha256": "2336303e0b28cdae39b7b985489c0040d035651d2f7689fee17f4060fd812343"
+  },
+  "2019-07": {
+    "file": "events/2019/2019-07.csv",
+    "bytes": 1136913,
+    "rows": 19937,
+    "sha256": "e2d06681f301bdd807bb393878ee11d735192c3869961e79802a529813538cf1"
+  },
+  "2019-08": {
+    "file": "events/2019/2019-08.csv",
+    "bytes": 1177644,
+    "rows": 20608,
+    "sha256": "48c065d04091951d3dd46e446a66740e109def8115e345b00ae3f08444e05e08"
+  },
+  "2019-09": {
+    "file": "events/2019/2019-09.csv",
+    "bytes": 965567,
+    "rows": 16921,
+    "sha256": "5ad2f7f0708f87d348e3998e0962ae8c6185c0cfde4f8046ab598d485eed5fc9"
+  },
+  "2019-10": {
+    "file": "events/2019/2019-10.csv",
+    "bytes": 872969,
+    "rows": 15325,
+    "sha256": "9ecac067dffa7ee760450b5ec6ab9059f8bfb77f861744907f551055c6754a83"
+  },
+  "2019-11": {
+    "file": "events/2019/2019-11.csv",
+    "bytes": 894227,
+    "rows": 15668,
+    "sha256": "4338860cc07c55f55b3492f149745a2f0ba35857b79a4303cbfec4e7e457af02"
+  },
+  "2019-12": {
+    "file": "events/2019/2019-12.csv",
+    "bytes": 1084919,
+    "rows": 19011,
+    "sha256": "529c9a5a3942cb9a501024c2997e35df8a2cd6d5bd698baef4b7a2cc6b7ef7a9"
+  },
+  "2020-01": {
+    "file": "events/2020/2020-01.csv",
+    "bytes": 952546,
+    "rows": 16714,
+    "sha256": "e1b6f2a7a267eaadf34ad092e3adbe9a9c403026e30c7bce5e970345794f6e33"
+  },
+  "2020-02": {
+    "file": "events/2020/2020-02.csv",
+    "bytes": 1024705,
+    "rows": 17935,
+    "sha256": "ffbb8fbd4303463cc98022c8a4dff653beed79608441cc6611951481b07e18fe"
+  },
+  "2020-03": {
+    "file": "events/2020/2020-03.csv",
+    "bytes": 1006025,
+    "rows": 17631,
+    "sha256": "f7d156e92a95b88e53bfdb496892418a5c91b9b2f6a4ddb337d6f059a4bfbfac"
+  },
+  "2020-04": {
+    "file": "events/2020/2020-04.csv",
+    "bytes": 1424759,
+    "rows": 25089,
+    "sha256": "a20417ce862a638e3770e8e2721ee31500d6ab0883604791ff9a06877b214626"
+  },
+  "2020-05": {
+    "file": "events/2020/2020-05.csv",
+    "bytes": 2019859,
+    "rows": 35576,
+    "sha256": "92f6d8723e71e0798c5d0ee213d1ca12920f607c344d494883618e7a96aceceb"
+  },
+  "2020-06": {
+    "file": "events/2020/2020-06.csv",
+    "bytes": 1357269,
+    "rows": 23898,
+    "sha256": "d53c4fb6291fd8c1e0c9da320720a8e6c07376235396d165ea7daec8514d4f55"
+  },
+  "2020-07": {
+    "file": "events/2020/2020-07.csv",
+    "bytes": 1404540,
+    "rows": 24665,
+    "sha256": "2a3408341f0b70ba169b5ec9ebb90a452a8f2abfbf0ad13a26c5e34881c14475"
+  },
+  "2020-08": {
+    "file": "events/2020/2020-08.csv",
+    "bytes": 1237613,
+    "rows": 21694,
+    "sha256": "aacb3b781d9f6829f3bcfbea6bedd77f92e3f6109bfdce05e950bb2d1ea0b835"
+  },
+  "2020-09": {
+    "file": "events/2020/2020-09.csv",
+    "bytes": 1057125,
+    "rows": 18536,
+    "sha256": "f2a360dbcd80a36354abcf58cc08ad3db816a2a3dcc78d5bd7668d6f48bfd7e6"
+  },
+  "2020-10": {
+    "file": "events/2020/2020-10.csv",
+    "bytes": 1105525,
+    "rows": 19355,
+    "sha256": "66a70e1c29d43cf670b21226fae113fa86992f2946954ee9711b5e4491d46c4e"
+  },
+  "2020-11": {
+    "file": "events/2020/2020-11.csv",
+    "bytes": 1019427,
+    "rows": 17864,
+    "sha256": "e1ff19ee2e4210a8fc2b2c376a3df77fb29c2d0324310a234aaae57b7ac0dc4f"
+  },
+  "2020-12": {
+    "file": "events/2020/2020-12.csv",
+    "bytes": 1077892,
+    "rows": 18879,
+    "sha256": "b8f373807aad4883dc471f97565839ec340db9e658ef2a88f87fa4e3a49e24a3"
+  },
+  "2021-01": {
+    "file": "events/2021/2021-01.csv",
+    "bytes": 1099544,
+    "rows": 19209,
+    "sha256": "b823b7f9caeb010f16de62315daa6faa083d6d300d3701b22161cb78face8bcf"
+  },
+  "2021-02": {
+    "file": "events/2021/2021-02.csv",
+    "bytes": 1395736,
+    "rows": 24385,
+    "sha256": "37aa0e01bed4a29d7ce76df097e4d9185372368bc10438afcaac520175079a7e"
+  },
+  "2021-03": {
+    "file": "events/2021/2021-03.csv",
+    "bytes": 1286089,
+    "rows": 22507,
+    "sha256": "a15baeda4aee9e1c3dcf09b721e79925c2f64e5ffc462255f27c3482888c8b01"
+  },
+  "2021-04": {
+    "file": "events/2021/2021-04.csv",
+    "bytes": 1141837,
+    "rows": 19979,
+    "sha256": "479a33df6863262812f041b966ddee4ba4f6419d51fb680e1a5043b45a384efd"
+  },
+  "2021-05": {
+    "file": "events/2021/2021-05.csv",
+    "bytes": 1263323,
+    "rows": 22135,
+    "sha256": "dc11a539cd38736756cc499f2f7f4bf4c14a1923af56a2c6c078e0a3f5595219"
+  },
+  "2021-06": {
+    "file": "events/2021/2021-06.csv",
+    "bytes": 1258527,
+    "rows": 22064,
+    "sha256": "7adc729ba6126b34eb338349619e01f18a0f9ab56e5ff739c767e3bce3cf90e7"
+  },
+  "2021-07": {
+    "file": "events/2021/2021-07.csv",
+    "bytes": 1535760,
+    "rows": 26938,
+    "sha256": "1bf46b5416a8f11b55014c178cb5a1a9761b7bc90f92edeed9e0f1159411d7d2"
+  },
+  "2021-08": {
+    "file": "events/2021/2021-08.csv",
+    "bytes": 1252345,
+    "rows": 21940,
+    "sha256": "4348bb5e66660883dcb616a98ccd1a325a4a5ae5ae8005433a86401b3237b8bc"
+  },
+  "2021-09": {
+    "file": "events/2021/2021-09.csv",
+    "bytes": 1397068,
+    "rows": 24512,
+    "sha256": "64197ad04995caca6ed4939475b242e8f8cb03603f3437fd0120f6b7f815b27b"
+  },
+  "2021-10": {
+    "file": "events/2021/2021-10.csv",
+    "bytes": 1150652,
+    "rows": 20141,
+    "sha256": "afa4ee5e32a14aec5eb0ea4886a796756a78881a62c08003f5929def8ca9ddad"
+  },
+  "2021-11": {
+    "file": "events/2021/2021-11.csv",
+    "bytes": 1304446,
+    "rows": 22841,
+    "sha256": "70715b99ebf3ef6c9d3b6af5df58b6ae2d54878eca370f8afe19f94325cffcea"
+  },
+  "2021-12": {
+    "file": "events/2021/2021-12.csv",
+    "bytes": 1282021,
+    "rows": 22480,
+    "sha256": "d20088eb451ddb27084a4f81372881acd44b59941f161c0bc56c1ca6849cf719"
+  },
+  "2022-01": {
+    "file": "events/2022/2022-01.csv",
+    "bytes": 1379230,
+    "rows": 24137,
+    "sha256": "5a132f45b6809e82f88c2a53a83ae281f498b5986237ebd692cb016d41ffab44"
+  },
+  "2022-02": {
+    "file": "events/2022/2022-02.csv",
+    "bytes": 1039768,
+    "rows": 18213,
+    "sha256": "945a2d34480ff31716d4bf211eb20335e37ac991c8933a0ccf2e3eb049a51bf1"
+  },
+  "2022-03": {
+    "file": "events/2022/2022-03.csv",
+    "bytes": 1874888,
+    "rows": 32772,
+    "sha256": "bab53e36a2a61d03a1f627ac42490d85db019202720cc16046f42e0335176f32"
+  },
+  "2022-04": {
+    "file": "events/2022/2022-04.csv",
+    "bytes": 1653902,
+    "rows": 28915,
+    "sha256": "e7f35c0da1e5c6032a41fa87401c0b982e3cb31185720de23c29c82f1cdb5d37"
+  },
+  "2022-05": {
+    "file": "events/2022/2022-05.csv",
+    "bytes": 1565998,
+    "rows": 27383,
+    "sha256": "b1b425d3faaa0288ae62f2f31e75f695b105abb147fd5b0eab85d6780236003c"
+  },
+  "2022-06": {
+    "file": "events/2022/2022-06.csv",
+    "bytes": 1467378,
+    "rows": 25641,
+    "sha256": "d57d33642798b02f1f365977b9e143eb148b9f042badc928fea45fadb2df7c8b"
+  },
+  "2022-07": {
+    "file": "events/2022/2022-07.csv",
+    "bytes": 1386505,
+    "rows": 24269,
+    "sha256": "069d4e89dfd5a2682fbbe51772908d28b2a3fc617fbc62b7ffdd97a292baecb8"
+  },
+  "2022-08": {
+    "file": "events/2022/2022-08.csv",
+    "bytes": 1364351,
+    "rows": 23931,
+    "sha256": "02b72dcd24c430838c56d4ff5bacae426cf61af7490bb12b316eaf49ad8b1aa0"
+  },
+  "2022-09": {
+    "file": "events/2022/2022-09.csv",
+    "bytes": 1279971,
+    "rows": 22410,
+    "sha256": "d275824d88f71100dcea785401d5e51e9e1341cf712500d5528d986461a0ec6c"
+  },
+  "2022-10": {
+    "file": "events/2022/2022-10.csv",
+    "bytes": 1253660,
+    "rows": 21930,
+    "sha256": "035c6e8a681a6d466d9385d8d6fed45caffcb4a816830166b546f4fc316fc03c"
+  },
+  "2022-11": {
+    "file": "events/2022/2022-11.csv",
+    "bytes": 1270286,
+    "rows": 22198,
+    "sha256": "13d1db667a17638292d89334e8d822af95464e8dd2c0c974cddfa5f7d283abdd"
+  },
+  "2022-12": {
+    "file": "events/2022/2022-12.csv",
+    "bytes": 1094975,
+    "rows": 19163,
+    "sha256": "dab570e91e37decbc9ff39f54bc46a48d7e41953347cc91cd54e7a16dfa09010"
+  },
+  "2023-01": {
+    "file": "events/2023/2023-01.csv",
+    "bytes": 1020300,
+    "rows": 17881,
+    "sha256": "69908eef69763612a55cb34c2c718189b66902feb7db052e11ff594db90a98b4"
+  },
+  "2023-02": {
+    "file": "events/2023/2023-02.csv",
+    "bytes": 947435,
+    "rows": 16597,
+    "sha256": "c86d5c74307a8525f1353d5258e86d79483a9d7a24147d39d7ccacb8a3df1526"
+  },
+  "2023-03": {
+    "file": "events/2023/2023-03.csv",
+    "bytes": 1177958,
+    "rows": 20611,
+    "sha256": "24ab3ece99b816343258b5e5ec97367059b17d761d5b168cbf30476ea4e6a045"
+  },
+  "2023-04": {
+    "file": "events/2023/2023-04.csv",
+    "bytes": 1086881,
+    "rows": 19052,
+    "sha256": "b927df13f2bdd0db8c2a6e479e44f608d8ee74d5e077e31e5085880d0bf57296"
+  },
+  "2023-05": {
+    "file": "events/2023/2023-05.csv",
+    "bytes": 2013485,
+    "rows": 35333,
+    "sha256": "3ec06ec78472204f7c54caf6399b052111ff6331edf9c99af26ad469aa1588bc"
+  },
+  "2023-06": {
+    "file": "events/2023/2023-06.csv",
+    "bytes": 1378489,
+    "rows": 24170,
+    "sha256": "247a8c3e07411b14dad20fa8e270707e7a9ffc1615903e34f24360bb418eb060"
+  },
+  "2023-07": {
+    "file": "events/2023/2023-07.csv",
+    "bytes": 1340634,
+    "rows": 23464,
+    "sha256": "aba5a636155ea2a1c1129dca28fe0ccf1855a9824136b7e15e722ab43c576144"
+  },
+  "2023-08": {
+    "file": "events/2023/2023-08.csv",
+    "bytes": 1241229,
+    "rows": 21756,
+    "sha256": "916811d9ec960e86cbdc54c4bd7beab83b56308b42158cce7019474632840b30"
+  },
+  "2023-09": {
+    "file": "events/2023/2023-09.csv",
+    "bytes": 1273916,
+    "rows": 22350,
+    "sha256": "163e87824a5ce556053978e5df15bfb77b5763681428d6e37147c21ac9cbbea5"
+  },
+  "2023-10": {
+    "file": "events/2023/2023-10.csv",
+    "bytes": 1086582,
+    "rows": 19061,
+    "sha256": "dfa249c322fa463e4fc962e3398cd6ca1e6baab0f1f22377fd1b85f1746844c8"
+  },
+  "2023-11": {
+    "file": "events/2023/2023-11.csv",
+    "bytes": 972738,
+    "rows": 17060,
+    "sha256": "d051eb38639b691991bf0ed1daaf9628ebac4dc1d304006900ddf0c44d80f9fe"
+  },
+  "2023-12": {
+    "file": "events/2023/2023-12.csv",
+    "bytes": 1119985,
+    "rows": 19598,
+    "sha256": "114b27bb2fdcaca892a8aee92b33f3e9fe42fc03bd695545aaca1f8510085884"
+  }
+}

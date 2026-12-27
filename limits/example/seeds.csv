@@ -1,0 +1,4 @@
+id,ms_time,mag,depth,lat,lon,region
+sim1,1735689600000,3.8,10,-30,-67,Argentina
+sim2,1577836800000,3.4,8,53,-130,Canada
+sim3,1577836800000,4.2,30,-33,146,Australia

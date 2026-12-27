@@ -1,0 +1,46 @@
+{
+  "weights": {
+    "history": {
+      "base": 0.00439453125,
+      "r01": 0.00439453125,
+      "r02": 0.0087890625,
+      "r03": 0.017578125,
+      "r04": 0.03515625,
+      "r05": 0.0234375,
+      "r06": 0.09375,
+      "r07": 0.1875,
+      "r08": 0.375,
+      "r09": 0.25
+    },
+    "counts": {
+      "base": 0.01171875,
+      "r01": 0.01171875,
+      "r02": 0.0234375,
+      "r03": 0.046875,
+      "r05": 0.03125,
+      "r07": 0.125,
+      "r08": 0.25,
+      "r09": 0.5
+    }
+  },
+  "calibration": [
+    [
+      -0.03242111017398666,
+      1.055543714394349
+    ],
+    [
+      -1.130780711639753,
+      1.008536361093753
+    ],
+    [
+      -2.761404020794957,
+      1.0166383068909826
+    ]
+  ],
+  "hashes": {
+    "results/escalation/dev/development_scores.csv": "ab854f5daa1d05ca6030a972fb94d82e0dd48a990b34a9ea38a518f073d23572",
+    "results/escalation/dev/path.csv": "52cb92cca39bbdcfcd6a79e2d9d989882c400d8ad787a0310dcbf69282aae5d0",
+    "results/escalation/dev/plan.json": "db2b5fa5ea3bac89410ce1e7283aabf48f814daf3f24d8a76ecd9ab4b72daae1",
+    "results/escalation/dev/rounds.csv": "945b863015557d8dcc3a518d7c95986c9b6d71cf21df9330d4792fb765f7e500"
+  }
+}

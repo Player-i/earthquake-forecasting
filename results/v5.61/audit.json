@@ -1,0 +1,679 @@
+{
+  "anchorage": [
+    {
+      "event": "us1000hyfh",
+      "hashed_pairs": 0,
+      "oaf": 33,
+      "sha256": "fb59cc3f3fc18e379e3a41010f7fbc180fba790028471dfcdbadcb381fb5e5ae",
+      "update": 31
+    },
+    {
+      "event": "ak018fcnsk91",
+      "hashed_pairs": 0,
+      "oaf": 33,
+      "sha256": "fb59cc3f3fc18e379e3a41010f7fbc180fba790028471dfcdbadcb381fb5e5ae",
+      "update": 31
+    }
+  ],
+  "candidate_metadata": [
+    {
+      "event": "nc75270551",
+      "status": "sealed_cap_mainshock"
+    },
+    {
+      "event": "nc75265261",
+      "status": "sealed_cap_mainshock"
+    },
+    {
+      "event": "us6000rmia",
+      "n_oaf": 75,
+      "n_potential": 41,
+      "sha256": "61608ce6527ff566291caf354e6d0ee8a1bc883e16149799355e8303e4d8791d",
+      "status": "potential"
+    },
+    {
+      "event": "us6000rl31",
+      "n_oaf": 56,
+      "n_potential": 0,
+      "sha256": "da3c06cf760ca674349b41a260dce34442670282b2ad2e4f8519dd8741ca03c7",
+      "status": "no_eligible_metadata_pair"
+    },
+    {
+      "event": "nc75240492",
+      "status": "sealed_cap_mainshock"
+    },
+    {
+      "event": "us7000qxs1",
+      "n_oaf": 75,
+      "n_potential": 38,
+      "sha256": "214e264fe2fc5d88a75c3e0955ec56205304e0284a94562ba61a54fe0a35f746",
+      "status": "potential"
+    },
+    {
+      "event": "uu80117176",
+      "n_oaf": 75,
+      "n_potential": 37,
+      "sha256": "6a58f56a6227c21a59b46adc387ef23bbf6d4c7ef689186516e9c1f1de6f42ff",
+      "status": "potential"
+    },
+    {
+      "event": "us6000reas",
+      "n_oaf": 42,
+      "n_potential": 36,
+      "sha256": "02e3dc6212c4a24c0804aeec8a65f54482bd8ad21eafe29317e9151983ff0ebc",
+      "status": "potential"
+    },
+    {
+      "event": "us7000quxl",
+      "n_oaf": 48,
+      "n_potential": 36,
+      "sha256": "fb86d125a8d8ff30c3966eb2f32858ea599e987ca32d7e5d4719ea5ed363a46e",
+      "status": "potential"
+    },
+    {
+      "event": "us7000qsvj",
+      "n_oaf": 72,
+      "n_potential": 0,
+      "sha256": "31c113a2ebdb9ee42aae6dd9bfb8d9cefff63caac53f7824363801913146317e",
+      "status": "no_eligible_metadata_pair"
+    },
+    {
+      "event": "nn00903470",
+      "n_oaf": 75,
+      "n_potential": 35,
+      "sha256": "3c13c93d8186e70d95ac5d6573523c8c75de3075d8a94114be8971822170c5ff",
+      "status": "potential"
+    },
+    {
+      "event": "us6000qzkp",
+      "n_oaf": 75,
+      "n_potential": 35,
+      "sha256": "e7843ccf25a2f2dfa9549a74c66f7eb1704341d2d8d5111314dddd41da1245aa",
+      "status": "potential"
+    },
+    {
+      "event": "us6000qzki",
+      "n_oaf": 75,
+      "n_potential": 35,
+      "sha256": "196ccaa3118c9b006613b31532741d59de778315dd3287cb48e0b48d725092f6",
+      "status": "potential"
+    },
+    {
+      "event": "us6000qw60",
+      "n_oaf": 80,
+      "n_potential": 0,
+      "sha256": "c1688a2bacbac8644161fb4ec0151144e8f541aafe0124a58e34c6a30119182e",
+      "status": "no_eligible_metadata_pair"
+    },
+    {
+      "event": "ci41019687",
+      "status": "sealed_cap_mainshock"
+    },
+    {
+      "event": "us6000qiv6",
+      "n_oaf": 75,
+      "n_potential": 35,
+      "sha256": "49d3ac2fc6d83ac7515af458846bd85f7341613ef193133b6c8d3fe57e3e5440",
+      "status": "potential"
+    },
+    {
+      "event": "us7000q1pq",
+      "n_oaf": 75,
+      "n_potential": 35,
+      "sha256": "d69af972a12d5c535a4e964ede43666f98f44e371607d693a93ce5f00f26661f",
+      "status": "potential"
+    },
+    {
+      "event": "us7000q1hq",
+      "n_oaf": 50,
+      "n_potential": 35,
+      "sha256": "bd453892d945d21ed590acf369eb3e874d536be5a8afcf32856a24649bef491f",
+      "status": "potential"
+    },
+    {
+      "event": "us7000pn9s",
+      "n_oaf": 75,
+      "n_potential": 0,
+      "sha256": "0f18535520d0bc80da0bbd13569583cf1ae68cf73c63aee95ff97b67c8540e5b",
+      "status": "no_eligible_metadata_pair"
+    },
+    {
+      "event": "ak025215oy3m",
+      "n_oaf": 75,
+      "n_potential": 36,
+      "sha256": "f3b95626a52b15f6419856e28ecb3d802864757fc52ebe6e6fe3536cd9945c2d",
+      "status": "potential"
+    },
+    {
+      "event": "us7000p9ue",
+      "n_oaf": 74,
+      "n_potential": 35,
+      "sha256": "510142eed26ee726c420f6184e44bbb4baac00f103f5dfcbb8819226e2a23fc5",
+      "status": "potential"
+    },
+    {
+      "event": "us6000pmjt",
+      "n_oaf": 75,
+      "n_potential": 35,
+      "sha256": "1ee6cc5cc5ada5096f2b73e3aae1498d889d63ee0a58e54f0358368b705dd06d",
+      "status": "potential"
+    },
+    {
+      "event": "us6000plew",
+      "n_oaf": 75,
+      "n_potential": 35,
+      "sha256": "371d203f66924a61472908d3c169e826282ee1dd9e1b02318210bf508c19c730",
+      "status": "potential"
+    },
+    {
+      "event": "us6000pjed",
+      "n_oaf": 75,
+      "n_potential": 35,
+      "sha256": "12124b2cc345d870ffd9130563ee2a4c39f4375af93d51ecbf09ee15d4c39fd5",
+      "status": "potential"
+    },
+    {
+      "event": "us6000tkt2",
+      "n_oaf": 44,
+      "n_potential": 0,
+      "sha256": "7a0de768187aaec5251324672a523fd166473b3518dc87771e81b411af472d12",
+      "status": "no_eligible_metadata_pair"
+    },
+    {
+      "event": "us6000tjl2",
+      "n_oaf": 33,
+      "n_potential": 0,
+      "sha256": "b08f4cb4623ec5ffedd1a392ea78002bdf2a874b64a86249920eea3550de102a",
+      "status": "no_eligible_metadata_pair"
+    },
+    {
+      "event": "aka2026powmkf",
+      "n_oaf": 42,
+      "n_potential": 2,
+      "sha256": "9487899fcff72114f7a9b2bfcb49693cfe69026c6595a33c34eaf05c59d7ca00",
+      "status": "potential"
+    },
+    {
+      "event": "us6000tij5",
+      "n_oaf": 42,
+      "n_potential": 2,
+      "sha256": "d291991f5e814442482a583d69e5a48f278e76989339ad411b18ab91fc57c8cb",
+      "status": "potential"
+    },
+    {
+      "event": "us7000t0fu",
+      "n_oaf": 45,
+      "n_potential": 6,
+      "sha256": "bb19ddc6fedf5f648473ee4add0c6f7f626e430a9f0812866dfb09de4122f48b",
+      "status": "potential"
+    },
+    {
+      "event": "us6000t7zp",
+      "n_oaf": 53,
+      "n_potential": 0,
+      "sha256": "4323116e541123243be91ca8d6feb2c3754329ce6eb09bc63c25f40e63b937b3",
+      "status": "no_eligible_metadata_pair"
+    },
+    {
+      "event": "us7000subg",
+      "n_oaf": 28,
+      "n_potential": 9,
+      "sha256": "eb3a2ad7bb1c27608637385476e460f6b84ce1ab1d2bfd22e73ba2bed079e51e",
+      "status": "potential"
+    },
+    {
+      "event": "us7000sq93",
+      "n_oaf": 51,
+      "n_potential": 11,
+      "sha256": "1359e9d065dcc319705b16d0cfe8e5ec9dbd82d0c3b9e4c92fe8fe9afbfc0b07",
+      "status": "potential"
+    },
+    {
+      "event": "nc75357576",
+      "n_oaf": 54,
+      "n_potential": 15,
+      "sha256": "d72404cdaa62402ac92be37ab07ccb4c0c819c40263b0e6fd4392981d71f7bc6",
+      "status": "potential"
+    },
+    {
+      "event": "nm60620376",
+      "n_oaf": 56,
+      "n_potential": 17,
+      "sha256": "b74009bc77942d25ae8b21ccb3c24354cef30632f04e57261dcf95dde44772dd",
+      "status": "potential"
+    },
+    {
+      "event": "us7000s1a2",
+      "n_oaf": 64,
+      "n_potential": 25,
+      "sha256": "6d07ce221775096da4d91e0f3c5ea8b186a3a5ca50d405f467f2cdf1c1d20b21",
+      "status": "potential"
+    },
+    {
+      "event": "ci41162719",
+      "status": "sealed_cap_mainshock"
+    },
+    {
+      "event": "ci41158263",
+      "status": "sealed_cap_mainshock"
+    }
+  ],
+  "candidate_statuses": {
+    "no_eligible_metadata_pair": 7,
+    "potential": 24,
+    "sealed_cap_mainshock": 6
+  },
+  "discovery": [
+    {
+      "count": 0,
+      "event_ids": [],
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2024-01-01&endtime=2024-12-01",
+      "sha256": "4bb311d72796131fb9dbe3e48466c3ab90ccd08bd707276800147fbe4f060ff1"
+    },
+    {
+      "count": 102,
+      "event_ids": [
+        "ak0251doqqfp",
+        "ak025215oy3m",
+        "ak02546kb91j",
+        "ak025b7povrc",
+        "ak025dxe5mlz",
+        "ak2025xjbvhj",
+        "ci40925991",
+        "ci41019687",
+        "ci41021687",
+        "ci41034376",
+        "ci41249496",
+        "nc75133062",
+        "nc75149826",
+        "nc75202001",
+        "nc75216737",
+        "nc75240492",
+        "nc75265261",
+        "nc75269596",
+        "nc75270551",
+        "nn00898573",
+        "nn00903470",
+        "pr2025056002",
+        "pr2025175000",
+        "se60605931",
+        "tx2025cbgl",
+        "tx2025deqh",
+        "tx2025edml",
+        "tx2025iqwk",
+        "tx2025ubulqx",
+        "us6000pjed",
+        "us6000pldf",
+        "us6000plew",
+        "us6000pm9b",
+        "us6000pmgt",
+        "us6000pmjt",
+        "us6000pmk3",
+        "us6000pmkg",
+        "us6000pvws",
+        "us6000pwbj",
+        "us6000pwn3",
+        "us6000q3sh",
+        "us6000q48f",
+        "us6000q4hk",
+        "us6000q6kv",
+        "us6000qgeq",
+        "us6000qiv6",
+        "us6000qiz0",
+        "us6000qtzg",
+        "us6000quqk",
+        "us6000qv0l",
+        "us6000qv9g",
+        "us6000qvdz",
+        "us6000qvj2",
+        "us6000qw60",
+        "us6000qzki",
+        "us6000qzkp",
+        "us6000r0az",
+        "us6000r0sy",
+        "us6000rcru",
+        "us6000rd1w",
+        "us6000rdjm",
+        "us6000reas",
+        "us6000reb8",
+        "us6000rg29",
+        "us6000rg47",
+        "us6000rhss",
+        "us6000rk5p",
+        "us6000rk5r",
+        "us6000rl31",
+        "us6000rlcd",
+        "us6000rlky",
+        "us6000rmia",
+        "us6000rmxh",
+        "us6000rpxa",
+        "us7000p9ue",
+        "us7000pbau",
+        "us7000pllu",
+        "us7000pn9s",
+        "us7000pnig",
+        "us7000pvhf",
+        "us7000q0qi",
+        "us7000q103",
+        "us7000q1hq",
+        "us7000q1pq",
+        "us7000q89a",
+        "us7000q8wx",
+        "us7000q9an",
+        "us7000qd00",
+        "us7000qd1y",
+        "us7000qrj0",
+        "us7000qru7",
+        "us7000qsvj",
+        "us7000qtpw",
+        "us7000quwy",
+        "us7000quxl",
+        "us7000quzl",
+        "us7000qwg4",
+        "us7000qxp1",
+        "us7000qxs1",
+        "us7000rdre",
+        "uu80117176",
+        "uw62078906"
+      ],
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2024-12-01&endtime=2025-12-01",
+      "sha256": "aa7cd16567a7620ae29cfd010e0ba536d68d9781f602e33a6a83c20b69b46e8f"
+    },
+    {
+      "count": 73,
+      "event_ids": [
+        "aka2026msxacu",
+        "aka2026nyxoap",
+        "aka2026ovufno",
+        "aka2026powmkf",
+        "ci41158263",
+        "ci41162719",
+        "ci41291863",
+        "ci41292687",
+        "ci41426656",
+        "ci41461608",
+        "hv74966427",
+        "nc75299751",
+        "nc75305736",
+        "nc75337442",
+        "nc75357576",
+        "nc75358752",
+        "nc75370186",
+        "nc75382936",
+        "nc75393566",
+        "nc75407577",
+        "nc75412157",
+        "nm60620376",
+        "nn00914068",
+        "nn00916724",
+        "nn00917635",
+        "tx2026burunl",
+        "tx2026ojlaky",
+        "us6000s5ba",
+        "us6000s7qf",
+        "us6000s8gh",
+        "us6000sayv",
+        "us6000sgk0",
+        "us6000sh2i",
+        "us6000sijy",
+        "us6000sly3",
+        "us6000sn3a",
+        "us6000spjb",
+        "us6000spva",
+        "us6000sr43",
+        "us6000srpu",
+        "us6000ssgf",
+        "us6000sssg",
+        "us6000svzn",
+        "us6000syfl",
+        "us6000sz0r",
+        "us6000szgm",
+        "us6000szt5",
+        "us6000t7zp",
+        "us6000t8yt",
+        "us6000tij5",
+        "us6000tj53",
+        "us6000tjl2",
+        "us6000tkt2",
+        "us6000tms8",
+        "us7000rms9",
+        "us7000rq0d",
+        "us7000rrv2",
+        "us7000s0nl",
+        "us7000s1a2",
+        "us7000s1pp",
+        "us7000s27e",
+        "us7000s2bn",
+        "us7000sq93",
+        "us7000srjx",
+        "us7000ssnv",
+        "us7000subg",
+        "us7000t0b5",
+        "us7000t0fu",
+        "us7000t2ug",
+        "us7000t2wx",
+        "us7000t3fm",
+        "uu80127891",
+        "uu80131546"
+      ],
+      "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&producttype=oaf&starttime=2026-01-01&endtime=2026-08-23",
+      "sha256": "edd2324218773bd780625409ad57f69af4dfc199d787a55dbb823b884f74272c"
+    }
+  ],
+  "pinned_archive": {
+    "by_event": {
+      "ak025215oy3m": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -569516,
+        "min_update_lead_ms": -582492,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "aka2026powmkf": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -36892,
+        "min_update_lead_ms": -50227,
+        "positive_update_lead": 0,
+        "rows": 5
+      },
+      "nc75357576": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -483957,
+        "min_update_lead_ms": -494318,
+        "positive_update_lead": 0,
+        "rows": 18
+      },
+      "nm60620376": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -546580,
+        "min_update_lead_ms": -559749,
+        "positive_update_lead": 0,
+        "rows": 20
+      },
+      "nn00903470": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -595274,
+        "min_update_lead_ms": -612142,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us6000pjed": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -111823,
+        "min_update_lead_ms": -125441,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us6000plew": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -305989,
+        "min_update_lead_ms": -319542,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us6000pmjt": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -85599,
+        "min_update_lead_ms": -99939,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us6000qiv6": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -33235,
+        "min_update_lead_ms": -48322,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us6000qzki": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -411012,
+        "min_update_lead_ms": -428026,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us6000qzkp": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -451120,
+        "min_update_lead_ms": -464698,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us6000reas": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -570595,
+        "min_update_lead_ms": -1619754,
+        "positive_update_lead": 0,
+        "rows": 42
+      },
+      "us6000rmia": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -220209,
+        "min_update_lead_ms": -242821,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us6000tij5": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -342233,
+        "min_update_lead_ms": -352804,
+        "positive_update_lead": 0,
+        "rows": 5
+      },
+      "us7000p9ue": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -218466,
+        "min_update_lead_ms": -233017,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us7000q1hq": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -46076,
+        "min_update_lead_ms": -59277,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us7000q1pq": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -454619,
+        "min_update_lead_ms": -469544,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us7000quxl": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -546328,
+        "min_update_lead_ms": -1637340,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us7000qxs1": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -551324,
+        "min_update_lead_ms": -564988,
+        "positive_update_lead": 0,
+        "rows": 44
+      },
+      "us7000s1a2": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -569388,
+        "min_update_lead_ms": -584133,
+        "positive_update_lead": 0,
+        "rows": 28
+      },
+      "us7000sq93": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -236323,
+        "min_update_lead_ms": -248487,
+        "positive_update_lead": 0,
+        "rows": 14
+      },
+      "us7000subg": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -511500,
+        "min_update_lead_ms": -576331,
+        "positive_update_lead": 0,
+        "rows": 12
+      },
+      "us7000t0fu": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -70211,
+        "min_update_lead_ms": -81955,
+        "positive_update_lead": 0,
+        "rows": 8
+      },
+      "uu80117176": {
+        "events": 1,
+        "five_minute_update_lead": 0,
+        "max_update_lead_ms": -470018,
+        "min_update_lead_ms": -483401,
+        "positive_update_lead": 0,
+        "rows": 44
+      }
+    },
+    "metadata_pair_count": 661,
+    "permitted_calendar": {
+      "events": 24,
+      "five_minute_update_lead": 0,
+      "max_update_lead_ms": -33790,
+      "min_update_lead_ms": -1637340,
+      "positive_update_lead": 0,
+      "rows": 661
+    },
+    "structural": {
+      "events": 24,
+      "five_minute_update_lead": 0,
+      "max_update_lead_ms": -33235,
+      "min_update_lead_ms": -1637340,
+      "positive_update_lead": 0,
+      "rows": 812
+    },
+    "unmatched_metadata_pairs": 0,
+    "unmatched_pair_keys": []
+  },
+  "previously_unlisted_event_ids": 37
+}

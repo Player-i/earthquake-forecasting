@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="718" viewBox="0 0 1024 718" role="img" aria-labelledby="title desc">
+<title id="title">V5.10 regional intensity multipliers</title>
+<desc id="desc">Factors applied to V5.4 in three Southern California catalogs from 2020 through 2025, one step every 30 days.</desc>
+<rect width="1024" height="718" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="32.00" y="43.00" font-size="28" fill="#152e42" font-weight="700" text-anchor="start">How the forecast count changed over time</text>
+<text x="32.00" y="74.00" font-size="18" fill="#466177" font-weight="400" text-anchor="start">Each step multiplies V5.4 by a factor learned from earlier 30-day periods.</text>
+<path d="M32.00 109.00 L69.00 109.00" stroke="#006f69" stroke-width="3" stroke-dasharray="none"/>
+<text x="79.00" y="114.00" font-size="15" fill="#152e42" font-weight="400" text-anchor="start">Primary estimate</text>
+<path d="M275.00 109.00 L312.00 109.00" stroke="#b86927" stroke-width="3" stroke-dasharray="none"/>
+<text x="322.00" y="114.00" font-size="15" fill="#152e42" font-weight="400" text-anchor="start">Independent sample</text>
+<path d="M550.00 109.00 L587.00 109.00" stroke="#466177" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="597.00" y="114.00" font-size="15" fill="#152e42" font-weight="400" text-anchor="start">Fixed 0.95 comparison</text>
+<text x="32.00" y="216.00" font-size="18" fill="#152e42" font-weight="700" text-anchor="start">M2.0</text>
+<path d="M148.00 146.00 L148.00 270.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M285.58 146.00 L285.58 270.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M422.79 146.00 L422.79 270.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M560.00 146.00 L560.00 270.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M697.21 146.00 L697.21 270.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M834.79 146.00 L834.79 270.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M972.00 146.00 L972.00 270.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M148.00 270.00 L972.00 270.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="275.00" font-size="14" fill="#466177" font-weight="400" text-anchor="end">0.7</text>
+<path d="M148.00 228.67 L972.00 228.67" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="233.67" font-size="14" fill="#466177" font-weight="400" text-anchor="end">0.8</text>
+<path d="M148.00 187.33 L972.00 187.33" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="192.33" font-size="14" fill="#466177" font-weight="400" text-anchor="end">0.9</text>
+<path d="M148.00 146.00 L972.00 146.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="151.00" font-size="14" fill="#466177" font-weight="400" text-anchor="end">1.0</text>
+<path d="M148.00 166.67 L972.00 166.67" stroke="#466177" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M148.0 146.0 V146.00 H159.28 V187.85 H170.55 V209.90 H181.83 V221.86 H193.11 V227.38 H204.39 V222.93 H215.66 V210.02 H226.94 V212.39 H238.22 V212.67 H249.50 V215.61 H260.77 V211.85 H272.05 V215.73 H283.33 V213.39 H294.61 V212.73 H305.88 V213.62 H317.16 V214.84 H328.44 V214.86 H339.72 V213.53 H350.99 V206.38 H362.27 V208.08 H373.55 V209.85 H384.82 V209.70 H396.10 V211.37 H407.38 V212.46 H418.66 V213.74 H429.93 V213.47 H441.21 V212.53 H452.49 V211.62 H463.77 V211.38 H475.04 V212.09 H486.32 V211.95 H497.60 V211.07 H508.88 V211.58 H520.15 V212.34 H531.43 V211.79 H542.71 V211.59 H553.99 V212.16 H565.26 V212.18 H576.54 V211.81 H587.82 V212.93 H599.09 V211.86 H610.37 V210.27 H621.65 V209.98 H632.93 V209.55 H644.20 V210.12 H655.48 V209.79 H666.76 V210.41 H678.04 V210.43 H689.31 V210.35 H700.59 V209.94 H711.87 V210.47 H723.15 V210.34 H734.42 V211.18 H745.70 V210.54 H756.98 V211.51 H768.26 V211.37 H779.53 V210.82 H790.81 V207.83 H802.09 V207.81 H813.36 V207.64 H824.64 V207.21 H835.92 V206.92 H847.20 V206.59 H858.47 V206.26 H869.75 V205.90 H881.03 V205.98 H892.31 V206.22 H903.58 V206.08 H914.86 V206.42 H926.14 V206.91 H937.42 V206.07 H948.69 V206.25 H959.97 V206.03 H971.25 V205.25 H972.00" stroke="#b86927" fill="none" stroke-width="2"/>
+<path d="M148.0 146.0 V146.00 H159.28 V194.62 H170.55 V215.47 H181.83 V213.60 H193.11 V225.11 H204.39 V222.22 H215.66 V210.49 H226.94 V214.35 H238.22 V216.86 H249.50 V221.48 H260.77 V223.13 H272.05 V224.89 H283.33 V223.26 H294.61 V222.44 H305.88 V220.84 H317.16 V220.93 H328.44 V221.83 H339.72 V220.19 H350.99 V216.51 H362.27 V217.54 H373.55 V220.09 H384.82 V220.48 H396.10 V221.97 H407.38 V221.97 H418.66 V223.85 H429.93 V222.52 H441.21 V222.52 H452.49 V222.90 H463.77 V221.56 H475.04 V222.08 H486.32 V221.12 H497.60 V220.12 H508.88 V220.70 H520.15 V220.40 H531.43 V219.88 H542.71 V220.74 H553.99 V220.95 H565.26 V221.45 H576.54 V220.81 H587.82 V221.78 H599.09 V221.80 H610.37 V221.30 H621.65 V221.99 H632.93 V221.35 H644.20 V221.30 H655.48 V220.47 H666.76 V220.40 H678.04 V220.33 H689.31 V220.53 H700.59 V219.87 H711.87 V220.36 H723.15 V220.63 H734.42 V220.53 H745.70 V219.44 H756.98 V219.87 H768.26 V220.20 H779.53 V219.85 H790.81 V217.12 H802.09 V217.55 H813.36 V217.02 H824.64 V216.25 H835.92 V215.84 H847.20 V215.24 H858.47 V215.03 H869.75 V215.00 H881.03 V214.41 H892.31 V214.18 H903.58 V213.91 H914.86 V213.22 H926.14 V213.10 H937.42 V212.78 H948.69 V213.02 H959.97 V212.82 H971.25 V212.12 H972.00" stroke="#006f69" fill="none" stroke-width="2.5"/>
+<text x="32.00" y="380.00" font-size="18" fill="#152e42" font-weight="700" text-anchor="start">M2.5</text>
+<path d="M148.00 310.00 L148.00 434.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M285.58 310.00 L285.58 434.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M422.79 310.00 L422.79 434.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M560.00 310.00 L560.00 434.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M697.21 310.00 L697.21 434.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M834.79 310.00 L834.79 434.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M972.00 310.00 L972.00 434.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<path d="M148.00 434.00 L972.00 434.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="439.00" font-size="14" fill="#466177" font-weight="400" text-anchor="end">0.7</text>
+<path d="M148.00 392.67 L972.00 392.67" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="397.67" font-size="14" fill="#466177" font-weight="400" text-anchor="end">0.8</text>
+<path d="M148.00 351.33 L972.00 351.33" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="356.33" font-size="14" fill="#466177" font-weight="400" text-anchor="end">0.9</text>
+<path d="M148.00 310.00 L972.00 310.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="315.00" font-size="14" fill="#466177" font-weight="400" text-anchor="end">1.0</text>
+<path d="M148.00 330.67 L972.00 330.67" stroke="#466177" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M148.0 310.0 V310.00 H159.28 V356.79 H170.55 V377.85 H181.83 V388.48 H193.11 V396.75 H204.39 V396.85 H215.66 V393.28 H226.94 V401.73 H238.22 V409.64 H249.50 V412.58 H260.77 V404.67 H272.05 V409.11 H283.33 V408.23 H294.61 V411.89 H305.88 V415.96 H317.16 V415.07 H328.44 V417.44 H339.72 V417.72 H350.99 V410.04 H362.27 V411.21 H373.55 V413.08 H384.82 V412.63 H396.10 V415.03 H407.38 V414.88 H418.66 V415.97 H429.93 V414.08 H441.21 V412.66 H452.49 V412.65 H463.77 V412.93 H475.04 V412.52 H486.32 V413.66 H497.60 V412.36 H508.88 V412.50 H520.15 V412.58 H531.43 V412.07 H542.71 V412.16 H553.99 V412.45 H565.26 V412.46 H576.54 V412.26 H587.82 V413.85 H599.09 V412.34 H610.37 V410.34 H621.65 V410.28 H632.93 V410.52 H644.20 V410.05 H655.48 V409.50 H666.76 V410.13 H678.04 V410.24 H689.31 V409.79 H700.59 V409.72 H711.87 V409.57 H723.15 V411.26 H734.42 V411.78 H745.70 V410.99 H756.98 V410.56 H768.26 V410.69 H779.53 V410.77 H790.81 V406.30 H802.09 V406.50 H813.36 V406.33 H824.64 V406.39 H835.92 V406.18 H847.20 V406.48 H858.47 V406.01 H869.75 V406.07 H881.03 V405.88 H892.31 V406.71 H903.58 V407.12 H914.86 V406.17 H926.14 V406.28 H937.42 V405.66 H948.69 V404.88 H959.97 V404.89 H971.25 V403.79 H972.00" stroke="#b86927" fill="none" stroke-width="2"/>
+<path d="M148.0 310.0 V310.00 H159.28 V352.88 H170.55 V370.48 H181.83 V379.07 H193.11 V381.93 H204.39 V380.54 H215.66 V390.54 H226.94 V399.39 H238.22 V406.83 H249.50 V410.50 H260.77 V400.47 H272.05 V404.12 H283.33 V403.02 H294.61 V405.62 H305.88 V406.03 H317.16 V405.53 H328.44 V408.01 H339.72 V409.30 H350.99 V406.10 H362.27 V407.93 H373.55 V409.03 H384.82 V408.06 H396.10 V410.28 H407.38 V409.13 H418.66 V410.49 H429.93 V408.40 H441.21 V408.84 H452.49 V408.71 H463.77 V409.33 H475.04 V409.26 H486.32 V410.55 H497.60 V410.73 H508.88 V411.60 H520.15 V412.66 H531.43 V411.63 H542.71 V412.57 H553.99 V412.95 H565.26 V412.51 H576.54 V412.52 H587.82 V413.91 H599.09 V413.62 H610.37 V413.03 H621.65 V412.92 H632.93 V413.73 H644.20 V413.01 H655.48 V411.23 H666.76 V412.03 H678.04 V411.40 H689.31 V410.15 H700.59 V410.41 H711.87 V410.10 H723.15 V411.57 H734.42 V411.66 H745.70 V410.61 H756.98 V410.08 H768.26 V410.82 H779.53 V411.45 H790.81 V407.37 H802.09 V407.20 H813.36 V406.91 H824.64 V406.96 H835.92 V406.76 H847.20 V406.48 H858.47 V406.08 H869.75 V406.65 H881.03 V406.39 H892.31 V406.29 H903.58 V406.86 H914.86 V406.48 H926.14 V406.87 H937.42 V406.50 H948.69 V406.67 H959.97 V406.81 H971.25 V406.40 H972.00" stroke="#006f69" fill="none" stroke-width="2.5"/>
+<text x="32.00" y="544.00" font-size="18" fill="#152e42" font-weight="700" text-anchor="start">M3.0</text>
+<path d="M148.00 474.00 L148.00 598.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="148.00" y="625.00" font-size="14" fill="#466177" font-weight="400" text-anchor="middle">2020</text>
+<path d="M285.58 474.00 L285.58 598.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="285.58" y="625.00" font-size="14" fill="#466177" font-weight="400" text-anchor="middle">2021</text>
+<path d="M422.79 474.00 L422.79 598.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="422.79" y="625.00" font-size="14" fill="#466177" font-weight="400" text-anchor="middle">2022</text>
+<path d="M560.00 474.00 L560.00 598.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="560.00" y="625.00" font-size="14" fill="#466177" font-weight="400" text-anchor="middle">2023</text>
+<path d="M697.21 474.00 L697.21 598.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="697.21" y="625.00" font-size="14" fill="#466177" font-weight="400" text-anchor="middle">2024</text>
+<path d="M834.79 474.00 L834.79 598.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="834.79" y="625.00" font-size="14" fill="#466177" font-weight="400" text-anchor="middle">2025</text>
+<path d="M972.00 474.00 L972.00 598.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="972.00" y="625.00" font-size="14" fill="#466177" font-weight="400" text-anchor="middle">2026</text>
+<path d="M148.00 598.00 L972.00 598.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="603.00" font-size="14" fill="#466177" font-weight="400" text-anchor="end">0.7</text>
+<path d="M148.00 556.67 L972.00 556.67" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="561.67" font-size="14" fill="#466177" font-weight="400" text-anchor="end">0.8</text>
+<path d="M148.00 515.33 L972.00 515.33" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="520.33" font-size="14" fill="#466177" font-weight="400" text-anchor="end">0.9</text>
+<path d="M148.00 474.00 L972.00 474.00" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="136.00" y="479.00" font-size="14" fill="#466177" font-weight="400" text-anchor="end">1.0</text>
+<path d="M148.00 494.67 L972.00 494.67" stroke="#466177" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M148.0 474.0 V474.00 H159.28 V488.21 H170.55 V495.19 H181.83 V504.03 H193.11 V509.59 H204.39 V504.60 H215.66 V499.52 H226.94 V508.54 H238.22 V512.54 H249.50 V512.69 H260.77 V506.13 H272.05 V509.37 H283.33 V512.08 H294.61 V514.38 H305.88 V513.88 H317.16 V514.80 H328.44 V516.19 H339.72 V519.56 H350.99 V518.43 H362.27 V525.13 H373.55 V526.14 H384.82 V529.67 H396.10 V532.73 H407.38 V535.50 H418.66 V536.31 H429.93 V535.97 H441.21 V536.12 H452.49 V537.57 H463.77 V541.71 H475.04 V543.29 H486.32 V542.76 H497.60 V539.92 H508.88 V542.24 H520.15 V545.48 H531.43 V543.87 H542.71 V545.80 H553.99 V548.05 H565.26 V548.37 H576.54 V550.52 H587.82 V551.97 H599.09 V551.50 H610.37 V549.73 H621.65 V552.34 H632.93 V553.18 H644.20 V556.19 H655.48 V554.34 H666.76 V555.09 H678.04 V558.01 H689.31 V555.71 H700.59 V556.98 H711.87 V557.67 H723.15 V561.60 H734.42 V562.46 H745.70 V562.10 H756.98 V560.40 H768.26 V560.18 H779.53 V559.19 H790.81 V553.70 H802.09 V553.80 H813.36 V553.83 H824.64 V553.09 H835.92 V553.61 H847.20 V554.83 H858.47 V554.42 H869.75 V553.58 H881.03 V552.07 H892.31 V554.32 H903.58 V555.37 H914.86 V556.11 H926.14 V555.68 H937.42 V555.99 H948.69 V556.68 H959.97 V558.01 H971.25 V556.84 H972.00" stroke="#b86927" fill="none" stroke-width="2"/>
+<path d="M148.0 474.0 V474.00 H159.28 V489.33 H170.55 V495.19 H181.83 V508.92 H193.11 V512.83 H204.39 V507.79 H215.66 V504.44 H226.94 V519.95 H238.22 V526.14 H249.50 V526.05 H260.77 V512.63 H272.05 V521.40 H283.33 V524.93 H294.61 V526.36 H305.88 V524.79 H317.16 V528.23 H328.44 V525.59 H339.72 V527.20 H350.99 V521.58 H362.27 V527.66 H373.55 V529.51 H384.82 V530.93 H396.10 V533.55 H407.38 V533.75 H418.66 V535.50 H429.93 V537.60 H441.21 V536.75 H452.49 V540.01 H463.77 V541.09 H475.04 V540.81 H486.32 V541.12 H497.60 V538.22 H508.88 V539.62 H520.15 V541.82 H531.43 V541.41 H542.71 V544.35 H553.99 V548.02 H565.26 V550.59 H576.54 V552.69 H587.82 V553.92 H599.09 V553.52 H610.37 V553.18 H621.65 V553.49 H632.93 V553.40 H644.20 V553.63 H655.48 V550.80 H666.76 V552.32 H678.04 V552.87 H689.31 V551.14 H700.59 V551.04 H711.87 V553.52 H723.15 V555.16 H734.42 V555.19 H745.70 V554.31 H756.98 V552.44 H768.26 V553.05 H779.53 V553.66 H790.81 V549.02 H802.09 V548.60 H813.36 V546.38 H824.64 V546.14 H835.92 V546.35 H847.20 V546.47 H858.47 V546.12 H869.75 V545.67 H881.03 V544.81 H892.31 V547.06 H903.58 V549.15 H914.86 V549.93 H926.14 V549.10 H937.42 V549.71 H948.69 V549.18 H959.97 V550.37 H971.25 V549.56 H972.00" stroke="#006f69" fill="none" stroke-width="2.5"/>
+<text x="32.00" y="668.00" font-size="16" fill="#152e42" font-weight="400" text-anchor="start">A factor of 0.8 reduces the expected count by 20% while preserving the location map.</text>
+<text x="32.00" y="695.00" font-size="15" fill="#466177" font-weight="400" text-anchor="start">Revised SCEDC catalogs, 2020–2025. Both estimates use the same observations.</text>
+</g></svg>

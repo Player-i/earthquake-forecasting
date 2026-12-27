@@ -1,0 +1,12 @@
+01 Meteorological precipitation occurrence regression with zero indicator and cube root of counts
+02 Monotone beta calibration shrunk toward identity
+03 Rare-event Firth logistic regression with intercept correction
+04 Actuarial credibility pooling accounting for variable detection of small events
+05 Reliability engineering gamma frailty with a fitted heterogeneity coefficient
+06 Epidemiology renewal model with first-day to second-day counts and persistence
+07 Ecological detection and occupancy applied to observed count ratios
+08 Credit risk shrinkage and evidence weighting of magnitude and depth
+09 Clinical dynamic landmark regression using first-day activity when available
+10 Forecast combination via a simplex-constrained regularized logarithmic pool
+11 Sports forecasting partial pooling for surprise in second-day M4 counts
+12 Robust contamination model for extreme probability errors

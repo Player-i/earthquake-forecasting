@@ -1,0 +1,25 @@
+{
+  "proxies": {
+    "Italy": 0.3931277161924617,
+    "Greece": 0.3136909941462697,
+    "Turkey": 0.2931812896612685
+  },
+  "params": {
+    "b": 0.8425466139216521,
+    "events": 495,
+    "sampled_events": 495,
+    "pairs_total": 8334,
+    "pairs_used": 8334,
+    "sequences_sampled": 0,
+    "mu": 0.013645664388070624,
+    "n": 0.6420875320572449,
+    "alpha": 0.24302670760753906,
+    "c": 0.030198695743957192,
+    "p": 1.2600737680436866,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 22,
+    "conditional_time_nll": 874.6816882182746
+  },
+  "n": 625
+}

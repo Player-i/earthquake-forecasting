@@ -13,3 +13,11 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .ipynb_checkpoints/
+
+# Keep newly generated catalogs and study outputs out of development.
+# Tracked reports and pre-registered development artifacts remain versioned.
+/results/*/evaluation/
+/acquisition/cache/
+/challenge_transfer/geonet.csv
+/results/*/dev/*.parquet
+/results/*/dev/*.pkl

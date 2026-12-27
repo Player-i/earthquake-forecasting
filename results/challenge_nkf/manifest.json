@@ -1,0 +1,18 @@
+{
+  "input_sha256": "36e7a45cff0b9aae65693c529dbf4449c838ab190ee9cac95460d78f3f253e92",
+  "numpy": "2.3.5",
+  "selected": 2,
+  "max_block_error": {
+    "1": 3.248041480219399e-06,
+    "2": 3.2319936167368724e-06,
+    "3": 3.206889800821955e-06
+  },
+  "outputs": {
+    "all_seeds.csv": "d1b86c3c2e0ce9031b4de0bd1961c5c164aeb21bf5f8fb6cfa524afa48415825",
+    "training.json": "38aa053c793ac2b0679cc43f0c60de5ef06abddfc3ea4e25b72c662438b20149",
+    "blocks.csv": "2c29786dcf1cdf2b4131bb29d6a34f032cf0b95a21948a03d46a34a7a4e4a8ef",
+    "weights1.json": "9a3b1ceabae4765cbc91fdbdf3d5e07fa2e0146f0e509a350829b8cd3c2792dc",
+    "weights2.json": "80dbabfe4bd6aa8413fcfa012f9d464ce88e02034b5e5f9d08adac3622ad27b9",
+    "weights3.json": "91335e8cfce67bd3bf146e298fca8056878c49fc8ef154d1c7cfa1775a078a57"
+  }
+}

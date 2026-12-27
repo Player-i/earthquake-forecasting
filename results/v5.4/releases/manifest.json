@@ -1,0 +1,26 @@
+{
+  "issues": {
+    "test": 66,
+    "training": 87
+  },
+  "numpy": "2.5.3",
+  "outputs": {
+    "calibration.json": "ee4097a85575cca562c576c07f57fea2d13385d487f771eb7bfc1776d2b73ac7",
+    "daily.csv": "3da9fad665512561c145a9658fe579cbccaec0800be0a819a76bd15397c76cd0",
+    "summary.csv": "2cbcdb321b210d0ae3a3ca85c32606f22543adf7c95df8c3d6b1fdacdf81233e"
+  },
+  "pandas": "3.0.5",
+  "python": "3.13.5",
+  "scipy": "1.18.1",
+  "sources": {
+    "PROTOCOL.md": "0aa9da90a00940f0dc107db73a338b310d17797cadb2c2a968557bc3e8f49b88",
+    "archive.py": "3c0deb89b9316dddecfb26817c1f7b8d81229b155a202b3e444a5e925817cebc",
+    "background.csv": "5beb8083d890487f3c9fd5929f7b707660b60b71888ca246b1f81ec2cfedb5b1",
+    "delay.py": "f00ad27a2e52f1b341a215c7081b5b98920bc44eda989a9ff79f633f1b582b5e",
+    "kernel.py": "d9816c78389ea10e59c583258c7bd46315218ee0ce26eae8318b7d7a2f210f35",
+    "metrics.py": "b7bd4f6393ea920497adfc1ba167c76a0d2dbf36e8921e54a0003a988e18ec23",
+    "releases.csv": "7a94ded1fc73aad8c9836f7ea144fd8926c51b7a6c2f19ae9ef157a889a3ca85",
+    "replay.py": "369e70fe74c339a3908af9e407e73757752ec3d05cbe65db1484d5557564ead4",
+    "response.py": "b83cdc53b8b2f1afff50e78300f258d0f0aa2a79c895f2ad5a4488393229d140"
+  }
+}

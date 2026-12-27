@@ -1,0 +1,22 @@
+{
+  "weights": {
+    "base": 0.26435016454415533,
+    "chain": 0.0,
+    "c01": 0.004131923348933593,
+    "c02": 6.102685750956465e-19,
+    "c03": 0.7315179121069111,
+    "c04": 0.0,
+    "c05": 0.0,
+    "c06": 0.0,
+    "c07": 0.0,
+    "c08": 0.0,
+    "c09": 0.0
+  },
+  "hashes": {
+    "results/cascade/dev/metrics.csv": "1b4a3b5a900a86f9b97c4ddaa123f33a0e9c78f582ac0df33d163b60da08ad54",
+    "results/cascade/dev/path.csv": "e6225dee82754dcb3f4b70dc5d8f5ab0cead61cf2f96162a86291c9e05096670",
+    "results/cascade/dev/plan.json": "207331007f556a21ee22586a2b5d8b87f22383ebbe9886cb5e313528f1776077",
+    "results/cascade/dev/time.csv": "9538e3eb1b26a9810b6be3b1d32f8695fa1a2b1931c0a167d276a8978bd090c0",
+    "results/cascade/dev/transfer.csv": "8e66df39b6713e0ec193bad7b1d8c5adfcd3ad5cc2af84255ac9f85e54a4be6e"
+  }
+}

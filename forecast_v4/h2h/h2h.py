@@ -173,11 +173,33 @@ def merge_inputs(inps):
                 and np.array_equal(i.edges, base.edges) and np.allclose(i.beta, base.beta) and np.allclose(i.mc, base.mc)
                 and len(i.targets) == len(base.targets)
                 and np.array_equal(i.targets.zone.to_numpy(), base.targets.zone.to_numpy())
-                and np.allclose(i.targets.t.to_numpy(), base.targets.t.to_numpy(), rtol=0, atol=1e-8))
+                and np.array_equal(i.targets.id.to_numpy(), base.targets.id.to_numpy())
+                and np.allclose(i.targets.t.to_numpy(), base.targets.t.to_numpy(), rtol=0, atol=1e-8)
+                and np.allclose(i.targets[["la", "lo"]], base.targets[["la", "lo"]], rtol=0, atol=1e-8)
+                # Development inputs may store rounded magnitudes. Even then
+                # each target must be on the same side of both score cutoffs.
+                and all(np.array_equal(i.targets.mag >= mt - 0.05, base.targets.mag >= mt - 0.05)
+                        for mt in (6.0, 7.0))
+                and np.allclose(i.targets.mag, base.targets.mag, rtol=0,
+                                atol=0.05 + 1e-12 if (base.T1, base.T2) == DEV else 0.0))
         if not same:
             raise ValueError(f"inputs for {list(i.models)} do not match period, delay, zones, blocks or targets")
         for k, m in i.models.items():
             out.add(k, m["logr"], m["E"], m["V"])
+    return out
+
+
+def merge_final_inputs(inps, period, delay):
+    """Require the pre-registered lineup and requested window before publishing final scores."""
+    out = merge_inputs(inps)
+    if (out.T1, out.T2) != PERIODS[period] or abs(out.delay - delay) >= 1e-12:
+        raise ValueError("saved inputs do not match the requested period or delay")
+    required = {"B", "S", "ETAS-STAI", "Nandan", "BE", "ETAS-ensemble", "final", "v4"}
+    if abs(delay - 1 / 24) < 1e-12:
+        required.update({"RECAST", "FERN+"})
+    missing = required.difference(out.models)
+    if missing:
+        raise ValueError(f"missing pre-registered models: {sorted(missing)}")
     return out
 
 

@@ -1,0 +1,475 @@
+{
+  "status": "inventory_complete",
+  "source": "https://zenodo.org/records/15076187/files/Next_day_CSEP_database.zip",
+  "v592_available_days": 447,
+  "eligible_for_issuance_score": 0,
+  "member_payloads_read": false,
+  "target_values_read": false,
+  "assessment_score": null,
+  "directory_bounds": [
+    56449164131,
+    7153
+  ],
+  "member_count": 64,
+  "members": [
+    {
+      "name": "Example_model/",
+      "compressed_bytes": 0,
+      "raw_bytes": 0,
+      "crc32": "00000000",
+      "filename_category": "other"
+    },
+    {
+      "name": "Example_model/2010/",
+      "compressed_bytes": 0,
+      "raw_bytes": 0,
+      "crc32": "00000000",
+      "filename_category": "other"
+    },
+    {
+      "name": "Example_model/2010/1/",
+      "compressed_bytes": 0,
+      "raw_bytes": 0,
+      "crc32": "00000000",
+      "filename_category": "other"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_10_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_11_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_12_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_13_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_14_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_15_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_16_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_17_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_18_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_19_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_1_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_20_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_21_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_22_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_23_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_24_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_25_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_26_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_27_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_28_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_29_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_2_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_30_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_31_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_3_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_4_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_5_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_6_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_7_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_8_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "Example_model/2010/1/forecast_1_9_2010.dat",
+      "compressed_bytes": 1189419,
+      "raw_bytes": 18805536,
+      "crc32": "b9e2d0b4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "README.txt",
+      "compressed_bytes": 806,
+      "raw_bytes": 1716,
+      "crc32": "4dece05e",
+      "filename_category": "other"
+    },
+    {
+      "name": "TUTORIAL_FOR_PUBLICATION_FINAL.ipynb",
+      "compressed_bytes": 23962,
+      "raw_bytes": 94322,
+      "crc32": "15974124",
+      "filename_category": "other"
+    },
+    {
+      "name": "download.png",
+      "compressed_bytes": 115258,
+      "raw_bytes": 118127,
+      "crc32": "0eaf4f39",
+      "filename_category": "other"
+    },
+    {
+      "name": "functions_for_hdf5.py",
+      "compressed_bytes": 13075,
+      "raw_bytes": 71872,
+      "crc32": "1ff77205",
+      "filename_category": "other"
+    },
+    {
+      "name": "hdf5_files/",
+      "compressed_bytes": 0,
+      "raw_bytes": 0,
+      "crc32": "00000000",
+      "filename_category": "other"
+    },
+    {
+      "name": "hdf5_files/ETASSYN_DROneDayMd2.95_1day.hdf5",
+      "compressed_bytes": 932430989,
+      "raw_bytes": 968933496,
+      "crc32": "4fa0ad8d",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETASV1_1_1day.hdf5",
+      "compressed_bytes": 3321778812,
+      "raw_bytes": 3426312575,
+      "crc32": "4834cf24",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_1day.hdf5",
+      "compressed_bytes": 6062063019,
+      "raw_bytes": 6252772194,
+      "crc32": "fe828701",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_DROneDayMd2.95_1day.hdf5",
+      "compressed_bytes": 939066478,
+      "raw_bytes": 975242565,
+      "crc32": "05a9b223",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_DROneDayMd2_1day.hdf5",
+      "compressed_bytes": 2823550205,
+      "raw_bytes": 2928620600,
+      "crc32": "054315ad",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_DROneDayMd3_1day.hdf5",
+      "compressed_bytes": 2755467137,
+      "raw_bytes": 2861847019,
+      "crc32": "a19fe0f4",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_DROneDayPPEMd2_1day.hdf5",
+      "compressed_bytes": 2796127206,
+      "raw_bytes": 2900302884,
+      "crc32": "62eb48e7",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_DROneDayPPEMd3_1day.hdf5",
+      "compressed_bytes": 2804356272,
+      "raw_bytes": 2909261170,
+      "crc32": "1d545aa5",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_HWMd2_1day.hdf5",
+      "compressed_bytes": 1389896466,
+      "raw_bytes": 1467426447,
+      "crc32": "118572ee",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_HWMd3_1day.hdf5",
+      "compressed_bytes": 2005307502,
+      "raw_bytes": 2117283321,
+      "crc32": "f0047ef5",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_HW_K3_AVERAGE_Md2_1day.hdf5",
+      "compressed_bytes": 1873029528,
+      "raw_bytes": 1947369106,
+      "crc32": "86f64f8e",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/ETAS_HW_K3_AVERAGE_Md3_1day.hdf5",
+      "compressed_bytes": 2698629757,
+      "raw_bytes": 2803157509,
+      "crc32": "2bfae382",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/GSF_ANISO_1day.hdf5",
+      "compressed_bytes": 310756388,
+      "raw_bytes": 347315531,
+      "crc32": "56e01431",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/GSF_ISO_1day.hdf5",
+      "compressed_bytes": 730075714,
+      "raw_bytes": 761919893,
+      "crc32": "25f72b6d",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/JANUSOneDayEEPAS1F_1day.hdf5",
+      "compressed_bytes": 2528118780,
+      "raw_bytes": 2637828892,
+      "crc32": "8209a6b9",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/JANUSOneDayPPE_1day.hdf5",
+      "compressed_bytes": 2292960319,
+      "raw_bytes": 2404959959,
+      "crc32": "3a49e17b",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/JANUSOneDayTV_1day.hdf5",
+      "compressed_bytes": 903835596,
+      "raw_bytes": 1030530038,
+      "crc32": "c13c1549",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/JANUSOneDay_1day.hdf5",
+      "compressed_bytes": 2572870093,
+      "raw_bytes": 2686576677,
+      "crc32": "06ec6c5f",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/K3Md2_1day.hdf5",
+      "compressed_bytes": 1595817984,
+      "raw_bytes": 1666849687,
+      "crc32": "34630f06",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/K3Md3_1day.hdf5",
+      "compressed_bytes": 2312089238,
+      "raw_bytes": 2414809179,
+      "crc32": "8a0db88b",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/KJSSFiveYearCalifornia_1day.hdf5",
+      "compressed_bytes": 2545293377,
+      "raw_bytes": 2629093056,
+      "crc32": "395511a9",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/KJSSOneDayCalifornia_1day.hdf5",
+      "compressed_bytes": 4311665339,
+      "raw_bytes": 4483530516,
+      "crc32": "8ca38c4a",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/SE2OneDay_1day.hdf5",
+      "compressed_bytes": 1695653846,
+      "raw_bytes": 1813787449,
+      "crc32": "7a958f53",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/STEPJAVA_1day.hdf5",
+      "compressed_bytes": 2413698922,
+      "raw_bytes": 2574453568,
+      "crc32": "b0f18cfe",
+      "filename_category": "forecast_like_name"
+    },
+    {
+      "name": "hdf5_files/STEP_1day.hdf5",
+      "compressed_bytes": 1797592797,
+      "raw_bytes": 1912159006,
+      "crc32": "1bfcc652",
+      "filename_category": "forecast_like_name"
+    }
+  ],
+  "filename_counts": {
+    "receipt_like_name": 0,
+    "catalog_like_name": 0,
+    "forecast_like_name": 56,
+    "other": 8
+  },
+  "receipt_evidence_authenticated": false,
+  "catalog_provenance_authenticated": false,
+  "tail_sha256": "ec4be95ff3e14bdf20105343f866388cd9940b01141fa4191e0ce137b0b58e11",
+  "http_requests": 3,
+  "response_body_bytes": 65536
+}
