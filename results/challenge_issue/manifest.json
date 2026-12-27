@@ -1,0 +1,18 @@
+{
+  "outputs": {
+    "fit.json": "4c78cb03595d235b5ab9f3f11456040b8e7b77061cd028da787e132fcaadcd8b",
+    "report_changes.csv": "c7c1fbf5d0760e5f7fe6839ee61ed8bb280bcdbf1f353bb3cac209a51ae61b66",
+    "revisions.csv": "383020b518b6ba554228779b43a52d695c1ee6e02b0104d718fe4c03aee8fdee",
+    "summary.csv": "b4bb779d510144cb636700003db6d43f4366549d0457d41f4f0cb5219f5e9751",
+    "weeks.csv": "23a5c68f8a576be8c96b9c08aa06230dbbee47cce69310a693c9f29f3acba3e4"
+  },
+  "sources": {
+    "challenge_issue/PROTOCOL.md": "9660a0eabda5be571ccf94c93077dab0515ac4fc8ba128a64f2b87b5d4aac156",
+    "challenge_issue/report.py": "5294c81b515b495b1d90150e4515a08e136423679731fdb0b1533dbaae9734c0",
+    "challenge_issue/run.py": "301c96ea36cdf92faddc6eaeb4a1c89f1989f97077215db064f29d876462440c",
+    "challenge_replication/refit.py": "76ebc9631eb20ac0c631f06442be311aa74b4e62278d550a7df204e7791f8c71",
+    "challenge_rolling/run.py": "2b1caa1b69192bd9349bdaab58df97e74a8dddfe9e41525dd3da6c1a06b0a823",
+    "forecast_v54/confirmation.csv": "a836e2ed28805b7556e3d14843691aa9a5828d284033d7e0dff925b5ced0fe81",
+    "forecast_v54/releases.csv": "7a94ded1fc73aad8c9836f7ea144fd8926c51b7a6c2f19ae9ef157a889a3ca85"
+  }
+}

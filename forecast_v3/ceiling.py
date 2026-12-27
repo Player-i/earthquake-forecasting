@@ -140,16 +140,26 @@ def sample_controls(g, zd, ex, T1, T2, delay, r, rng, max_tries=200):
     # background: component by in-zone weight, Gaussian offset, keep in-zone points
     sd = np.sqrt(bm["bw_sq"])
     out_t, out_la, out_lo = [], [], []
-    need = nb
-    p = wb / wb.sum()
-    tries = 0
-    while need > 0 and tries < max_tries:
-        j = rng.choice(p.size, size=need, p=p)
-        la = bm["la"][j] + rng.normal(0, sd, need) / 111.195
-        lo = bm["lo"][j] + rng.normal(0, sd, need) / (111.195 * np.cos(np.radians(bm["la"][j])))
-        keep = _in_poly(poly, la, lo)
-        out_la.append(la[keep]); out_lo.append(lo[keep]); out_t.append(rng.uniform(T1, T2, int(keep.sum())))
-        need -= int(keep.sum()); tries += 1
+    if nb:
+        # wb already includes each Gaussian's in-zone fraction. Redraw offsets
+        # for rejected points while keeping the chosen component fixed.
+        j = rng.choice(wb.size, size=nb, p=wb / wb.sum())
+        la = np.empty(nb)
+        lo = np.empty(nb)
+        todo = np.arange(nb)
+        for _ in range(max_tries):
+            jj = j[todo]
+            la[todo] = bm["la"][jj] + rng.normal(0, sd, todo.size) / 111.195
+            lo[todo] = bm["lo"][jj] + rng.normal(0, sd, todo.size) / (111.195 * np.cos(np.radians(bm["la"][jj])))
+            keep = _in_poly(poly, la[todo], lo[todo])
+            todo = todo[~keep]
+            if not todo.size:
+                break
+        if todo.size:
+            raise RuntimeError(f"Failed to place {todo.size} background controls in the zone after {max_tries} tries")
+        out_la.append(la)
+        out_lo.append(lo)
+        out_t.append(rng.uniform(T1, T2, nb))
     # triggered: parent by expected count, time from its truncated kernel, place from its distance kernel
     counts = rng.multinomial(nt, E / Ltr) if Ltr > 0 else np.zeros(E.size, int)
     par_ = np.nonzero(counts)[0]

@@ -1,0 +1,93 @@
+{
+  "calibration_offsets": [
+    0.09540726044448006,
+    0.09634630701605705,
+    0.10095326658959933,
+    0.09707558074567411,
+    0.09521130532648933,
+    0.09818605782154925
+  ],
+  "continuation_blocks": 12,
+  "dataset": "SCEDC_30",
+  "draws": {
+    "104": [
+      7053,
+      911
+    ],
+    "93001": [
+      28212,
+      3642
+    ],
+    "93002": [
+      28212,
+      3642
+    ],
+    "93003": [
+      28212,
+      3642
+    ],
+    "93004": [
+      28212,
+      3642
+    ]
+  },
+  "historical_blocks": 74,
+  "inputs": {
+    ".cache/forecast_v4/npp_bench/repo/Datasets/ComCat/ComCat_catalog.csv": "5380f71c826e0026634f4e044e18fcbc3e755dd041a031fbc72853e29a748c98",
+    ".cache/forecast_v4/npp_bench/repo/Datasets/ComCat/california_shape.npy": "ef0346ad838fb35a3ac2f95bf22d97280ebef05f8647b4ebe51aebb9e688768c",
+    ".cache/forecast_v4/npp_bench/repo/Datasets/QTM/SaltonSea_catalog.csv": "4430d653d163f1eea85767a3258f5b71ee3e6496a875810ca0ea3f113421b072",
+    ".cache/forecast_v4/npp_bench/repo/Datasets/QTM/SaltonSea_shape.npy": "18a31dd72fd689db71ec61b3856fa95e6d4aa9b743ba98e05c523de6826d3c1d",
+    ".cache/forecast_v4/npp_bench/repo/Datasets/QTM/SanJac_catalog.csv": "611c18758e2e3b5f7dd703d86ccbbd8b49eff06fe1a2fede2943c807475c877f",
+    ".cache/forecast_v4/npp_bench/repo/Datasets/QTM/SanJac_shape.npy": "49aadf8446ec49e3a79551212959bda3f208e3b7ffd5a648cd09bbcf3b637a17",
+    ".cache/forecast_v4/npp_bench/repo/Datasets/SCEDC/SCEDC_catalog.csv": "6893ee79594672caf5a0629e59804b01e29177cd0f369a0aeb007a44962bb2b8",
+    ".cache/forecast_v4/npp_bench/repo/Datasets/SCEDC/SCEDC_shape.npy": "cef0c4dc75c897f6c3f134dab2c22e0928614b94f9ec157feaddbc357e29ffc2",
+    ".cache/forecast_v4/npp_bench/repo/Datasets/WHITE/WHITE_catalog.csv": "b5cbd405e9678f0b9cfd3091923460a23633d1b2888f3f297227f0ddaa86666c",
+    ".cache/forecast_v4/npp_bench/repo/Datasets/WHITE/WHITE_shape.npy": "d52ebad7d658a5d76402fe3ea8428df01d04111df279a5417fa86c72b9623fef",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/ComCat_25.json": "86d41f722637c154487f73d5cf2aa8859b689ecab3f82b67110fad8042e8df23",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SCEDC_20.json": "dd9ea4d4cb57f68302cd1ecded90211f39a3ee5df48e0ed2ee0c20ce4fc0d51b",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SCEDC_25.json": "3d5dfc7c9b6aacb94752296956a73bb13723e38c4b0375ee162238b07157a0c8",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SCEDC_30.json": "80f24a551bd1ce78fdff7441f8492b71fa09ab2ce1c413e2d67aa37167b15dde",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SaltonSea_10.json": "92c0406d793686cd9cb7ac37009cca02cc1e78960eaeb3e7dda95c995757376a",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/SanJac_10.json": "1a5108b210ac486c521d1453fd7e1a7ef147d3679ba8c8974c4404f46e24dc69",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/config/WHITE_06.json": "c16f0fb5916c6bca2066aa33d83987d1d2a6ac262cbcb3761e9700ee49d48480",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_ComCat_25/augmented_catalog.csv": "80c8c5972fa75d2ed3be3e46a194e6f675e1a00e2ca8f72b77489db455eabd16",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_ComCat_25/ll_scores.json": "aeb1d55e03d4e55e6ee64cbbcd8b9343e9e28c8bf47f8ae1a276c5d3cce325d7",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_ComCat_25/parameters_0.json": "90c19386be2d11aa590a6380dc7ef327a367afa2c4d3869e63f957d34456df65",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_20/ll_scores.json": "0b3848fe9b1c4dba3e50067d39acf5ae21c60a9e2d1a774c183292e631396125",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_20/parameters_0.json": "a5c6724499b4e335408d53a7088e8f5bd7c93371679290d0f426454c0e48e1c1",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_25/ll_scores.json": "956b275a14abce2879f4da9f8189ee3ed0b002ca33f22aa6a698cb1eb1888595",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_25/parameters_0.json": "0cad569337ef46fb7a5f3005cbe1a82874955dd5e39d849d243c02eb84251acb",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_30/ll_scores.json": "0d1dce5bdab230e37a48375e4a4e9f247ff7f2ee27539dea1773e96af1b8b77c",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SCEDC_30/parameters_0.json": "5b34c0d9db80682e6852aae2646d824c1554c650facd7c4a7cdc2ffbf647fdd9",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SaltonSea_10/ll_scores.json": "628d4c2e316ebb4456cc687fd7a1c589218ae2a22a264b8c839aaffb7a26ef8b",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SaltonSea_10/parameters_0.json": "48177b379ede834c6755048d0ca5e73879274681b95e9aed5e1a5199a18678d6",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SanJac_10/ll_scores.json": "be808794ab7c2b064e6953e3d0ef6ff9bb41e59f284cbcebacbdc3452b070ebe",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_SanJac_10/parameters_0.json": "c02fb77f62e471eebc5c818d46f915657bdcb719b835a5ac5ffbdb6ef032ffe6",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_WHITE_06/ll_scores.json": "95be70f54ce00366e5d521f8b8c2e8f34f87e9d006243eb28bbbbbe875e71039",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/ETAS/output_data_WHITE_06/parameters_0.json": "48f9a203f2f4ae9297056b4434cf5512e88fb355d510d6de65fdf8d5f6a8f7f4",
+    ".cache/forecast_v4/npp_bench/repo/Experiments/out_metrics.csv": "f53a72b106017be272fe14d89d9c26c3f14cbee8630865ed9317b3e91befb1dd"
+  },
+  "quadrature": {
+    "adaptive": {
+      "background_order": 6,
+      "checked": 128,
+      "clipped": 0,
+      "max_log_change": 1.0144910767159015e-05,
+      "trigger_order": 2
+    },
+    "regional": {
+      "background_order": 6,
+      "checked": 128,
+      "clipped": 0,
+      "max_log_change": 6.643771536485019e-06,
+      "trigger_order": 2
+    },
+    "supplied": {
+      "background_order": 6,
+      "checked": 128,
+      "clipped": 0,
+      "max_log_change": 6.410460214159956e-06,
+      "trigger_order": 2
+    }
+  }
+}

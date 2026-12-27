@@ -11,9 +11,9 @@ For one catalog and replicate:
 3. run the frozen recipe end to end (run_npp.main: G candidates on train, choices on validation, refit on
    train + validation, test scored once), its outputs under runs/<catalog>_rep<r>/;
 4. score the true model on the same simulated test window (region convention) as an oracle;
-5. append one row to null_test.csv.
+5. append one row to <workdir>/.cache/audit/null/null_test.csv. Run replicates sequentially.
 
-Run-time replacements in the frozen modules (no file is edited): npp.load returns the simulated catalog,
+Run-time replacements in the checked-out modules (no file is edited): npp.load returns the simulated catalog,
 run_npp.neural_scores returns a placeholder (no published neural scores for simulated data), run_npp.N_SUB is set
 to n_sub (it only sets how many test quakes enter the tll/sll split; totals and gains do not use it).
 """
@@ -28,17 +28,16 @@ import time
 import numpy as np
 import pandas as pd
 
-NULL = REPO_ROOT + "/audit/null"
-FROZEN = f"{NULL}/frozen"
-CSV = f"{NULL}/null_test.csv"
-EF_PKG = f"{NULL}/etasfast_pkg"          # hash-checked copy of etasfast (package, csrc, build.sh)
+# Use the checked-out code. Record the revision separately when publishing results.
+FROZEN = os.path.abspath(os.path.join(REPO_ROOT, "forecast_v4", "npp"))
+EF_PKG = os.path.abspath(os.path.join(REPO_ROOT, "etasfast"))
 sys.dont_write_bytecode = True
 for _p in (EF_PKG, FROZEN):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 import etasfast as ef  # noqa: E402  imported first, so npp.Base's own etasfast import reuses this copy
-import npp  # noqa: E402  frozen copy
-import run_npp  # noqa: E402  frozen copy (reuses the npp module above)
+import npp  # noqa: E402  checked-out copy
+import run_npp  # noqa: E402  checked-out copy (reuses the npp module above)
 
 assert os.path.abspath(ef.__file__).startswith(EF_PKG), ef.__file__
 assert os.path.dirname(os.path.abspath(npp.__file__)) == FROZEN, npp.__file__
@@ -114,6 +113,10 @@ def _neural_placeholder(W, name):
 
 def run_one(name, rep, seed, W, n_sub=250, max_redraws=6):
     t0 = time.time()
+    if name not in npp.DATASETS:
+        raise ValueError(f"Unknown dataset {name}")
+    NULL = os.path.join(W, ".cache", "audit", "null")
+    CSV = os.path.join(NULL, "null_test.csv")
     dat = REAL_LOAD(W, name)
     dm = float(dat["cfg"]["delta_m"])
     m_cap = float(dat["m"].max()) + dm / 2
@@ -145,7 +148,7 @@ def run_one(name, rep, seed, W, n_sub=250, max_redraws=6):
     sim["scores"] = {"ETAS": dict(nan3), "Poisson": dict(nan3)}
     sim["test_idx"] = np.nonzero((t >= dat["T_test"]) & (t < dat["T_end"]))[0]
     Wrun = f"{NULL}/runs/{name}_rep{rep}"
-    os.makedirs(f"{Wrun}/.cache/forecast_v4/npp_bench", exist_ok=True)
+    os.makedirs(f"{Wrun}/.cache/forecast_v4/npp_bench", exist_ok=False)
     np.savez(f"{Wrun}/simulated_catalog.npz", t=t, la=la, lo=lo, m=m)
     json.dump(dict(seed=seed, redraws=redraws, draw_sizes=sizes, m_cap=m_cap, theta_refit=theta,
                    theta_true=dat["par"]["final_parameters"], fit=fit_info, windows=win),

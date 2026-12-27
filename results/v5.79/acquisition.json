@@ -1,0 +1,12 @@
+{
+  "assessment_score": null,
+  "elapsed_seconds": 27.227,
+  "error": "The read operation timed out",
+  "error_type": "TimeoutError",
+  "http_requests": 2,
+  "member": "hdf5_files/ETAS_DROneDayMd2.95_1day.hdf5",
+  "ok": false,
+  "response_body_bytes": 0,
+  "source": "https://zenodo.org/records/15076187/files/Next_day_CSEP_database.zip",
+  "stage": "central_directory"
+}

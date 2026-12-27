@@ -1,0 +1,22 @@
+{
+  "input_sha256": {
+    "configs/SCEDC_30_deep_stpp_seed_1553.yaml": "a8ac94851376232b360651034718ba0771ff3e8be5933c6875862778aa6c7c1e",
+    "src/models/lightning/deep_stpp.py": "a95c5d5918e116a48da62cc8bf4aaab07962d3e0c3ab1c3af3188fd8e6476f46"
+  },
+  "model": "Deep-STPP",
+  "numpy": "2.3.5",
+  "outputs": {
+    "blocks.csv": "35ce2c5de57885393204e7fdd25b0600a40d95c0ba23c84a3621de8a78466629",
+    "training.json": "59f16df5c005dde0c7b3f7879768a4210efee923c28380a80fbb1564adce863f"
+  },
+  "panel_sha256": "b081557fb769b4322ee413b649f6f17cebbd90ba24d63d699bd19eae97600b3f",
+  "scipy": "1.17.0",
+  "sources": {
+    "deep.py": "e18af53fa0fc79f78b1be46ad73d5561a2a8efce26faffc2d108b5e086005d9a",
+    "deep_assess.py": "09d0648298828605cd11492d27b904c97bc9b53b2edec0bbed35588e4611a432",
+    "deep_likelihood.py": "61310606d33a348dd52144db2aad423b2220e63fe5e4725e7eb5f12924722237",
+    "deep_prepare.py": "c976cb91515702f7522e6272536b79aee22cdfd829901510ddf9504039a7354f"
+  },
+  "torch": "2.9.1+cpu",
+  "upstream": "25aec04f9f9ce38c852a310970a7181e09701462"
+}

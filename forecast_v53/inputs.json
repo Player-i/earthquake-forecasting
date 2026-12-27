@@ -1,0 +1,426 @@
+[
+  {
+    "event": "ci15296281",
+    "name": "Anza",
+    "split": "calibration",
+    "time": "2013-03-11T16:56:06.060Z",
+    "mag": 4.7,
+    "template": {
+      "id": "ci11273498",
+      "time": "2013-03-27T17:50:29.130Z",
+      "lat": 33.4953333,
+      "lon": -116.4445,
+      "depth": 6.957,
+      "mag": 3.41
+    },
+    "sites": {
+      "DNR": {
+        "lat": 33.56667,
+        "lon": -116.63056,
+        "distance": 17.571,
+        "pick": "2013-03-27T17:50:32.78",
+        "mode": "manual",
+        "sha256": {
+          "post": "97096978c937c822e10f3ef0aff3fada8ab645a5e3913aeadbaa7536a00dd521",
+          "control": "f53cce9a8c09fb82478c35b5f2eca6c737b768c835f07d2c79ba0d290aefebeb",
+          "tpl": "9b78fc4d1000003d29e40c6187c334047db59d4e1adb5d8134e3a5bd50295a59"
+        }
+      },
+      "PMD": {
+        "lat": 33.64785,
+        "lon": -116.37769,
+        "distance": 17.966,
+        "pick": "2013-03-27T17:50:32.18",
+        "mode": "manual",
+        "sha256": {
+          "post": "5d2aadcd5bf1c3d51d965930231b38b40f98c943cf133f026812a09a717170d8",
+          "control": "1aca3f429dc798f9159b586e3c01fd52fe49e25c5d8e854bb5830af9648ad643",
+          "tpl": "28efa286fe287ead01ecbbc586faf3fa38065caff92d61ef17a49b7e503958b3"
+        }
+      },
+      "TOR": {
+        "lat": 33.57526,
+        "lon": -116.22584,
+        "distance": 23.061,
+        "pick": "2013-03-27T17:50:32.91",
+        "mode": "manual",
+        "sha256": {
+          "post": "e1f1e8733fb3f61affae1d7dfb85f8e0adbe158ab6b13583626ea371ed54da15",
+          "control": "5e332ae3edb7905b97d5d4aa62e3c31b02c9b379163f1b1273279a599989c74b",
+          "tpl": "f5bad04cb832c938394a84250779b0392facf5e77cf986a2745cf395094a6d3c"
+        }
+      }
+    }
+  },
+  {
+    "event": "ci15481673",
+    "name": "La Habra",
+    "split": "calibration",
+    "time": "2014-03-29T04:09:42.170Z",
+    "mag": 5.1,
+    "template": {
+      "id": "ci37281712",
+      "time": "2014-10-23T22:35:58.180Z",
+      "lat": 33.9275,
+      "lon": -117.9013333,
+      "depth": 4.185,
+      "mag": 2.91
+    },
+    "sites": {
+      "BRE": {
+        "lat": 33.80776,
+        "lon": -117.98116,
+        "distance": 15.127,
+        "pick": "2014-10-23T22:36:01.78",
+        "mode": "manual",
+        "sha256": {
+          "post": "ca3b048072474a0826a81dbbd5ac4435928578890c26e00e2a8144d2ed362484",
+          "control": "622a82d64c15ca0b45c9ccd5c54090e0066038670694e601538d7246d5c4b727",
+          "tpl": "2377ba3e5b703ad6e9858a3d932202ac3eeaca66a38a9e22dc03c8dd9d2001ef"
+        }
+      },
+      "SRN": {
+        "lat": 33.82854,
+        "lon": -117.78938,
+        "distance": 16.434,
+        "pick": "2014-10-23T22:36:01.34",
+        "mode": "automatic",
+        "sha256": {
+          "post": "10e652f798cb5b69001f425db94caf0a8cc765d45fe77e93b5f92a00cb1f05e7",
+          "control": "7b7de3319b51a2b91fa8369c53b79f742ee98c9c1279dc9b41eb409d2fb60c32",
+          "tpl": "297a2fe7b419b0c447acf4ec7e7b0c4babe6d080a46e62d19f23d004f0ad67dd"
+        }
+      },
+      "PSR": {
+        "lat": 34.09181,
+        "lon": -117.80709,
+        "distance": 20.35,
+        "pick": "2014-10-23T22:36:01.77",
+        "mode": "automatic",
+        "sha256": {
+          "post": "4abfeff5b59d87dd89df802f00d404bc8e0c3832814875538e536bc4e2e46fdb",
+          "control": "7a8f62dce9ba34a0ad6bc2654df9342d6689fc81aac1cb74ace83ef9256a6085",
+          "tpl": "d10b50bb1a3815c15eeb42eb84cd66529d63e0d6ab8988013a1bf76e74f5d27f"
+        }
+      }
+    }
+  },
+  {
+    "event": "ci37374687",
+    "name": "Borrego Springs",
+    "split": "calibration",
+    "time": "2016-06-10T08:04:38.700Z",
+    "mag": 5.19,
+    "template": {
+      "id": "ci37384655",
+      "time": "2016-06-12T23:19:27.480Z",
+      "lat": 33.4685,
+      "lon": -116.4366667,
+      "depth": 11.76,
+      "mag": 2.9
+    },
+    "sites": {
+      "SLH": {
+        "lat": 33.19269,
+        "lon": -116.25399,
+        "distance": 31.835,
+        "pick": "2016-06-12T23:19:33.86",
+        "mode": "manual",
+        "sha256": {
+          "post": "99452e3d78dfc262ea1e60a3ba9c5fa8786d2f715584dc3dbbfb7fa2606bd1e7",
+          "control": "45758cb0395f13003355768993981a299445ba6364758091f21ce06c622f6618",
+          "tpl": "f0aa71f1b3fe374a53fb5fca6257b4742ea4f96cb0c5871e159a4d6804141205"
+        }
+      },
+      "MTG": {
+        "lat": 33.19915,
+        "lon": -116.64727,
+        "distance": 32.094,
+        "pick": "2016-06-12T23:19:33.93",
+        "mode": "manual",
+        "sha256": {
+          "post": "74539dc5fda9f2a20382085a762076b494015a2297092ba2693558f269aec76a",
+          "control": "d0f0a76f21605f4bbd2aad49579025fc5ae094ade2f99081bedb4b0706e74ce8",
+          "tpl": "48839a81aa555fa4cc01eebc19be9a9270d2d621f1a7c69b90cc2adb6405590a"
+        }
+      },
+      "LKH": {
+        "lat": 33.23598,
+        "lon": -116.75876,
+        "distance": 36.566,
+        "pick": "2016-06-12T23:19:34.69",
+        "mode": "manual",
+        "sha256": {
+          "post": "6b358fb5853d05f0492924f368bf57ab6eb738e9f706644e40569e03c1ca635d",
+          "control": "aedc0182904cdc0ba6ba42e0f9cd42c750fffea653001206baa0deaaa7b30eb7",
+          "tpl": "30b3d2b40c38e3fd73c7f2b686fa120f874818829942cf175d72bd72298e11e8"
+        }
+      }
+    }
+  },
+  {
+    "event": "ci38167848",
+    "name": "Cabazon",
+    "split": "calibration",
+    "time": "2018-05-08T11:49:34.020Z",
+    "mag": 4.49,
+    "template": {
+      "id": "ci37976120",
+      "time": "2017-08-17T14:10:55.050Z",
+      "lat": 33.9933333,
+      "lon": -116.8011667,
+      "depth": 16.81,
+      "mag": 3.14
+    },
+    "sites": {
+      "MSC": {
+        "lat": 34.03852,
+        "lon": -116.64795,
+        "distance": 12.408,
+        "pick": "2017-08-17T14:10:58.83",
+        "mode": "manual",
+        "sha256": {
+          "post": "c5e006fd00a33d7ac82b20964315cd8cef512394b8bba1f9ff34cd87eb3616ec",
+          "control": "ef2292b3b7aed47f0034847b05371680e51c3bf9381cfd62ad2568b98df8eb07",
+          "tpl": "f8cae7e72d92055cb64a765a67bedd7d55e40ab260a6232ea2e16958e29556ae"
+        }
+      },
+      "SLR": {
+        "lat": 33.83359,
+        "lon": -116.79737,
+        "distance": 20.349,
+        "pick": "2017-08-17T14:10:59.20",
+        "mode": "manual",
+        "sha256": {
+          "post": "1e0e681f211b285e5ed12daddbe183cd842e99aa600e79bf701e97221ddc3a40",
+          "control": "09801b4e5b4f907fabf4443dc059f9190d7ba9163699aec7ddd4160c4c46d9a0",
+          "tpl": "e1b37c0c2fe1be01e5bea6ab855d10637e9432da223b1722ba7f8cb5f723ba38"
+        }
+      },
+      "DEV": {
+        "lat": 33.93597,
+        "lon": -116.57794,
+        "distance": 20.643,
+        "pick": "2017-08-17T14:10:59.70",
+        "mode": "manual",
+        "sha256": {
+          "post": "239d45862285ecf968c695794034fe3c7c92e9665e667a0b568df10f1c54dda8",
+          "control": "747d0756f882d2a26ce24beff6ced8cc3d8ef91f947426743440cfb07e6af193",
+          "tpl": "f9bbf24860dd3edf1a773fd27a9b380462ad5c5a237b34a94c83e68b951e61c2"
+        }
+      }
+    }
+  },
+  {
+    "event": "ci38457511",
+    "name": "Ridgecrest",
+    "split": "test",
+    "time": "2019-07-06T03:19:53.040Z",
+    "mag": 7.1,
+    "template": {
+      "id": "ci38905359",
+      "time": "2019-10-18T05:34:54.010Z",
+      "lat": 35.7775,
+      "lon": -117.5878333,
+      "depth": 10.19,
+      "mag": 3.76
+    },
+    "sites": {
+      "TOW2": {
+        "lat": 35.80856,
+        "lon": -117.76488,
+        "distance": 15.548,
+        "pick": "2019-10-18T05:34:57.71",
+        "mode": "manual",
+        "sha256": {
+          "post": "b64e11e2622a072681a9d41501dc9045407f45ad96b2ddf6fae65c6178b47628",
+          "control": "bc11854ea4f0de0c73f0d6ec4954795735166646e31243bfa4a116ccf46eafea",
+          "tpl": "b9914e089e42a83bedd3e00d1019432080e26d71d1e2f25819361d469a11001f"
+        }
+      },
+      "SRT": {
+        "lat": 35.69235,
+        "lon": -117.75051,
+        "distance": 16.125,
+        "pick": "2019-10-18T05:34:57.84",
+        "mode": "manual",
+        "sha256": {
+          "post": "9207f31e6b9549af88cfab730c11f0c5af0464bbe5a5d2493f1828d552c90d2d",
+          "control": "d0ded17fd8a1b509813e3f8772b6e5efdf21883da1344b4621ee89f32907fa7f",
+          "tpl": "289eab22438e61c78ae6f95b0a531bbf069d3aa4273ff79cd1acf139b4953a9e"
+        }
+      },
+      "WRC2": {
+        "lat": 35.9479,
+        "lon": -117.65038,
+        "distance": 20.363,
+        "pick": "2019-10-18T05:34:57.83",
+        "mode": "manual",
+        "sha256": {
+          "post": "dcaaf0d6956a297605e0847a625ac1ca7ab211698451b3f3e4da98df5f430f69",
+          "control": "aafd97e0cf4c411e52bce327fa5533838365e587e3ebf47c0154edff8e563126",
+          "tpl": "7f96e91f021649ed187eacb96a3af78d3861a8c4bf7724da609e7f008c76872f"
+        }
+      }
+    }
+  },
+  {
+    "event": "ci38695658",
+    "name": "South El Monte",
+    "split": "test",
+    "time": "2020-09-19T06:38:46.930Z",
+    "mag": 4.54,
+    "template": {
+      "id": "ci39597271",
+      "time": "2021-04-01T12:52:52.740Z",
+      "lat": 33.9841667,
+      "lon": -118.2136667,
+      "depth": 13.49,
+      "mag": 2.95
+    },
+    "sites": {
+      "WTT2": {
+        "lat": 33.94867,
+        "lon": -118.25539,
+        "distance": 18.985,
+        "pick": "2021-04-01T12:52:55.50",
+        "mode": "manual",
+        "sha256": {
+          "post": "76a7aeccd637c6fbba4194f8381c78caed2edd581db7df97e00781cc9633a3ea",
+          "control": "a378951f2452b5e1ef7e005c75a3c9bc151b8ad1ef02d61d2e22efbe449013f7",
+          "tpl": "49911515bb5ec26bdf7331bedf2656209100ee846c01b14c5cf291963b261089"
+        }
+      },
+      "USC": {
+        "lat": 34.01919,
+        "lon": -118.28631,
+        "distance": 19.13,
+        "pick": "2021-04-01T12:52:55.59",
+        "mode": "manual",
+        "sha256": {
+          "post": "bb7cb32b5b6c9fa61f4c08e648466fcd9c2a386a79ad260eaa0ff6a4ab6f381c",
+          "control": "b0370515be3bde5b5a4906d73b5c45dd1f1864935e000b053f6db2fdcf1bc7b8",
+          "tpl": "49914a6c5171ae608c4b8e8a40b956841494341a3d6f95443b420a3ed4f68aaa"
+        }
+      },
+      "JPLS": {
+        "lat": 34.2053,
+        "lon": -118.17368,
+        "distance": 20.502,
+        "pick": "2021-04-01T12:52:57.25",
+        "mode": "manual",
+        "sha256": {
+          "post": "0e6e55fd47cabbde8677092cc8c5312680484a90fed34460a6530a3f63f2c080",
+          "control": "40233e9bde6bf253703485ad640bee1674b05c8ea9f4b676b0165fa1da95c4db",
+          "tpl": "96e3506733eecf73979bb9678b4e2e7c1aa0fa8de4770f50f7236611d22c900f"
+        }
+      }
+    }
+  },
+  {
+    "event": "ci40865184",
+    "name": "Lamont",
+    "split": "test",
+    "time": "2024-08-07T04:09:56.760Z",
+    "mag": 5.22,
+    "template": {
+      "id": "ci40809680",
+      "time": "2024-06-25T01:04:55.870Z",
+      "lat": 35.1071667,
+      "lon": -119.0965,
+      "depth": 13.48,
+      "mag": 3.44
+    },
+    "sites": {
+      "CVW": {
+        "lat": 34.92217,
+        "lon": -118.93913,
+        "distance": 25.275,
+        "pick": "2024-06-25T01:05:01.06",
+        "mode": "manual",
+        "sha256": {
+          "post": "21a5e8f4f5cbce506c0a8b555e652b1a3a8223e9bec252f0f1cb701178a2d3ae",
+          "control": "34b700f08a52c72e00e4e3f76580e33d1b2856ae233f95b04545ec7d3b0ca539",
+          "tpl": "58255140e6661e0a0b4f565ab9e06fe0955fd5900db298375c262a7e100e4124"
+        }
+      },
+      "MPI": {
+        "lat": 34.81258,
+        "lon": -119.1453,
+        "distance": 33.256,
+        "pick": "2024-06-25T01:05:01.65",
+        "mode": "automatic",
+        "sha256": {
+          "post": "73d2b28f38d884bdaee3521e72c54f8545741c12f0c6e9f5ca52021f2f43a95a",
+          "control": "ae078a9f9c61cc09ecc9c025f692ac4148bc1e699b19d661690e42f7a850786e",
+          "tpl": "818f04c3bf2f87e6d02072f5d547a8b6707c0866c2af8165d4cd5137b9f69034"
+        }
+      },
+      "TEJ": {
+        "lat": 35.23107,
+        "lon": -118.68878,
+        "distance": 39.486,
+        "pick": "2024-06-25T01:05:02.79",
+        "mode": "manual",
+        "sha256": {
+          "post": "2a8feadfcb1a0016995cfe87ade56686028c6fca30ce18b0ba7833bd03b39cc3",
+          "control": "5c200ab326bc65e5853e35dcc863144a2d9446bcbefd63ff6d68a8d028151385",
+          "tpl": "c5d5bbe0ccd04dcf18911a2f1adf50448b9837e81f879a2f6fe4e283818a813b"
+        }
+      }
+    }
+  },
+  {
+    "event": "ci40731623",
+    "name": "Malibu",
+    "split": "test",
+    "time": "2024-09-12T14:28:21.610Z",
+    "mag": 4.712,
+    "template": {
+      "id": "ci40734823",
+      "time": "2024-09-16T11:22:08.190Z",
+      "lat": 34.0596667,
+      "lon": -118.8116667,
+      "depth": 10.9,
+      "mag": 3.7
+    },
+    "sites": {
+      "CHK": {
+        "lat": 34.067135,
+        "lon": -118.971181,
+        "distance": 14.678,
+        "pick": "2024-09-16T11:22:11.08",
+        "mode": "manual",
+        "sha256": {
+          "post": "8b20eefa0d08e2cc89f05e98f2244be50004b005405c0538e5d4945eeb90d324",
+          "control": "b69888d193f8179ef335fdf5d5221719b3cd5a562be243e2b7e24bdc9177b90e",
+          "tpl": "60383f25f9f5fb0cec757642ed0b4105322512ba40d5c6a0642f749944056104"
+        }
+      },
+      "WSS": {
+        "lat": 34.1717,
+        "lon": -118.64971,
+        "distance": 19.756,
+        "pick": "2024-09-16T11:22:12.11",
+        "mode": "automatic",
+        "sha256": {
+          "post": "1cc5dcca57973eab647fb679a2152bfed4386f61b35c50065ac8e0ffaaa6dc2b",
+          "control": "643ac2b5e96ae19edc678556473d9f0928b13df20c8991e671f5435a4faa19e8",
+          "tpl": "163e400814e7ad7af2ef2d83fc36b9dc6cda2e583d4e31d0b6be63444d65bedc"
+        }
+      },
+      "BLC": {
+        "lat": 34.24356,
+        "lon": -118.67312,
+        "distance": 24.466,
+        "pick": "2024-09-16T11:22:12.69",
+        "mode": "manual",
+        "sha256": {
+          "post": "454684ad507df0697cb46b3f544aab4f44966a6b5b0e3f7457d425b47bb5739e",
+          "control": "c16b89473e1542017f0337286c005f53c189b017276fa775c3df048b3addb8fe",
+          "tpl": "e9151642d70845b5404db0bb68bbcf61fce2cb669aaa1898a818dcfe94d816b8"
+        }
+      }
+    }
+  }
+]

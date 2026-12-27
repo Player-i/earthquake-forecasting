@@ -34,6 +34,12 @@ def log(msg, t0=[time.time()]):
 def main(W, name):
     out_dir = f"{W}/.cache/forecast_v4/npp_bench"
     s5 = f"{out_dir}/step5"
+    required = (f"{out_dir}/results_{name}.csv", f"{out_dir}/blocks_{name}.npz",
+                f"{out_dir}/results_frozen_{name}.csv", f"{s5}/{name}_v3test.npz")
+    missing = [p for p in required if not os.path.isfile(p)]
+    if missing:
+        raise FileNotFoundError(f"Missing {missing}. Run run_npp.py, run_free.py and "
+                                f"rescore_frozen.py for {name} first and wait for each to finish.")
     dat = npp.load(W, name)
     cfg = dat["cfg"]
     T_va, T_te = dat["T_val"], dat["T_test"]
@@ -64,10 +70,6 @@ def main(W, name):
     log(f"{name}: chosen k {kb}, floor {fb} km")
     Fa = ad.fit_adaptive(W, dat, cfg["timewindow_end"], kb, fb)
     Ba = ad.AdaptiveBase(dat, Fa)
-    # step 3 (rescore_frozen.py) writes these; it may still be running on the other core
-    while not (os.path.exists(f"{out_dir}/results_frozen_{name}.csv") and os.path.exists(f"{s5}/{name}_v3test.npz")):
-        time.sleep(20)
-    time.sleep(5)
     blk = np.load(f"{out_dir}/blocks_{name}.npz")
     edges, n_b = blk["edges"], blk["n_b"]
     te = run_free.test_terms(Ba, dat, edges)
