@@ -1,0 +1,8 @@
+{
+  "assessment_score": null,
+  "error": "WFS/FDSN event ID/day/native-bin mismatch",
+  "error_type": "ValueError",
+  "stage": "target_identity_membership",
+  "status": "blocked",
+  "target_values_read": true
+}
