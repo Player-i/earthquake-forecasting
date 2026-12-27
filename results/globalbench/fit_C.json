@@ -1,0 +1,117 @@
+{
+  "2009": {
+    "info": {
+      "b": 0.4,
+      "events": 8485,
+      "sampled_events": 3387,
+      "pairs_total": 7253550,
+      "pairs_used": 794847,
+      "sequences_sampled": 23,
+      "mu": 9.999999999999994e-08,
+      "n": 0.9458615840962724,
+      "alpha": 0.0,
+      "c": 0.039756206532511155,
+      "p": 1.3294081864613057,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 34,
+      "conditional_time_nll": -20547.03947456699
+    },
+    "cut": 0.95,
+    "nfit": 1671,
+    "nval": 487,
+    "last_training_end": 1228298400000
+  },
+  "2011": {
+    "info": {
+      "b": 0.4,
+      "events": 10045,
+      "sampled_events": 4244,
+      "pairs_total": 7535213,
+      "pairs_used": 792034,
+      "sequences_sampled": 39,
+      "mu": 9.999999999999994e-08,
+      "n": 0.9568705681479498,
+      "alpha": 0.0,
+      "c": 0.03470964854924544,
+      "p": 1.3005249095301403,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 33,
+      "conditional_time_nll": -22080.56943196581
+    },
+    "cut": 0.95,
+    "nfit": 2167,
+    "nval": 594,
+    "last_training_end": 1291392000000
+  },
+  "2013": {
+    "info": {
+      "b": 0.4,
+      "events": 11777,
+      "sampled_events": 4875,
+      "pairs_total": 7965394,
+      "pairs_used": 791519,
+      "sequences_sampled": 51,
+      "mu": 9.999999999999994e-08,
+      "n": 0.9529065218492085,
+      "alpha": 0.0,
+      "c": 0.03173200412677366,
+      "p": 1.3091280656358473,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 35,
+      "conditional_time_nll": -24813.885710304523
+    },
+    "cut": 0.95,
+    "nfit": 2766,
+    "nval": 634,
+    "last_training_end": 1354402800000
+  },
+  "2015": {
+    "info": {
+      "b": 0.4,
+      "events": 13033,
+      "sampled_events": 5487,
+      "pairs_total": 8137597,
+      "pairs_used": 791309,
+      "sequences_sampled": 69,
+      "mu": 9.999999999999994e-08,
+      "n": 0.9512344108069627,
+      "alpha": 0.0,
+      "c": 0.031382948486696545,
+      "p": 1.2931600965151935,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 34,
+      "conditional_time_nll": -25152.766810040488
+    },
+    "cut": 0.95,
+    "nfit": 3395,
+    "nval": 616,
+    "last_training_end": 1417561200000
+  },
+  "2017": {
+    "info": {
+      "b": 0.4,
+      "events": 14351,
+      "sampled_events": 6236,
+      "pairs_total": 8266585,
+      "pairs_used": 787761,
+      "sequences_sampled": 88,
+      "mu": 1.986474206819878e-05,
+      "n": 0.9833420033047191,
+      "alpha": 0.0,
+      "c": 0.02552222330010898,
+      "p": 1.2453022949157242,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 21,
+      "conditional_time_nll": -24955.883538132628
+    },
+    "cut": 0.95,
+    "nfit": 4037,
+    "nval": 0,
+    "last_training_end": 1480806000000
+  }
+}

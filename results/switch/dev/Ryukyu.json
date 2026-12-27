@@ -1,0 +1,23 @@
+{
+  "proxies": {
+    "Japan": 1.0
+  },
+  "params": {
+    "b": 0.8523232528737976,
+    "events": 131,
+    "sampled_events": 131,
+    "pairs_total": 3986,
+    "pairs_used": 3986,
+    "sequences_sampled": 0,
+    "mu": 0.007416066139979035,
+    "n": 0.99,
+    "alpha": 0.4871513948579287,
+    "c": 0.0032027714522771446,
+    "p": 1.0610783062881939,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 26,
+    "conditional_time_nll": 201.08612032738722
+  },
+  "n": 184
+}

@@ -1,0 +1,16 @@
+{
+  "weights": {
+    "A": {
+      "parent": 0.5,
+      "r07": 0.5
+    },
+    "K": {
+      "parent": 0.5,
+      "r07": 0.5
+    }
+  },
+  "hashes": {
+    "results/mechanics/plan.json": "36ceeb9fdc3fe2d967e6043bd2c5709a37aac9fa44acd0482c13e43605c69c14",
+    "results/mechanics/rounds.csv": "e36e6ef7bd8e52cb87d639db9415a3c9b9cefcb85141a41700bafe4f4f3450f9"
+  }
+}

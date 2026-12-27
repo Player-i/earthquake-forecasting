@@ -1,0 +1,26 @@
+{
+  "proxies": {
+    "Indonesia": 0.6036827070434564,
+    "Chile": 0.23903519581871663,
+    "Mexico": 0.15728209713782718
+  },
+  "params": {
+    "b": 0.4,
+    "events": 113,
+    "sampled_events": 113,
+    "pairs_total": 10149,
+    "pairs_used": 10149,
+    "sequences_sampled": 0,
+    "mu": 9.999999999999994e-08,
+    "n": 0.4963860668001612,
+    "alpha": 0.4392400867065617,
+    "c": 0.16736845264353353,
+    "p": 1.4889036082158733,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 28,
+    "conditional_time_nll": 64.45831126296017
+  },
+  "n": 163,
+  "training": "3519afe1060a0b4d70326830101301564e184c10492e07d47a7cde2149abbeed"
+}

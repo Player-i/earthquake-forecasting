@@ -1,0 +1,20 @@
+GPS deformation sources
+
+Verify local copies with sha256sum -c SHA256SUMS. The URLs pin the public GitHub mirrors. Dates below refer to the original scientific products, not to when mirrors were created. Byte identity to the originating agency archives has not been established.
+
+ITRF2000_GPS.SSC.txt and ITRF2000_GPS_ENU.csv
+Original solution described by Altamimi, Sillard and Boucher (2002), ITRF2000: A new release of the International Terrestrial Reference Frame for earth science applications, JGR, https://doi.org/10.1029/2001JB000561
+Agency reference https://itrf.ign.fr/en/solutions/ITRF2000
+Raw file https://raw.githubusercontent.com/zhufengGNSS/gpstools_0.6.4/2ab005dab90812cb38cf0784025bae85972668f5/gt_0.6.4/data/ITRF2000_GPS.SSC.txt
+This is a static GPS space geodesy solution. The coordinate epoch of 1997.0 does not represent the publication date or the end of the observation period. Use as a pre-2004 published field. Stations are sparse, particularly offshore, and a station velocity includes rigid plate motion. The raw file has 369 pairs of Cartesian position and velocity records in metres and metres/year. The conversion in convert_itrf.py keeps the last solution per DOMES identifier (361 distinct identifiers), computes geodetic latitude and longitude in degrees on GRS80, and rotates velocities to local east, north and up components in mm/year. The output sigmas also use mm/year. They assume zero cross-covariances because the table omits them. Some velocities have very large uncertainties. Four-character station codes can repeat.
+
+GSRM_average_strain_v2.1.txt
+GEM Foundation (2014), GEM Global Strain Rate Model version 2.1. Header gives release date 2014-03-01 and CC BY-NC-SA 3.0 Unported terms https://creativecommons.org/licenses/by-nc-sa/3.0/ . Preserve attribution, noncommercial and share-alike terms for adaptations. Raw source is unmodified.
+Kreemer, Blewitt and Klein (2014), A geodetic plate motion and Global Strain Rate Model, Geochemistry, Geophysics, Geosystems, https://doi.org/10.1002/2014GC005407
+Raw file https://raw.githubusercontent.com/jhtong33/GMT/1da9c260c09e25c258d41bb48885781582865a38/StrainRate/GSRM_average_strain_v2.1.txt
+145,086 strain grid entries in deforming regions, 0.2 degree latitude and 0.25 degree longitude spacing, header on line 25. Horizontal components and principal strain rates in nanostrain/year. This is a static, spatially modeled field constrained by geodetic velocities and tectonic assumptions. Grid values are not station observations. Do not use as an as-of predictor before release. Near oceanic spreading ridges the large strain rates reflect plate kinematics. Some reported standard deviations are zero. Treat unrepresented cells and uncertainty carefully.
+
+GPS_OK.gmt
+Supplementary 22,511 global station velocity rows, 18,440 unique reported coordinate pairs. Apparent Okhotsk-frame compilation associated with GSRM. Published sources in the last column include 2014 and undated UNR records. No release date in this file, and the mirror's script marks the Kreemer et al. 2014 attribution with a question mark. Exclude from strict historical cutoffs without independent verification. Longitudes use 0 to 360 degrees. The next columns are latitude, east, north, east and north standard errors (apparently mm/year), correlation, station and source.
+Raw file https://raw.githubusercontent.com/ericlindsey/stress-shadows/27674515031c0ed9503ae5ff250c613697ae34f0/japan/gps_data/GPS_OK.gmt
+Mirror documentation https://github.com/ericlindsey/stress-shadows/blob/27674515031c0ed9503ae5ff250c613697ae34f0/japan/setup_data_japan.m

@@ -1,0 +1,12 @@
+01 Gamma-Poisson Omori forecast with M4-only observations and a mainshock productivity prior
+02 Shrunk beta-binomial mark fraction from M3 and M4 counts times an Omori count forecast
+03 Temper the learned ETAS log odds for overconfidence with a magnitude-conditioned prior
+04 Bayesian reporting completeness uncertainty using observed magnitude counts
+05 Båth law maximum magnitude prior combined with aftershock decay
+06 Finite-volume or depth attenuation of the learned hazard
+07 Gutenberg-Richter slope inferred from the counts above M4 and M5
+08 Convex pooling with the raw ETAS forecast using evidence of activity
+09 Robust contamination model for unrelated background activity and swarms
+10 Two-regime short-lived versus persistent activity inferred from count evidence
+11 Magnitude-marked aftershock secondary triggering using counts M4 to M7
+12 Overdispersed predictive counts via gamma frailty around the original learned rate

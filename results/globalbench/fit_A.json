@@ -1,0 +1,117 @@
+{
+  "2009": {
+    "info": {
+      "b": 0.4979347409316414,
+      "events": 1921,
+      "sampled_events": 1921,
+      "pairs_total": 178574,
+      "pairs_used": 178574,
+      "sequences_sampled": 0,
+      "mu": 9.999999999999994e-08,
+      "n": 0.7301392800704227,
+      "alpha": 0.0,
+      "c": 0.08609436373167467,
+      "p": 1.4239283690787936,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 32,
+      "conditional_time_nll": 556.6223311838214
+    },
+    "cut": 2.95,
+    "nfit": 1671,
+    "nval": 487,
+    "last_training_end": 1228298400000
+  },
+  "2011": {
+    "info": {
+      "b": 0.46970743995802544,
+      "events": 2299,
+      "sampled_events": 2299,
+      "pairs_total": 191129,
+      "pairs_used": 191129,
+      "sequences_sampled": 0,
+      "mu": 9.999999999999994e-08,
+      "n": 0.71463423962609,
+      "alpha": 0.0,
+      "c": 0.07967603425551009,
+      "p": 1.4008285247765158,
+      "converged": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 33,
+      "conditional_time_nll": 1034.3114419001313
+    },
+    "cut": 2.95,
+    "nfit": 2167,
+    "nval": 594,
+    "last_training_end": 1291392000000
+  },
+  "2013": {
+    "info": {
+      "b": 0.4419901477488726,
+      "events": 2878,
+      "sampled_events": 2878,
+      "pairs_total": 294968,
+      "pairs_used": 294968,
+      "sequences_sampled": 0,
+      "mu": 9.999999999999994e-08,
+      "n": 0.7582744701215506,
+      "alpha": 0.0,
+      "c": 0.048897559718394976,
+      "p": 1.3093882574795974,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 30,
+      "conditional_time_nll": 1037.6901218800276
+    },
+    "cut": 2.95,
+    "nfit": 2766,
+    "nval": 634,
+    "last_training_end": 1354402800000
+  },
+  "2015": {
+    "info": {
+      "b": 0.4296991972162027,
+      "events": 3270,
+      "sampled_events": 3270,
+      "pairs_total": 308941,
+      "pairs_used": 308941,
+      "sequences_sampled": 0,
+      "mu": 9.999999999999994e-08,
+      "n": 0.7542118771580867,
+      "alpha": 0.0,
+      "c": 0.04304052357803994,
+      "p": 1.2919472023094183,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 29,
+      "conditional_time_nll": 1583.5431566518032
+    },
+    "cut": 2.95,
+    "nfit": 3395,
+    "nval": 616,
+    "last_training_end": 1417561200000
+  },
+  "2017": {
+    "info": {
+      "b": 0.41830711266368253,
+      "events": 3768,
+      "sampled_events": 3768,
+      "pairs_total": 332736,
+      "pairs_used": 332736,
+      "sequences_sampled": 0,
+      "mu": 9.999999999999994e-08,
+      "n": 0.795609418301852,
+      "alpha": 0.0,
+      "c": 0.03489043110717694,
+      "p": 1.22967413157913,
+      "converged": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 31,
+      "conditional_time_nll": 2387.9837246738407
+    },
+    "cut": 2.95,
+    "nfit": 4037,
+    "nval": 0,
+    "last_training_end": 1480806000000
+  }
+}

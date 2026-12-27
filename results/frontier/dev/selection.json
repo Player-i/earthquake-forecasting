@@ -1,0 +1,12 @@
+{
+  "weights": {
+    "parent": 0.375,
+    "b01": 0.375,
+    "b03": 0.25
+  },
+  "hashes": {
+    "results/frontier/dev/metrics.csv": "223750af7567025abc8eba843b40b91102801c203af4e9ac01fca10f00b1b255",
+    "results/frontier/dev/plan.json": "f9344ea2bc5b5b8d41fdcf85ce75454d9d74d9511c28962f0eae8df629f2f0ed",
+    "results/frontier/dev/rounds.csv": "70cd4592a5ab3da270b0af1f494be53b1374792ab32be852d2d66e105444ab3c"
+  }
+}

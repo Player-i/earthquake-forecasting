@@ -1,0 +1,20 @@
+{
+  "old": {
+    "eligible_calendar": 47945,
+    "prior_trigger": 19945,
+    "protected_cap": 0,
+    "prior_id": 0,
+    "intersected_previous": 0,
+    "inactive": 26784,
+    "included": 1216
+  },
+  "recent": {
+    "eligible_calendar": 30175,
+    "prior_trigger": 12958,
+    "protected_cap": 0,
+    "prior_id": 0,
+    "intersected_previous": 0,
+    "inactive": 16379,
+    "included": 838
+  }
+}

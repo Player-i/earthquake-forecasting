@@ -1,0 +1,19 @@
+Daily GPS supplement, independent of all earthquake data
+
+The five files in this directory are Plate Boundary Observatory station position time series, Central Washington University processing, IGS08 reference frame, from a versioned public copy. All headers list a release on 2019-08-18 at 00:44:00. Do not assume historical availability on observation dates. Files include reprocessing and supplementary solution flags. Use this as an observational sample only. Five California stations cannot provide global daily coverage.
+
+Station  First epoch  Last epoch   Station-days  Missing days in span
+P465     2007-06-14   2019-08-03       4,433       1
+P467     2006-03-17   2019-08-03       4,887       1
+P571     2005-07-22   2019-08-03       5,012     114
+P572     2006-07-20   2019-08-03       4,756       7
+P573     2008-09-25   2019-08-03       3,965       0
+Total                                 23,053     123
+
+Run python convert_daily.py here to reproduce pbo_daily.csv. It checks station-day ordering and finite position and formal uncertainty components. The CSV retains every record, uses the reference latitude and longitude from the raw headers in degrees (longitude wrapped to -180..180), and converts east, north, up offsets from the station reference position and their formal standard deviations from metres to millimetres. These are position offsets, not day-to-day changes. The script leaves gaps, jumps, seasonal signals, common mode errors and estimated tectonic motion intact. No filtering, interpolation, event matching, labels or model fitting occurred. The raw files provide original solution flags, correlation terms and coordinates. Verify with sha256sum -c SHA256SUMS.
+
+https://raw.githubusercontent.com/envgp/SnowInv/f484e6948eeb2f8647769503444f2d7c5e0205a9/notebooks/gps_data/P465/P465.cwu.final_igs08.pos
+https://raw.githubusercontent.com/envgp/SnowInv/f484e6948eeb2f8647769503444f2d7c5e0205a9/notebooks/gps_data/P467/P467.cwu.final_igs08.pos
+https://raw.githubusercontent.com/envgp/SnowInv/f484e6948eeb2f8647769503444f2d7c5e0205a9/notebooks/gps_data/P571/P571.cwu.final_igs08.pos
+https://raw.githubusercontent.com/envgp/SnowInv/f484e6948eeb2f8647769503444f2d7c5e0205a9/notebooks/gps_data/P572/P572.cwu.final_igs08.pos
+https://raw.githubusercontent.com/envgp/SnowInv/f484e6948eeb2f8647769503444f2d7c5e0205a9/notebooks/gps_data/P573/P573.cwu.final_igs08.pos

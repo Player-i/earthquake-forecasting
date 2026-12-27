@@ -1,0 +1,5 @@
+{
+  "regional/japan/train.parquet": "9144bea38b02af6859c19f98415609003dafb5a5782c9dd7c6e5080aff1b2bd5",
+  "regional/japan/test.parquet": "117b76fc3b3ea130e0549269a13bbe2a050dc41f10cb4f293bdcbd0c63e3fbbb",
+  "switch/daily/provisional.parquet": "0d23300a911deb74da64f477e03030186271c7b99ae3018cbd4ebabb39b89b47"
+}

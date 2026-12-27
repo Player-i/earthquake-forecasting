@@ -1,0 +1,30 @@
+01  Bayesian shrinkage of learned forecasts toward raw ETAS
+02  Omori Gamma-Poisson estimate from M4 aftershock counts
+03  Gutenberg-Richter thinning of M3 counts with incomplete observation
+04  Mainshock magnitude productivity prior and Omori decay
+05  Depth-dependent productivity
+06  Logarithmic pool of learned, ETAS and count forecast
+07  Gutenberg-Richter marks with a beta-binomial prior
+08  Mixture over Omori decay powers
+09  Finite-area adjustment for rupture length
+10  Heavy-tailed productivity via negative binomial mixing
+11  Magnitude-dependent detection near the M4 threshold
+12  Bayesian shrinkage of the M4 fraction in the pre-existing M3 forecast
+13  Båth's law as a prior on the maximum aftershock
+14  Fractional pooling with the independent older V3 transfer
+15  Smooth background contamination of a triggered sequence
+16  Multigeneration triggering correction
+17  Magnitude uncertainty and threshold rounding
+18  Temporal rate variation with short-term completeness
+19  Parent-weighted triggering using multiple magnitude bins
+20  Spatial spreading and finite circle retention
+21  Forecast uncertainty from disagreement between established models
+22  Probabilities for more than one concurrent cluster
+23  Productivity conditional on observed size of largest catalog event
+24  Shrinkage under weak evidence from sparse counts
+25  Omori posterior with an uncertain short-time offset
+26  Rate adjustment for magnitude completeness above M3
+27  Mixture across possible regional Gutenberg-Richter b values
+28  Robust pooling with outlier-resistant weights
+29  Interval from catalog cutoff to forecast start
+30  Calibration via modest temperature softening

@@ -1,0 +1,22 @@
+{
+  "Japan": {
+    "train": "9144bea38b02af6859c19f98415609003dafb5a5782c9dd7c6e5080aff1b2bd5",
+    "test": "117b76fc3b3ea130e0549269a13bbe2a050dc41f10cb4f293bdcbd0c63e3fbbb"
+  },
+  "Taiwan": {
+    "train": "1a14221ac5bf4c192ec0f8e14b1b52cca03439c91bd170cb2905738454f80928",
+    "test": "fec703b791c37c01749145167c653d7f9079b9bd405aef463e34c2c7a45aefae"
+  },
+  "Greece": {
+    "train": "c541be91fe9bd123961fa4b966eeb2136e9aeb36aa05d595eb522fd772c8cdfd",
+    "test": "b605d5e76f6629159ed73b399a4152799594214220b8bf887e950170e8d6f736"
+  },
+  "Italy": {
+    "train": "ce9c1a29fffd1443190c15ae164187838804962e57cdb88e4a039550105d61e2",
+    "test": "6177f36c84ba870742c69134c8f83dbef26a1dffacfaf0305b56f3eaf58043e6"
+  },
+  "Mexico": {
+    "train": "bfcdbef4530a7523bf8c3b95491faa6945e7fae8d311e3fbfe1ed69989e65d9d",
+    "test": "51beccd659827dd8287ea1c5fa5c43ed5d797271076b69dbf4e7feaefebe17e6"
+  }
+}

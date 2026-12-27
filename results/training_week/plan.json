@@ -1,0 +1,31 @@
+{
+  "hashes": {
+    "training_week/catalog.sha256": "5406c7c4e578089d61a7bbff9db495f7fef7b7121c870b11c6d814aa279f7650",
+    "training_week/catalog.py": "ec130b00fd5ba2608a8aa99cbb5d603c55ea5602a0a202efa3c04632824624d1",
+    "training_week/study.py": "629b3e57ec16cd3c5a537da4b79d7156491b8ce95fb07df16244d10518472446",
+    "training_week/PROTOCOL.md": "228c9760519912ddb8b3d1a23c75f4000de9aae680ffdd89327f7c6c407254fc",
+    "training_week/AGENT.md": "c324ceaffdec03c794473c22ae3343ccb931cf1ebf054c74c145ae8a4554733c",
+    "training_week/agents.txt": "f408527d1af36a6282e572336c6f3cdaaecf0ae031202ba31005179d9a340473",
+    "training_week/r01.py": "93875c09d825f92c80055d6377594763a0d696e1561caff1d99d2a652e517f8c",
+    "training_week/r02.py": "7b28662ed862d4753ba563302e3d43608bac56108eb3a676410b2a937198e8b4",
+    "training_week/r03.py": "ca729c1b6ea480e01701e4934ad579a74930ff2633034dc52d993d41e8fa4f99",
+    "training_week/r04.py": "be1ace3df6028f63bd80ba83417345282e5a13f54a747ad19ab643b18a08e829",
+    "training_week/r05.py": "e51843dfc2d36307b833af96bdf237b5eb145af432f0d9cd20980d5e8e356678",
+    "training_week/r06.py": "838688194b01e9481d37e3bd37f852ea182d8650afcd4bc12111adaa8ddcf3c8",
+    "training_week/r07.py": "eee3f5e51a9e52d1ea3327e369574a45ab7788cc004be442dbe1b3e7063539a5",
+    "training_week/r08.py": "94902f5a91aba2a044c3859cefbb7b9cbd706de193ac5b9d102ce2e22ac863e4",
+    "training_week/r09.py": "ce8f85576f0cc44dc33dd48c9322c1f65c460b60d516a9230427a394ce18e8df",
+    "training_week/r10.py": "937ce6e5b265dd679f15d136ecdd99ff65c8c45e1ae9949b92ebea94573bc47f",
+    "training_week/r11.py": "1d6294ea93417e039eb76c1af17a7fff731ab5d936f311b14b03effbd10babb0",
+    "training_week/r12.py": "6bc2bd6f7c8c7d7b81b0e046feb213d4558d410ee46b45461585df5914435a9f",
+    "results/training_week/issues.csv": "008f9500bd5a6253c4ab67dda369fc8f401003cbdd5f666f12e7a3895d266e47",
+    "results/training_week/start.csv": "b3c7f30cbfeffb16151a219c0c03cc35108bd021d26a6591918f4025ad1bcb15",
+    "results/training_week/proposals.csv": "89e76bdd5f4cd683ea4b7ccd529a29e158a395bf65b04b2f330516198e9e17c2",
+    "oaf/transfer.py": "94d3aa496d4bbe87826b788ebebe9a976a9e5c9187a070473aa46715d84adfdd",
+    "oaf/uncertainty.py": "9a8b57ef67936e6d94537c141e5ebee15f3c6cd0be1acdfb470d73c41ae27f64"
+  },
+  "checkpoints": {
+    "model_3_30.pkl": "ed1f3383430e60e2a4937c85548fa9df403397b632c2b2e80daac87b21747544",
+    "model_4_30.pkl": "02e456ddd796bed7824b4d515d8d1e810bf7575556309802bf413d493a4f0a79"
+  }
+}

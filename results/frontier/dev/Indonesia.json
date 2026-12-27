@@ -1,0 +1,53 @@
+{
+  "2013": {
+    "b": 0.447683973897369,
+    "events": 367,
+    "sampled_events": 367,
+    "pairs_total": 6089,
+    "pairs_used": 6089,
+    "sequences_sampled": 0,
+    "mu": 9.999999999999994e-08,
+    "n": 0.99,
+    "alpha": 0.03311855043888261,
+    "c": 0.10822663766054452,
+    "p": 1.1356349250661049,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 32,
+    "conditional_time_nll": 789.8219059716578
+  },
+  "2015": {
+    "b": 0.473089664710366,
+    "events": 528,
+    "sampled_events": 528,
+    "pairs_total": 7306,
+    "pairs_used": 7306,
+    "sequences_sampled": 0,
+    "mu": 9.999999999999994e-08,
+    "n": 0.99,
+    "alpha": 0.0,
+    "c": 0.08270405122680372,
+    "p": 1.1307981621836143,
+    "converged": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "iterations": 33,
+    "conditional_time_nll": 1186.1022876765905
+  },
+  "2017": {
+    "b": 0.48242313385110913,
+    "events": 686,
+    "sampled_events": 686,
+    "pairs_total": 9435,
+    "pairs_used": 9435,
+    "sequences_sampled": 0,
+    "mu": 9.999999999999994e-08,
+    "n": 0.99,
+    "alpha": 0.0,
+    "c": 0.06211735514749086,
+    "p": 1.1200796987442103,
+    "converged": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "iterations": 28,
+    "conditional_time_nll": 1579.2903569271275
+  }
+}
