@@ -1,4 +1,7 @@
+import json
+
 import numpy as np
+import pandas as pd
 import pytest
 from . import audit,alaska
 from training_week import study
@@ -31,8 +34,23 @@ def test_invalid(fault):
         alaska.verify(R,rows,clock-int(fault=='immature'),R['start']+int(fault=='short'),R['end'])
 
 
+def test_frozen_training_proposals():
+    # Keep the original, hash-locked study.verify() intact for exact replay.
+    # NumPy's vector math can round differently across CPU instruction sets.
+    plan = study.OUT / 'plan.json'
+    assert study.digest(plan) == '8b7d193a650bc27d0b2e1982eca6146cb76ae29dc75de168117a5852876e7b39'
+    for name, expected in json.loads(plan.read_bytes())['hashes'].items():
+        assert study.digest(study.HERE.parent / name) == expected, name
+    x = study.inputs()
+    saved = pd.read_csv(study.OUT / 'proposals.csv', float_precision='round_trip')
+    assert saved.id.equals(x.id)
+    np.testing.assert_allclose(study.matrix(x).values, saved[study.NAMES].values,
+                               atol=8 * np.finfo(float).eps, rtol=0, equal_nan=False, strict=True)
+
+
 def test_training_boundary():
-    x,z=study.verify()
+    x=study.inputs()
+    z=study.matrix(x).values
     tr=x.split.isin(study.YEARS)
     v=x.split=='validation'
     assert x.t1[tr].max()+28*DAY<=CUT<=x.t0[v].min()
