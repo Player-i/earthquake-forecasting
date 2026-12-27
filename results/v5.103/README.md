@@ -1,0 +1,11 @@
+# V5.103 — European operational archive metadata gate: blocked
+
+After V5.102’s completed but inconclusive five-report NZ result, stop optimizing examined outcomes. This successor is metadata-only independent operational archive discovery, not an earthquake forecasting score. Frozen protocol and HEAD-only probe: `14e32b6b30b96b04aa9227d2f397a0c6cff919d4`.
+
+All four fixed EFEHR public URL probes (root, docs, openapi.json, api/openapi.json) returned HTTP 503 on 2026-12-27; independent agent replicated those HEAD findings. No response payload, historical forecast values, assessment data or model-input contents were read. One additional synthetic test passed (51 focused V5.96–103 tests across the run). The `probe.json` ledger preserves exact availability metadata.
+
+Independent source-only review of public [SED RT-HERMES](https://github.com/swiss-seismological-service/rt-hermes/tree/ea0a5527e0086ac023bc74201a9b640897f48f9d) identified forecastseries/forecasts, modelruns/results and modelruns/input interfaces in its README (blob `42e7724ceb26ee52719ca436751fd9f79b44d3bb`), but only a localhost service example. The tool explicitly supports historical **catchup** replay. Therefore mutable creationtime/starttime cannot establish original public release. `web/routers/forecastseries.py` blob `e4d090253311d4f077bc4e4a4a28fdc8262d0223`; schema blob `0c04c0930d2ba53cefcb12329b78094c412a4df3`; `docs/concepts.md` blob `596e2f193e422caf96b4f9c6409263f7a34ea102` describes observation_endtime, a logical cutoff, not necessarily source publication vintages. These artifacts establish an architecture, not an independently authenticated historical issuance archive.
+
+Next iteration: seek an accessible operator archive (European or another region) with contemporaneous publicly timestamped forecast receipts, exact model and original bytes/inputs as of release, correct native cells/units and genuine nonoverlap. If EFEHR service returns, immutable original issue-time provenance must still be established, never substituted with catchup runs. No model comparison, no SOTA or operational performance assertion, no raw catalogs, weights, caches or main changes.
+
+Reproduce metadata-only: `python -m forecast_v5103.probe /tmp/v5103-probe.json`. HTTP status may change; no target labels retrieved.

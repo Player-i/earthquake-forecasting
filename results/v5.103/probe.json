@@ -1,0 +1,33 @@
+{
+  "status": "blocked",
+  "stage": "operator_archive_metadata_only",
+  "timestamp_utc": "2026-12-27T13:37:01.618043+00:00",
+  "forecast_values_read": false,
+  "target_values_read": false,
+  "assessment_score": null,
+  "historical_original_issuance_verified": false,
+  "authenticated_original_inputs_verified": false,
+  "records": [
+    {
+      "url": "https://oef.efehr.org/",
+      "method": "HEAD",
+      "http_status": 503
+    },
+    {
+      "url": "https://oef.efehr.org/docs",
+      "method": "HEAD",
+      "http_status": 503
+    },
+    {
+      "url": "https://oef.efehr.org/openapi.json",
+      "method": "HEAD",
+      "http_status": 503
+    },
+    {
+      "url": "https://oef.efehr.org/api/openapi.json",
+      "method": "HEAD",
+      "http_status": 503
+    }
+  ],
+  "blocker": "No historical original issuance receipt or immutable input/output provenance established by HEAD availability and public code metadata alone."
+}
