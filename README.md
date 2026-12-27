@@ -1,8 +1,11 @@
 # earthquake-forecasting
 
-**[V5.10](#v510-in-southern-california) improved likelihood per report by 40.64%**
-over the strongest ETAS variant we tested. This is the median gain across
-three magnitude thresholds in a retrospective Southern California test.
+[Research index and test separation](RESEARCH.md) · [Equal-history results](results/seven/README.md) · [Frozen weekly forecasts](results/v5.12/README.md)
+
+**[V5.10](#v510-in-southern-california) improved median likelihood per report by 40.64%**
+against six matched ETAS controls on three overlapping retrospective Southern
+California tasks. On 43 fixed weekly forecasts its likelihood per report was
+0.766× that of refitted adaptive ETAS. The two experiments use different update schedules.
 
 Short-term earthquake forecasting experiments built around ETAS, the standard model of how earthquakes trigger
 aftershocks. A learned correction to ETAS (v3) beat the tested ETAS references on seven California tasks.
@@ -14,7 +17,7 @@ The archived global hindcasts need a fresh evaluation. Three negative results re
 
 These experiments are retrospective. Live performance is unknown.
 
-## Latest forecast comparison
+## Continuous catalog comparison
 
 [Matched V5.10 comparison](results/v5.10/comparison/README.md) · When the
 ETAS alternatives received the same count update, V5.10's median likelihood
@@ -251,11 +254,10 @@ Reports: [forecast_v3_report.md](results/forecast_v3_report.md) and
 
 ## Reproducing
 
-**Requirements:** Python 3.13, the packages in `requirements.txt`, and gcc with OpenMP. The C libraries compile on
-first import.
+Use Python 3.13, GCC with OpenMP and `python -m pip install -r requirements-ci.txt`. The C libraries compile on first import.
 
 Run `python -m pytest -q -rs` from the repository root for the regression suite.
-Five ETAS package comparisons require a local global zone fixture. The remaining tests run without catalogs.
+Tests with missing external inputs and archive-only checks are listed separately. See the [reproduction guide](RESEARCH.md) for the two checkouts and pinned source versions.
 
 **Two environment variables**
 
