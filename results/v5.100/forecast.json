@@ -1,0 +1,8 @@
+{
+  "assessment_score": null,
+  "error": "missing/unknown calibration event type",
+  "error_type": "ValueError",
+  "stage": "source_geometry_and_calibration",
+  "status": "blocked",
+  "target_values_read": false
+}
