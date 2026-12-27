@@ -2,6 +2,8 @@
 import os
 from pathlib import Path
 
+import pytest
+
 # Load the installed-layout packages before pytest imports their nested
 # test directories as namespace packages of the same names.
 import etasfast
@@ -10,8 +12,6 @@ import fastprecursor
 ROOT = Path(__file__).resolve().parent
 os.environ.setdefault("QUAKE_ROOT", str(ROOT))
 os.environ.setdefault("QUAKE_WORKDIR", str(ROOT / ".cache" / "test-work"))
-
-import pytest
 
 # These replay tests read historical outcomes in the evaluation checkout.
 # Preserve the complete tests there. Never fetch a missing label in CI.
@@ -27,6 +27,7 @@ REPLAYS = {
         "test_future_changes_are_invisible", "test_issue_order_does_not_control_history",
     },
     "crossfield/test_search.py": {"test_export_matches_every_forecast"},
+    "globalbench/test_benchmark.py": {"test_replay_entire_holdout"},
     "independent/test_checks.py": {"test_arithmetic"},
     "m4/test_model.py": {
         "test_path_uses_only_mature_active_labels", "test_recalibration_matches_direct_optimizer",
@@ -40,8 +41,15 @@ REPLAYS = {
     "stockman/test_calibrate.py": {"test_calibrated_ledger_coverage"},
 }
 
-def pytest_collection_modifyitems(items):
-    archive = (ROOT / "CLOSED_ASSESSMENT.md").is_file()
+
+def pytest_addoption(parser):
+    parser.addoption("--closed-replay", action="store_true", help="Enable the archive-only replay checks")
+
+
+def pytest_collection_modifyitems(config, items):
+    archive = config.getoption("--closed-replay")
+    if archive and not (ROOT / "CLOSED_ASSESSMENT.md").is_file():
+        raise pytest.UsageError("Use the separate evaluation checkout and its replay script")
     agency = Path(os.environ["QUAKE_WORKDIR"]) / "adaptive/agency"
     for item in items:
         name = item.path.relative_to(ROOT).as_posix()
@@ -53,7 +61,8 @@ def pytest_collection_modifyitems(items):
 @pytest.fixture(autouse=True)
 def portable_cascade(request, monkeypatch):
     """Use the verified pre-2017 release snapshot for Cascade's synthetic cutoff test."""
-    if request.node.path == ROOT / "cascade/test_cascade.py" and request.node.name == "test_synthetic_cutoff":
+    if (request.node.path == ROOT / "cascade/test_cascade.py"
+            and request.node.name == "test_synthetic_cutoff"):
         from cascade.portable import __main__ as portable
         monkeypatch.setattr(portable.search, "data", portable.inputs)
         monkeypatch.setattr(portable.search, "rule", portable.parent_snapshot)

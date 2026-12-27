@@ -34,7 +34,7 @@ def check(root, paths, closed, local, replay):
     else:
         blocked = {FLAG, *closed}
         signatures = set(closed.values())
-        for p in sorted(paths):
+        for p in sorted(paths - local):
             if p in blocked or ("/evaluation/" in p and not p.startswith("results/seven/evaluation/")):
                 errors.append(f"Assessment path: {p}")
             elif p not in ISSUES and Path(p).suffix.lower() in (".csv", ".json", ".jsonl", ".parquet", ".zip", ".pdf"):

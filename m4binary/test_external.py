@@ -33,10 +33,10 @@ def base(issues, workers):
 
 
 @pytest.fixture
-def cohort(monkeypatch, tmp_path):
+def cohort(monkeypatch, tmp_path, request):
     # Synthetic releases require the frozen weights, never historical outcomes.
     # Keep the complete dependency audit on the separate replay checkout.
-    if not (ext.search.ROOT / "results/oaf/labels.csv").exists():
+    if not request.config.getoption("--closed-replay"):
         from chron.engine import LOCKS
         from . import lock
         def pinned_binary():
