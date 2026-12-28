@@ -1,0 +1,266 @@
+{
+  "assessment_score": null,
+  "calibration_payload_read": false,
+  "canonical_alias_cell_count": 0,
+  "canonical_dateline_crossing_rows": 0,
+  "canonical_spatial_cells": 16200,
+  "cell_flags": {
+    "all_active": 16200,
+    "all_inactive": 0,
+    "mixed_or_invalid": 0
+  },
+  "cells_missing_observed_depth_mag_pairs": 0,
+  "cells_with_all_observed_depth_mag_pairs": 16200,
+  "depth_intervals": [
+    {
+      "lower": "0",
+      "rows": 502200,
+      "upper": "30"
+    }
+  ],
+  "depth_magnitude_cartesian_complete": true,
+  "depth_magnitude_pairs": 31,
+  "distinct_depth_intervals_per_cell_histogram": {
+    "1": 16200
+  },
+  "distinct_magnitude_intervals_per_cell_histogram": {
+    "31": 16200
+  },
+  "distinct_magnitude_lower_edges": 31,
+  "duplicate_canonical_depth_mag_rows": 0,
+  "flag_rows": [
+    {
+      "rows": 502200,
+      "value": "1"
+    }
+  ],
+  "invalid_spatial_bound_rows": 0,
+  "latitude_alignment_off_cells": 0,
+  "longitude_alignment_off_cells": 0,
+  "magnitude_intervals": [
+    {
+      "lower": "5.95",
+      "rows": 16200,
+      "upper": "6.05"
+    },
+    {
+      "lower": "6.05",
+      "rows": 16200,
+      "upper": "6.15"
+    },
+    {
+      "lower": "6.15",
+      "rows": 16200,
+      "upper": "6.25"
+    },
+    {
+      "lower": "6.25",
+      "rows": 16200,
+      "upper": "6.35"
+    },
+    {
+      "lower": "6.35",
+      "rows": 16200,
+      "upper": "6.45"
+    },
+    {
+      "lower": "6.45",
+      "rows": 16200,
+      "upper": "6.55"
+    },
+    {
+      "lower": "6.55",
+      "rows": 16200,
+      "upper": "6.65"
+    },
+    {
+      "lower": "6.65",
+      "rows": 16200,
+      "upper": "6.75"
+    },
+    {
+      "lower": "6.75",
+      "rows": 16200,
+      "upper": "6.85"
+    },
+    {
+      "lower": "6.85",
+      "rows": 16200,
+      "upper": "6.95"
+    },
+    {
+      "lower": "6.95",
+      "rows": 16200,
+      "upper": "7.05"
+    },
+    {
+      "lower": "7.05",
+      "rows": 16200,
+      "upper": "7.15"
+    },
+    {
+      "lower": "7.15",
+      "rows": 16200,
+      "upper": "7.25"
+    },
+    {
+      "lower": "7.25",
+      "rows": 16200,
+      "upper": "7.35"
+    },
+    {
+      "lower": "7.35",
+      "rows": 16200,
+      "upper": "7.45"
+    },
+    {
+      "lower": "7.45",
+      "rows": 16200,
+      "upper": "7.55"
+    },
+    {
+      "lower": "7.55",
+      "rows": 16200,
+      "upper": "7.65"
+    },
+    {
+      "lower": "7.65",
+      "rows": 16200,
+      "upper": "7.75"
+    },
+    {
+      "lower": "7.75",
+      "rows": 16200,
+      "upper": "7.85"
+    },
+    {
+      "lower": "7.85",
+      "rows": 16200,
+      "upper": "7.95"
+    },
+    {
+      "lower": "7.95",
+      "rows": 16200,
+      "upper": "8.05"
+    },
+    {
+      "lower": "8.05",
+      "rows": 16200,
+      "upper": "8.15"
+    },
+    {
+      "lower": "8.15",
+      "rows": 16200,
+      "upper": "8.25"
+    },
+    {
+      "lower": "8.25",
+      "rows": 16200,
+      "upper": "8.35"
+    },
+    {
+      "lower": "8.35",
+      "rows": 16200,
+      "upper": "8.45"
+    },
+    {
+      "lower": "8.45",
+      "rows": 16200,
+      "upper": "8.55"
+    },
+    {
+      "lower": "8.55",
+      "rows": 16200,
+      "upper": "8.65"
+    },
+    {
+      "lower": "8.65",
+      "rows": 16200,
+      "upper": "8.75"
+    },
+    {
+      "lower": "8.75",
+      "rows": 16200,
+      "upper": "8.85"
+    },
+    {
+      "lower": "8.85",
+      "rows": 16200,
+      "upper": "8.95"
+    },
+    {
+      "lower": "8.95",
+      "rows": 16200,
+      "upper": "9.05"
+    }
+  ],
+  "nonpositive_width_or_interval_rows": 0,
+  "off_exact_microdegree_or_micro_unit_rows": 0,
+  "pairs_per_spatial_cell_histogram": {
+    "31": 16200
+  },
+  "rate_values_interpreted": false,
+  "reported_ranges": {
+    "depth_lower": [
+      "0",
+      "0"
+    ],
+    "depth_upper": [
+      "30",
+      "30"
+    ],
+    "lat_lower": [
+      "-90",
+      "88"
+    ],
+    "lat_upper": [
+      "-88",
+      "90"
+    ],
+    "lon_lower": [
+      "-180",
+      "178"
+    ],
+    "lon_upper": [
+      "-178",
+      "180"
+    ],
+    "mag_lower": [
+      "5.95",
+      "8.95"
+    ],
+    "mag_upper": [
+      "6.05",
+      "9.05"
+    ]
+  },
+  "rows": 502200,
+  "source_receipt_sha256": "5d0030a611f513c78edb57ca27fd936e97ca8e6addcdbdf2242e1eea9a2c792c",
+  "source_spatial_cells": 16200,
+  "stage": "geometry_only",
+  "status": "geometry_diagnostic_complete",
+  "target_payload_read": false,
+  "terminal_magnitude_edges": [
+    {
+      "lower": "8.95",
+      "rows": 16200,
+      "upper": "9.05"
+    }
+  ],
+  "uniform_positive_square_cells": true,
+  "unique_active_native_depth_mag_bins": 502200,
+  "unique_native_depth_mag_bins": 502200,
+  "width_divides_world_axes": true,
+  "x_widths_degrees": [
+    {
+      "rows": 502200,
+      "value": "2"
+    }
+  ],
+  "y_widths_degrees": [
+    {
+      "rows": 502200,
+      "value": "2"
+    }
+  ]
+}
