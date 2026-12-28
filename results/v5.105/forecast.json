@@ -1,0 +1,8 @@
+{
+  "assessment_score": null,
+  "error": "native depth support differs",
+  "error_type": "ValueError",
+  "stage": "geometry_calibration",
+  "status": "blocked",
+  "target_values_read": false
+}
