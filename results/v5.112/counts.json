@@ -1,0 +1,80 @@
+{
+  "assessment_score": null,
+  "comparisons": {
+    "age_window_counts_le_prior_full_window_by_mode": {
+      "deleted_only": true,
+      "ordinary": true,
+      "with_deleted": true
+    },
+    "all_mode_counts_available": true,
+    "ordinary_plus_deleted_only_equals_with_deleted": false,
+    "with_deleted_current_origin_proxy_age_ceiling_count": 93,
+    "with_deleted_non_atomic_age_fraction_of_prior_count": 0.7099236641221374,
+    "with_deleted_non_atomic_prior_full_minus_age_count": 38
+  },
+  "current_origin_age_ceiling_inclusive": "2024-08-02T23:55:00.000Z",
+  "current_origin_start_inclusive": "2024-01-01T00:00:00.000Z",
+  "event_level_endpoint_requested": false,
+  "event_records_used": false,
+  "event_rows_read": false,
+  "forecast_values_read": false,
+  "historical_original_issuance_verified": false,
+  "latest_target_window_start_utc": "2024-10-02T00:00:00+00:00",
+  "limitations": "The age ceiling follows latest possible original start minus minimum publication lead minus minimum age at update. Count(s) reflect current preferred origin and current ComCat OAF association, so historically revised origins, missing products, and mutable association undermine historical interpretation. This is only a current-origin proxy-age upper count for candidate event associations within the fixed Jan-Oct discovery interval, not a count of distinct forecasts, archived products, eligible issues or targets. Prior and current queries are not atomic; differences/fractions are descriptive only, not population estimates. No product, clock, outcome, alias, geometry, overlap, or historical issuance verified.",
+  "minimum_age_days": 60,
+  "minimum_index_lead_seconds": 300,
+  "prior_full_window_counts": {
+    "deleted_only": 0,
+    "ordinary": 0,
+    "with_deleted": 131
+  },
+  "prior_receipt_sha256": "b0d86d52efb75a71d07433eec6f501e031e18e7d11c57e748d9843bf5c5c201a",
+  "records": [
+    {
+      "content_type": "application/json",
+      "count": 0,
+      "http_status": 200,
+      "max_allowed": 20000,
+      "method": "GET",
+      "mode": "ordinary",
+      "over_query_limit": false,
+      "response_bytes": 30,
+      "status": "ok",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&producttype=oaf&starttime=2024-01-01T00%3A00%3A00.000Z&endtime=2024-08-02T23%3A55%3A00.000Z",
+      "window": "jan_to_age_ceiling"
+    },
+    {
+      "content_type": "application/json",
+      "count": 93,
+      "http_status": 200,
+      "max_allowed": 20000,
+      "method": "GET",
+      "mode": "with_deleted",
+      "over_query_limit": false,
+      "response_bytes": 31,
+      "status": "ok",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&producttype=oaf&starttime=2024-01-01T00%3A00%3A00.000Z&endtime=2024-08-02T23%3A55%3A00.000Z&includedeleted=true",
+      "window": "jan_to_age_ceiling"
+    },
+    {
+      "content_type": "application/json",
+      "count": 0,
+      "http_status": 200,
+      "max_allowed": 20000,
+      "method": "GET",
+      "mode": "deleted_only",
+      "over_query_limit": false,
+      "response_bytes": 30,
+      "status": "ok",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&producttype=oaf&starttime=2024-01-01T00%3A00%3A00.000Z&endtime=2024-08-02T23%3A55%3A00.000Z&includedeleted=only",
+      "window": "jan_to_age_ceiling"
+    }
+  ],
+  "requests_attempted": 3,
+  "stage": "aggregate_current_origin_age_ceiling_count_only",
+  "status": "count_metadata_complete",
+  "successful_counts": 3,
+  "target_values_read": false,
+  "timestamp_utc": "2026-12-29T13:41:07.621218+00:00",
+  "unexpected_body_responses": 0
+}
