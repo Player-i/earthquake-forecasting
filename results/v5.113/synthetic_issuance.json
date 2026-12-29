@@ -1,0 +1,237 @@
+{
+  "actual_assessment_score": null,
+  "limitation": "Invented arbitrary six-arm bank, independent synthetic Poisson counts. No actual V5 learned weights or earthquake forecasting performance measured. Best individual is selected descriptively on synthetic assessment, not a prechosen comparator.",
+  "real_catalog_values_read": false,
+  "real_forecast_values_read": false,
+  "scenarios": [
+    {
+      "assessment_issues": 64,
+      "calibration_issues": 32,
+      "candidate_vs_equal": {
+        "delta_nats": 39.411174127312975,
+        "gain_per_report": 1.1643543128478806,
+        "gain_per_report_95": [
+          1.1183699750757081,
+          1.2071933643676565
+        ],
+        "undefined_draws": 0
+      },
+      "candidate_vs_strongest_individual_descriptive": {
+        "arm": "geometry",
+        "delta_nats": -50.55496258528121,
+        "gain_per_report": 0.8226759438407222,
+        "gain_per_report_95": [
+          0.7740609279396421,
+          0.8940273412999318
+        ],
+        "undefined_draws": 0
+      },
+      "count_matched_vs_equal": {
+        "delta_nats": 34.0335876892783,
+        "gain_per_report": 1.140428208616981,
+        "gain_per_report_95": [
+          1.088838109641491,
+          1.1834536828568833
+        ],
+        "undefined_draws": 0
+      },
+      "expected_counts": {
+        "candidate": 327.0976629148809,
+        "context": 192.00000000000003,
+        "count_matched": 352.0,
+        "equal": 352.0,
+        "geometry": 255.99999999999997,
+        "joint": 448.0,
+        "recovery": 384.00000000000006,
+        "spatial": 512.0,
+        "visibility": 320.0
+      },
+      "max_independent_score_error": 7.105427357601002e-15,
+      "reports": 259,
+      "scenario": "stationary",
+      "total_log_likelihood_nats": {
+        "candidate": -437.7101378179344,
+        "context": -560.5746067083271,
+        "count_matched": -443.08772425596914,
+        "equal": -477.12131194524744,
+        "geometry": -387.1551752326532,
+        "joint": -607.9851125154189,
+        "recovery": -573.0494869433014,
+        "spatial": -635.5903732177712,
+        "visibility": -577.9920734476906
+      }
+    },
+    {
+      "assessment_issues": 64,
+      "calibration_issues": 32,
+      "candidate_vs_equal": {
+        "delta_nats": 72.65719621336447,
+        "gain_per_report": 1.2202561693047151,
+        "gain_per_report_95": [
+          1.1219118615012038,
+          1.3158197206016442
+        ],
+        "undefined_draws": 0
+      },
+      "candidate_vs_strongest_individual_descriptive": {
+        "arm": "spatial",
+        "delta_nats": 76.62979918103186,
+        "gain_per_report": 1.2336097842922622,
+        "gain_per_report_95": [
+          0.9210726840751479,
+          1.9109730551784538
+        ],
+        "undefined_draws": 0
+      },
+      "count_matched_vs_equal": {
+        "delta_nats": 64.07425318611239,
+        "gain_per_report": 1.191896694429062,
+        "gain_per_report_95": [
+          1.1093307115492277,
+          1.2725506178864638
+        ],
+        "undefined_draws": 0
+      },
+      "expected_counts": {
+        "candidate": 358.53806148851464,
+        "context": 192.00000000000003,
+        "count_matched": 352.0,
+        "equal": 352.0,
+        "geometry": 255.99999999999997,
+        "joint": 448.0,
+        "recovery": 384.00000000000006,
+        "spatial": 512.0,
+        "visibility": 320.0
+      },
+      "max_independent_score_error": 7.105427357601002e-15,
+      "reports": 365,
+      "scenario": "mid_assessment_change",
+      "total_log_likelihood_nats": {
+        "candidate": -490.0118725645152,
+        "context": -796.5158615318298,
+        "count_matched": -498.5948155917673,
+        "equal": -562.6690687778797,
+        "geometry": -654.1458230447397,
+        "joint": -754.1127941378779,
+        "recovery": -742.7575750590347,
+        "spatial": -566.641671745547,
+        "visibility": -721.773531386177
+      }
+    },
+    {
+      "assessment_issues": 64,
+      "calibration_issues": 32,
+      "candidate_vs_equal": {
+        "delta_nats": 2.238778784037926,
+        "gain_per_report": 1.0059560725457477,
+        "gain_per_report_95": [
+          0.9851937970958007,
+          1.0311199893035976
+        ],
+        "undefined_draws": 0
+      },
+      "candidate_vs_strongest_individual_descriptive": {
+        "arm": "spatial",
+        "delta_nats": 10.239826951619516,
+        "gain_per_report": 1.0275335764856477,
+        "gain_per_report_95": [
+          0.9754435417425559,
+          1.0890682548250388
+        ],
+        "undefined_draws": 0
+      },
+      "count_matched_vs_equal": {
+        "delta_nats": 7.92301057387882,
+        "gain_per_report": 1.021238333280815,
+        "gain_per_report_95": [
+          1.0015494352049827,
+          1.045216581372958
+        ],
+        "undefined_draws": 0
+      },
+      "expected_counts": {
+        "candidate": 378.1110616465555,
+        "context": 192.00000000000003,
+        "count_matched": 352.0,
+        "equal": 352.0,
+        "geometry": 255.99999999999997,
+        "joint": 448.0,
+        "recovery": 384.00000000000006,
+        "spatial": 512.0,
+        "visibility": 320.0
+      },
+      "max_independent_score_error": 7.105427357601002e-15,
+      "reports": 377,
+      "scenario": "alternating_two_issues",
+      "total_log_likelihood_nats": {
+        "candidate": -567.7007025854516,
+        "context": -837.685756438457,
+        "count_matched": -562.0164707956108,
+        "equal": -569.9394813694896,
+        "geometry": -677.3826642187755,
+        "joint": -747.1028339540376,
+        "recovery": -735.7873144252251,
+        "spatial": -577.9405295370711,
+        "visibility": -758.6236274155086
+      }
+    },
+    {
+      "assessment_issues": 64,
+      "calibration_issues": 32,
+      "candidate_vs_equal": {
+        "delta_nats": -1.1128495482683105,
+        "gain_per_report": 0.9968345092306323,
+        "gain_per_report_95": [
+          0.9854622219928529,
+          1.0067172134022055
+        ],
+        "undefined_draws": 0
+      },
+      "candidate_vs_strongest_individual_descriptive": {
+        "arm": "joint",
+        "delta_nats": 102.42910852422426,
+        "gain_per_report": 1.3388631013417873,
+        "gain_per_report_95": [
+          1.2631488043460863,
+          1.4049398010311764
+        ],
+        "undefined_draws": 0
+      },
+      "count_matched_vs_equal": {
+        "delta_nats": -0.6353676840577451,
+        "gain_per_report": 0.9981914730173156,
+        "gain_per_report_95": [
+          0.9903384049526653,
+          1.005197585397105
+        ],
+        "undefined_draws": 0
+      },
+      "expected_counts": {
+        "candidate": 362.8471857467688,
+        "context": 192.00000000000003,
+        "count_matched": 352.0,
+        "equal": 352.0,
+        "geometry": 255.99999999999997,
+        "joint": 448.0,
+        "recovery": 384.00000000000006,
+        "spatial": 512.0,
+        "visibility": 320.0
+      },
+      "max_independent_score_error": 7.105427357601002e-15,
+      "reports": 351,
+      "scenario": "equal_mixture_truth",
+      "total_log_likelihood_nats": {
+        "candidate": -472.25722913478376,
+        "context": -674.0113621075965,
+        "count_matched": -471.77974727057324,
+        "equal": -471.14437958651547,
+        "geometry": -624.3641944217477,
+        "joint": -574.686337659008,
+        "recovery": -590.1347467889232,
+        "spatial": -579.1460585925269,
+        "visibility": -606.4205906946676
+      }
+    }
+  ],
+  "status": "synthetic_only_complete"
+}
