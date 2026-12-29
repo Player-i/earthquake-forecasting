@@ -1,0 +1,13 @@
+{
+  "assessment_score": null,
+  "error_code": "missing_precommitted_authorized_input_lock",
+  "forecast_values_read": false,
+  "historical_original_issuance_verified": false,
+  "metadata_bytes_read": false,
+  "metadata_values_read": false,
+  "prior_reservation_bytes_read": false,
+  "prior_reservation_values_read": false,
+  "stage": "input_lock",
+  "status": "blocked",
+  "target_values_read": false
+}
