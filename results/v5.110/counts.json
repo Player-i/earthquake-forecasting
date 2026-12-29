@@ -1,0 +1,117 @@
+{
+  "assessment_score": null,
+  "consistency": {
+    "jan_oct": {
+      "additive_identity": false,
+      "deleted_only_le_with_deleted": true,
+      "ordinary_le_with_deleted": true,
+      "with_deleted_minus_ordinary": 131,
+      "with_deleted_minus_ordinary_minus_deleted_only": 131
+    },
+    "october": {
+      "additive_identity": false,
+      "deleted_only_le_with_deleted": true,
+      "ordinary_le_with_deleted": true,
+      "with_deleted_minus_ordinary": 19,
+      "with_deleted_minus_ordinary_minus_deleted_only": 19
+    },
+    "october_le_jan_oct_by_mode": {
+      "deleted_only": true,
+      "ordinary": true,
+      "with_deleted": true
+    }
+  },
+  "event_level_endpoint_requested": false,
+  "event_records_used": false,
+  "event_rows_read": false,
+  "forecast_values_read": false,
+  "historical_original_issuance_verified": false,
+  "limitations": "Counts reflect current ComCat event origins and OAF association; includedeleted=only selects deleted events, not withdrawn OAF products. A zero difference does not rule out withdrawn products or unavailable original forecasts. The three sequential requests are not an atomic catalog snapshot. No historical issue time, release contents, forecast count, input history, or eligible outcome has been verified.",
+  "records": [
+    {
+      "content_type": "application/json",
+      "count": 0,
+      "http_status": 200,
+      "max_allowed": 20000,
+      "method": "GET",
+      "mode": "ordinary",
+      "over_query_limit": false,
+      "response_bytes": 30,
+      "status": "ok",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&producttype=oaf&starttime=2024-01-01T00%3A00%3A00.000Z&endtime=2024-10-31T23%3A59%3A59.999Z",
+      "window": "jan_oct"
+    },
+    {
+      "content_type": "application/json",
+      "count": 131,
+      "http_status": 200,
+      "max_allowed": 20000,
+      "method": "GET",
+      "mode": "with_deleted",
+      "over_query_limit": false,
+      "response_bytes": 32,
+      "status": "ok",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&producttype=oaf&starttime=2024-01-01T00%3A00%3A00.000Z&endtime=2024-10-31T23%3A59%3A59.999Z&includedeleted=true",
+      "window": "jan_oct"
+    },
+    {
+      "content_type": "application/json",
+      "count": 0,
+      "http_status": 200,
+      "max_allowed": 20000,
+      "method": "GET",
+      "mode": "deleted_only",
+      "over_query_limit": false,
+      "response_bytes": 30,
+      "status": "ok",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&producttype=oaf&starttime=2024-01-01T00%3A00%3A00.000Z&endtime=2024-10-31T23%3A59%3A59.999Z&includedeleted=only",
+      "window": "jan_oct"
+    },
+    {
+      "content_type": "application/json",
+      "count": 0,
+      "http_status": 200,
+      "max_allowed": 20000,
+      "method": "GET",
+      "mode": "ordinary",
+      "over_query_limit": false,
+      "response_bytes": 30,
+      "status": "ok",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&producttype=oaf&starttime=2024-10-01T00%3A00%3A00.000Z&endtime=2024-10-31T23%3A59%3A59.999Z",
+      "window": "october"
+    },
+    {
+      "content_type": "application/json",
+      "count": 19,
+      "http_status": 200,
+      "max_allowed": 20000,
+      "method": "GET",
+      "mode": "with_deleted",
+      "over_query_limit": false,
+      "response_bytes": 31,
+      "status": "ok",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&producttype=oaf&starttime=2024-10-01T00%3A00%3A00.000Z&endtime=2024-10-31T23%3A59%3A59.999Z&includedeleted=true",
+      "window": "october"
+    },
+    {
+      "content_type": "application/json",
+      "count": 0,
+      "http_status": 200,
+      "max_allowed": 20000,
+      "method": "GET",
+      "mode": "deleted_only",
+      "over_query_limit": false,
+      "response_bytes": 30,
+      "status": "ok",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&producttype=oaf&starttime=2024-10-01T00%3A00%3A00.000Z&endtime=2024-10-31T23%3A59%3A59.999Z&includedeleted=only",
+      "window": "october"
+    }
+  ],
+  "requests_attempted": 6,
+  "stage": "aggregate_oaf_discovery_counts_only",
+  "status": "count_metadata_complete",
+  "successful_counts": 6,
+  "target_values_read": false,
+  "timestamp_utc": "2026-12-29T13:34:18.602682+00:00",
+  "unexpected_body_responses": 0
+}
