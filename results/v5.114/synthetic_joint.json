@@ -1,0 +1,452 @@
+{
+  "actual_assessment_score": null,
+  "limitation": "Invented single-parent finite-mask Gamma-Poisson process. No real earthquake data, fitted V5 weights, independent operational forecast or real skill estimate. True geometry deliberately equals one of the fixed arms; shared regional productivity and spatially uniform observation law are simulation assumptions.",
+  "real_catalog_values_read": false,
+  "scenarios": [
+    {
+      "assessment_sequences": 256,
+      "assessment_target_reports": 1149,
+      "assessment_visible_history_reports": 1471,
+      "assessment_zero_report_sequences": 3,
+      "calibration_sequences": 64,
+      "calibration_target_reports": 246,
+      "calibration_visible_history_reports": 370,
+      "comparisons": {
+        "completeness_only_vs_baseline": {
+          "delta_nats": 104.40995358417521,
+          "delta_nats_per_sequence": 0.4078513811881844,
+          "delta_nats_per_sequence_95": [
+            0.27752737267414135,
+            0.533273026982893
+          ],
+          "gain_per_report": 1.0951269379546729,
+          "gain_per_report_95": [
+            1.0689338391798646,
+            1.1180314775476783
+          ],
+          "undefined_draws": 0
+        },
+        "geometry_only_vs_baseline": {
+          "delta_nats": 54.53339996928343,
+          "delta_nats_per_sequence": 0.2130210936300134,
+          "delta_nats_per_sequence_95": [
+            0.12566009539362416,
+            0.2988792975103195
+          ],
+          "gain_per_report": 1.0486059535649621,
+          "gain_per_report_95": [
+            1.0287367914353411,
+            1.0689284621146873
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_baseline": {
+          "delta_nats": 158.94335355345862,
+          "delta_nats_per_sequence": 0.6208724748181977,
+          "delta_nats_per_sequence_95": [
+            0.4543665336334946,
+            0.7859808707072421
+          ],
+          "gain_per_report": 1.1483566270486367,
+          "gain_per_report_95": [
+            1.1138669943222657,
+            1.1808174570520609
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_completeness_only": {
+          "delta_nats": 54.53339996928343,
+          "delta_nats_per_sequence": 0.2130210936300134,
+          "delta_nats_per_sequence_95": [
+            0.12566009539362422,
+            0.2988792975103195
+          ],
+          "gain_per_report": 1.0486059535649621,
+          "gain_per_report_95": [
+            1.0287367914353411,
+            1.0689284621146873
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_geometry_only": {
+          "delta_nats": 104.40995358417521,
+          "delta_nats_per_sequence": 0.4078513811881844,
+          "delta_nats_per_sequence_95": [
+            0.27752737267414135,
+            0.5332730269828929
+          ],
+          "gain_per_report": 1.0951269379546729,
+          "gain_per_report_95": [
+            1.0689338391798646,
+            1.1180314775476783
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_rotation": {
+          "delta_nats": 229.05798221065828,
+          "delta_nats_per_sequence": 0.8947577430103839,
+          "delta_nats_per_sequence_95": [
+            0.7088340561510842,
+            1.074871314655331
+          ],
+          "gain_per_report": 1.220614237712025,
+          "gain_per_report_95": [
+            1.173934624365827,
+            1.2694230510943667
+          ],
+          "undefined_draws": 0
+        }
+      },
+      "expected_report_counts": {
+        "baseline": 686.6718143267836,
+        "completeness_only": 1175.606379092222,
+        "geometry_only": 686.6718143267836,
+        "joint": 1175.606379092222,
+        "rotation": 1175.606379092222
+      },
+      "max_independent_score_error": 7.105427357601002e-15,
+      "scenario": "aligned_correct_law",
+      "total_log_likelihood_nats": {
+        "baseline": -1433.1804676255279,
+        "completeness_only": -1328.7705140413527,
+        "geometry_only": -1378.6470676562444,
+        "joint": -1274.2371140720693,
+        "rotation": -1503.2950962827276
+      }
+    },
+    {
+      "assessment_sequences": 256,
+      "assessment_target_reports": 1213,
+      "assessment_visible_history_reports": 1644,
+      "assessment_zero_report_sequences": 7,
+      "calibration_sequences": 64,
+      "calibration_target_reports": 303,
+      "calibration_visible_history_reports": 376,
+      "comparisons": {
+        "completeness_only_vs_baseline": {
+          "delta_nats": 112.75634539160549,
+          "delta_nats_per_sequence": 0.44045447418595896,
+          "delta_nats_per_sequence_95": [
+            0.3098201063184843,
+            0.5736927536740087
+          ],
+          "gain_per_report": 1.0974140970457378,
+          "gain_per_report_95": [
+            1.072873257092551,
+            1.1195724296253777
+          ],
+          "undefined_draws": 0
+        },
+        "geometry_only_vs_baseline": {
+          "delta_nats": -65.28197692090066,
+          "delta_nats_per_sequence": -0.2550077223472682,
+          "delta_nats_per_sequence_95": [
+            -0.3352822758141607,
+            -0.1711368711870125
+          ],
+          "gain_per_report": 0.9476039744623898,
+          "gain_per_report_95": [
+            0.9322773748652501,
+            0.9643633067876787
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_baseline": {
+          "delta_nats": 47.47436847070483,
+          "delta_nats_per_sequence": 0.18544675183869075,
+          "delta_nats_per_sequence_95": [
+            0.046206660228372116,
+            0.32394265619357204
+          ],
+          "gain_per_report": 1.0399139599915959,
+          "gain_per_report_95": [
+            1.0106012961360409,
+            1.0668804749576992
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_completeness_only": {
+          "delta_nats": -65.28197692090066,
+          "delta_nats_per_sequence": -0.2550077223472682,
+          "delta_nats_per_sequence_95": [
+            -0.3352822758141606,
+            -0.17113687118701257
+          ],
+          "gain_per_report": 0.9476039744623898,
+          "gain_per_report_95": [
+            0.9322773748652501,
+            0.9643633067876787
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_geometry_only": {
+          "delta_nats": 112.75634539160548,
+          "delta_nats_per_sequence": 0.4404544741859589,
+          "delta_nats_per_sequence_95": [
+            0.30982010631848433,
+            0.5736927536740087
+          ],
+          "gain_per_report": 1.0974140970457378,
+          "gain_per_report_95": [
+            1.072873257092551,
+            1.1195724296253777
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_rotation": {
+          "delta_nats": -7.436947474371176,
+          "delta_nats_per_sequence": -0.029050576071762407,
+          "delta_nats_per_sequence_95": [
+            -0.18011357164494568,
+            0.13377790281048488
+          ],
+          "gain_per_report": 0.9938877197887733,
+          "gain_per_report_95": [
+            0.9629627753552433,
+            1.0298170223691225
+          ],
+          "undefined_draws": 0
+        }
+      },
+      "expected_report_counts": {
+        "baseline": 720.429763709714,
+        "completeness_only": 1233.401179769389,
+        "geometry_only": 720.429763709714,
+        "joint": 1233.401179769389,
+        "rotation": 1233.401179769389
+      },
+      "max_independent_score_error": 8.881784197001252e-15,
+      "scenario": "isotropic_correct_law",
+      "total_log_likelihood_nats": {
+        "baseline": -1430.5062352112245,
+        "completeness_only": -1317.749889819619,
+        "geometry_only": -1495.7882121321252,
+        "joint": -1383.0318667405197,
+        "rotation": -1375.5949192661485
+      }
+    },
+    {
+      "assessment_sequences": 256,
+      "assessment_target_reports": 1254,
+      "assessment_visible_history_reports": 1588,
+      "assessment_zero_report_sequences": 3,
+      "calibration_sequences": 64,
+      "calibration_target_reports": 305,
+      "calibration_visible_history_reports": 404,
+      "comparisons": {
+        "completeness_only_vs_baseline": {
+          "delta_nats": 136.45104729497888,
+          "delta_nats_per_sequence": 0.5330119034960112,
+          "delta_nats_per_sequence_95": [
+            0.39901928572804907,
+            0.6611795730605864
+          ],
+          "gain_per_report": 1.114953430192479,
+          "gain_per_report_95": [
+            1.0914626594558678,
+            1.1351067547610822
+          ],
+          "undefined_draws": 0
+        },
+        "geometry_only_vs_baseline": {
+          "delta_nats": -191.28956100189663,
+          "delta_nats_per_sequence": -0.7472248476636587,
+          "delta_nats_per_sequence_95": [
+            -0.8550192863862305,
+            -0.6426966609453366
+          ],
+          "gain_per_report": 0.8585215392399842,
+          "gain_per_report_95": [
+            0.8425480009401988,
+            0.8742817681310002
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_baseline": {
+          "delta_nats": -54.83851370691772,
+          "delta_nats_per_sequence": -0.21421294416764736,
+          "delta_nats_per_sequence_95": [
+            -0.33843373016678213,
+            -0.09609598869558812
+          ],
+          "gain_per_report": 0.9572115350697473,
+          "gain_per_report_95": [
+            0.9304462065165643,
+            0.9810358420092553
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_completeness_only": {
+          "delta_nats": -191.28956100189663,
+          "delta_nats_per_sequence": -0.7472248476636587,
+          "delta_nats_per_sequence_95": [
+            -0.8550192863862307,
+            -0.6426966609453367
+          ],
+          "gain_per_report": 0.8585215392399842,
+          "gain_per_report_95": [
+            0.8425480009401988,
+            0.8742817681310002
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_geometry_only": {
+          "delta_nats": 136.45104729497888,
+          "delta_nats_per_sequence": 0.5330119034960112,
+          "delta_nats_per_sequence_95": [
+            0.39901928572804907,
+            0.6611795730605864
+          ],
+          "gain_per_report": 1.114953430192479,
+          "gain_per_report_95": [
+            1.0914626594558678,
+            1.1351067547610822
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_rotation": {
+          "delta_nats": -254.34360362352277,
+          "delta_nats_per_sequence": -0.9935297016543858,
+          "delta_nats_per_sequence_95": [
+            -1.1852635037280397,
+            -0.8134161300094364
+          ],
+          "gain_per_report": 0.8164204166528437,
+          "gain_per_report_95": [
+            0.7878429182132097,
+            0.8452129783469575
+          ],
+          "undefined_draws": 0
+        }
+      },
+      "expected_report_counts": {
+        "baseline": 709.5023350077239,
+        "completeness_only": 1214.6930361975901,
+        "geometry_only": 709.5023350077239,
+        "joint": 1214.6930361975901,
+        "rotation": 1214.6930361975901
+      },
+      "max_independent_score_error": 1.4210854715202004e-14,
+      "scenario": "rotated_correct_law",
+      "total_log_likelihood_nats": {
+        "baseline": -1499.7792002260587,
+        "completeness_only": -1363.3281529310798,
+        "geometry_only": -1691.0687612279553,
+        "joint": -1554.6177139329764,
+        "rotation": -1300.2741103094536
+      }
+    },
+    {
+      "assessment_sequences": 256,
+      "assessment_target_reports": 1120,
+      "assessment_visible_history_reports": 4097,
+      "assessment_zero_report_sequences": 5,
+      "calibration_sequences": 64,
+      "calibration_target_reports": 327,
+      "calibration_visible_history_reports": 1046,
+      "comparisons": {
+        "completeness_only_vs_baseline": {
+          "delta_nats": -196.80149346033602,
+          "delta_nats_per_sequence": -0.7687558338294376,
+          "delta_nats_per_sequence_95": [
+            -0.890243216849887,
+            -0.6593944933251022
+          ],
+          "gain_per_report": 0.8388565041365289,
+          "gain_per_report_95": [
+            0.806048066116675,
+            0.8673382493851334
+          ],
+          "undefined_draws": 0
+        },
+        "geometry_only_vs_baseline": {
+          "delta_nats": 52.604775536909216,
+          "delta_nats_per_sequence": 0.20548740444105162,
+          "delta_nats_per_sequence_95": [
+            0.11962687722502424,
+            0.28879334806289647
+          ],
+          "gain_per_report": 1.0480890457274572,
+          "gain_per_report_95": [
+            1.0283909581174209,
+            1.0678904583615865
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_baseline": {
+          "delta_nats": -144.19671792342677,
+          "delta_nats_per_sequence": -0.5632684293883858,
+          "delta_nats_per_sequence_95": [
+            -0.72660911257627,
+            -0.4142547836331338
+          ],
+          "gain_per_report": 0.8791963129227254,
+          "gain_per_report_95": [
+            0.8384052656961977,
+            0.9143078892070835
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_completeness_only": {
+          "delta_nats": 52.604775536909216,
+          "delta_nats_per_sequence": 0.20548740444105162,
+          "delta_nats_per_sequence_95": [
+            0.11962687722502424,
+            0.28879334806289647
+          ],
+          "gain_per_report": 1.0480890457274572,
+          "gain_per_report_95": [
+            1.0283909581174209,
+            1.0678904583615865
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_geometry_only": {
+          "delta_nats": -196.80149346033602,
+          "delta_nats_per_sequence": -0.7687558338294376,
+          "delta_nats_per_sequence_95": [
+            -0.890243216849887,
+            -0.6593944933251024
+          ],
+          "gain_per_report": 0.8388565041365289,
+          "gain_per_report_95": [
+            0.806048066116675,
+            0.8673382493851334
+          ],
+          "undefined_draws": 0
+        },
+        "joint_vs_rotation": {
+          "delta_nats": 223.10842423116043,
+          "delta_nats_per_sequence": 0.8715172821529704,
+          "delta_nats_per_sequence_95": [
+            0.6855935952936709,
+            1.0516308537979149
+          ],
+          "gain_per_report": 1.2204308476425338,
+          "gain_per_report_95": [
+            1.173292340056828,
+            1.2674197922276649
+          ],
+          "undefined_draws": 0
+        }
+      },
+      "expected_report_counts": {
+        "baseline": 1199.0901673879162,
+        "completeness_only": 2052.884683012702,
+        "geometry_only": 1199.0901673879162,
+        "joint": 2052.884683012702,
+        "rotation": 2052.884683012702
+      },
+      "max_independent_score_error": 1.1546319456101628e-14,
+      "scenario": "aligned_wrong_history_detection_law",
+      "total_log_likelihood_nats": {
+        "baseline": -1313.7627866657156,
+        "completeness_only": -1510.5642801260517,
+        "geometry_only": -1261.1580111288065,
+        "joint": -1457.9595045891424,
+        "rotation": -1681.067928820303
+      }
+    }
+  ],
+  "status": "synthetic_only_complete"
+}
