@@ -19,12 +19,15 @@ class MaturityTest(unittest.TestCase):
         self.assertEqual(x["public_receipt_candidates_if_attested"],1)
         self.assertFalse(x["complete_daily_public_receipt_inventory"])
     def test_wrong_time_head(self):
-        rs=[row(t="09:01:17",ident="1"),row(t="12:00:00",ident="2"),row(head="1"*40,ident="3")]
+        rs=[row(t="09:01:17",ident="1"),row(t="10:00:00",ident="2"),row(head="1"*40,ident="3")]
         self.assertEqual(classify_push(rs,prior(),True)["public_receipt_candidates_if_attested"],0)
     def test_truncation_wrong_scope_or_fields(self):
         for rows in ([row()]*20,[dict(row(),repo_name="other")],[dict(row(),raw="forbidden")],
                      [dict(row(),ref="other")],[dict(row(),public=False)],[row(),row()]):
             with self.assertRaises(ValueError): classify_push(rows,prior())
+    def test_modified_pilot_clock_rejected(self):
+        p=prior();p["blocks"][0]["selected"][0]["clock"]=PILOT_DAY+"T08:00:00Z"
+        with self.assertRaises(ValueError): classify_push([row()],p,True)
     def test_prior_digest_fail(self):
         with self.assertRaises(ValueError): extend({},b"{}")
     def test_query_scope(self):

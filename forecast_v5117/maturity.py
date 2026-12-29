@@ -47,7 +47,8 @@ def classify_push(rows, prior, archive_provenance_attested=False):
     if type(archive_provenance_attested) is not bool:
         raise ValueError("invalid independent archive evidence assertion")
     expected=next(x for b in prior["blocks"] for x in b["selected"] if x["day"]==PILOT_DAY)
-    if expected["commit"]!="b90b4fc64f10651c9956f0527a47a9001e527923":
+    if (expected["commit"]!="b90b4fc64f10651c9956f0527a47a9001e527923"
+            or expected["clock"]!="2025-01-01T09:01:18Z"):
         raise ValueError("wrong frozen pilot boundary")
     matched=[]
     seen=set()
@@ -64,7 +65,7 @@ def classify_push(rows, prior, archive_provenance_attested=False):
         gitsha(row["head_sha"]);gitsha(row["before_sha"])
         if row["head_sha"]!=expected["commit"]:
             continue
-        if clock(expected["clock"])<=when<datetime.combine(when.date(),time(12),tzinfo=timezone.utc):
+        if clock(expected["clock"])<=when<datetime.combine(when.date(),time(10),tzinfo=timezone.utc):
             matched.append(row)
     return {"necessary_exact_head_clock_matches":matched,
             "independent_archive_provenance_attested":archive_provenance_attested,
