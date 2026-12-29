@@ -1,0 +1,13 @@
+{
+  "assessment_score": null,
+  "error": "missing pinned GEAR1 and/or historical GCMT source files",
+  "error_type": "ValueError",
+  "forecast_ledger_sha256": "0115238d1d96841e1624ab344bb0485df62719e9f3166527d30524136afcad33",
+  "metadata_ledger_sha256": "5fddea45e37662d59d01aaa8e53e7b4b397c1073b1fda06a067abd51dd0037b8",
+  "source_gate_verified": false,
+  "source_ledger_sha256": "5d0030a611f513c78edb57ca27fd936e97ca8e6addcdbdf2242e1eea9a2c792c",
+  "stage": "source_forecast_reproduction",
+  "status": "blocked",
+  "target_bytes_verified": false,
+  "target_values_read": false
+}
