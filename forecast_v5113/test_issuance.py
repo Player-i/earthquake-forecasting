@@ -20,6 +20,23 @@ class IssuanceTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             i.integrated_ll(x,[1.5,2])
 
+    def test_unsigned_count_wrap_and_nonfinite_score_rejected(self):
+        maximum=np.iinfo(np.int64).max
+        self.assertEqual(i.target_counts(np.array([maximum],dtype=np.uint64),1)[0],maximum)
+        with self.assertRaises(ValueError):
+            i.target_counts(np.array([2**63],dtype=np.uint64),1)
+        with self.assertRaises(ValueError):
+            i.integrated_ll([1e308,1e308],[0,0])
+
+    def test_finite_cells_with_overflowing_exposure_rejected(self):
+        current=replace(f(30),rates=np.full((6,2),1e308))
+        with self.assertRaises(ValueError):
+            i.forecast(current,[])
+        # Here each mean cell is finite but total exposure is infinite.
+        current=replace(f(30,cells=tuple(range(100))),rates=np.full((6,100),1e307))
+        with self.assertRaises(ValueError):
+            i.forecast(current,[])
+
     def test_strict_release_excludes_tied_and_future_values(self):
         current=f(30)
         a=i.forecast(current,[i.Closed(f(0),30,object()),i.Closed(f(10),31,object())])

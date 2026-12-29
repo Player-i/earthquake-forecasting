@@ -54,7 +54,8 @@ def native_rates(f):
 def target_counts(x, cells):
     y = np.asarray(x)
     need(y.dtype.kind in ("i", "u") and y.ndim == 1 and len(y) == cells
-         and (y >= 0).all(), "invalid native cell counts")
+         and (y >= 0).all() and (y <= np.iinfo(np.int64).max).all(),
+         "invalid native cell counts")
     return y.astype(np.int64)
 
 
@@ -64,7 +65,10 @@ def integrated_ll(rates, counts):
     need(a.ndim >= 1 and np.isfinite(a).all() and (a > 0).all(), "invalid integrated rates")
     y = target_counts(counts, a.shape[-1])
     fac = fsum(lgamma(int(n)+1) for n in y)
-    return (np.log(a)*y - a).sum(axis=-1) - fac
+    with np.errstate(over="ignore", invalid="ignore"):
+        ll = (np.log(a)*y - a).sum(axis=-1) - fac
+    need(np.isfinite(ll).all(), "nonfinite integrated score")
+    return ll
 
 
 def independent_ll(rates, counts):
@@ -73,7 +77,7 @@ def independent_ll(rates, counts):
     y = target_counts(counts, len(a))
     need(a.ndim == 1 and np.isfinite(a).all() and (a > 0).all(), "invalid independent rates")
     total = fsum(map(float, a))
-    n = int(y.sum())
+    n = sum(map(int, y))
     ll_n = n*log(total)-total-lgamma(n+1)
     ll_m = lgamma(n+1) - fsum(lgamma(int(z)+1) for z in y)
     ll_m += fsum(int(z)*log(float(v)/total) for z,v in zip(y,a) if z)
@@ -109,15 +113,28 @@ def forecast(current, history):
     for old in ready:
         b = native_rates(old.forecast)
         v = integrated_ll(b, old.counts)
-        centered.append(v - v.mean())
+        with np.errstate(over="ignore", invalid="ignore"):
+            offset = v - v.mean()
+        need(np.isfinite(offset).all(), "nonfinite historical score offset")
+        centered.append(offset)
     if centered:
-        logits = np.sum(centered, axis=0) / TEMPERATURE
+        with np.errstate(over="ignore", invalid="ignore"):
+            logits = np.sum(centered, axis=0) / TEMPERATURE
+        need(np.isfinite(logits).all(), "nonfinite historical logits")
         z = np.exp(logits - logits.max())
         w = UNIFORM_HALF/len(ARMS) + (1-UNIFORM_HALF)*z/z.sum()
     else:
         w = np.full(len(ARMS),1/len(ARMS),dtype=float)
-    equal = a.mean(axis=0)
-    pooled = w @ a
-    count_matched = pooled * (equal.sum()/pooled.sum())
+    with np.errstate(over="ignore", invalid="ignore", divide="ignore"):
+        equal = a.mean(axis=0)
+        pooled = w @ a
+        equal_total, pooled_total = equal.sum(), pooled.sum()
+        need(np.isfinite(equal_total) and np.isfinite(pooled_total)
+             and equal_total > 0 and pooled_total > 0,
+             "nonfinite or nonpositive pooled exposure")
+        count_matched = pooled * (equal_total/pooled_total)
+    need(all(np.isfinite(v).all() and (v > 0).all()
+             for v in (equal, pooled, count_matched)),
+         "nonfinite or nonpositive pooled forecast")
     return {"candidate":pooled,"equal":equal,"count_matched":count_matched,
             "weights":w,"prior_releases":len(ready)}
