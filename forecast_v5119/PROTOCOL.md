@@ -1,0 +1,7 @@
+# V5.119 — blocked December 2026 USGS panel and hardened provenance gate
+
+V5.66 identified three otherwise promising USGS OAF sequences with original 30-day starts on December 13–15, 2026 and positive public-index lead. Their 28-day verification maturity is February 11, 2027, and the period intersects the sealed V5.25 reservation. Exact V5.25 geometry, aliases, and reservation inventory are unavailable. No labels, payloads, catalogs, rates or weights may be accessed.
+
+This version hardens V5.118's metadata-only manifest: every candidate must include an explicit independently evidenced public receipt clock and exact expected hashes for prior alias inventory, native geometry and cells. Hash shape alone is insufficient. The function returns only necessary metadata candidates and cannot call anything eligible while physical overlap or receipt authenticity remains unproved. Current mutable FDSN/PDL APIs cannot establish historical first-public availability. A future steward must supply an authorized immutable source/receipt snapshot, complete prior reservations, and exact original product bytes before scoring.
+
+If all gates pass later, use V5.116's native binary or disjoint M3/M4 endpoint with causal equal-information input, separate chronological calibration and assessment, integrated proper endpoint score, paired sequence uncertainty and fixed ablations. Preserve the blocked result and do not move the maturity deadline, drop protected sequences, or substitute current preferred products.
