@@ -1,0 +1,138 @@
+{
+  "assessment_score": {
+    "absolute_scores": {
+      "PPE": {
+        "conditional_magnitude": -13.77212274489696,
+        "count": -21.715757044727443,
+        "joint": -79.46614660205299,
+        "spatial": -65.69402385715603
+      },
+      "SUP": {
+        "conditional_magnitude": -13.772241587096296,
+        "count": -21.715757044727443,
+        "joint": -79.23143127772843,
+        "spatial": -65.45918969063213
+      },
+      "mixture": {
+        "conditional_magnitude": -13.772204848929636,
+        "count": -21.715757044727443,
+        "joint": -79.17449798307068,
+        "spatial": -65.40229313414103
+      }
+    },
+    "active_days": 4,
+    "advancement_gate": false,
+    "assessment_days": 123,
+    "calibration_days": 2922,
+    "calibration_reports": 126,
+    "diagnostic_1_30_gate": false,
+    "diagnostic_1_30_point_gate": false,
+    "expected_count_all_arms": 5.303901437371663,
+    "mixture_vs": {
+      "PPE": {
+        "active_day_delta_nats": 0.29164861898231464,
+        "conditional_magnitude_delta_nats": -8.210403267661093e-05,
+        "count_delta_nats": 0.0,
+        "joint_delta_nats": 0.29164861898231464,
+        "leave_one_week_out_per_report": [
+          0.9368466455859614,
+          1.2586476961185797
+        ],
+        "per_day_gain": 1.002373940328342,
+        "per_day_paired_95": [
+          0.9914195581406168,
+          1.0147029452835394
+        ],
+        "per_report_gain": 1.0600644665731056,
+        "per_report_paired_95": [
+          0.8193593522275491,
+          1.6277601396173342
+        ],
+        "quiet_day_delta_nats": 0.0,
+        "reports": 5,
+        "spatial_delta_nats": 0.29173072301499126,
+        "weekly_blocks": 18,
+        "zero_report_draws": 132
+      },
+      "SUP": {
+        "active_day_delta_nats": 0.05693329465775321,
+        "conditional_magnitude_delta_nats": 3.673816665994423e-05,
+        "count_delta_nats": 0.0,
+        "joint_delta_nats": 0.05693329465775321,
+        "leave_one_week_out_per_report": [
+          0.8632410507889238,
+          1.1081546388121517
+        ],
+        "per_day_gain": 1.0004629794562108,
+        "per_day_paired_95": [
+          0.9908481776832057,
+          1.011930541770094
+        ],
+        "per_report_gain": 1.011451733692517,
+        "per_report_paired_95": [
+          0.7262361275624306,
+          1.282817219093786
+        ],
+        "quiet_day_delta_nats": 0.0,
+        "reports": 5,
+        "spatial_delta_nats": 0.056896556491093264,
+        "weekly_blocks": 18,
+        "zero_report_draws": 132
+      }
+    },
+    "reports": 5
+  },
+  "count_sensitivity": {
+    "absolute_scores": {
+      "PPE": {
+        "conditional_magnitude": -13.77212274489696,
+        "count": -21.715757044727443,
+        "joint": -79.46614660205299,
+        "spatial": -65.69402385715603
+      },
+      "SUP": {
+        "conditional_magnitude": -13.772241587096296,
+        "count": -21.715757044727443,
+        "joint": -79.23143127772843,
+        "spatial": -65.45918969063213
+      },
+      "mixture": {
+        "conditional_magnitude": -13.772204848929636,
+        "count": -21.715757044727443,
+        "joint": -79.17449798307068,
+        "spatial": -65.40229313414103
+      }
+    },
+    "all_arm_joint_count_spatial_shift_nats": 0.0,
+    "confirmed_calibration_reports": 126,
+    "hypothetical_calibration_rows": 126,
+    "hypothetical_expected_count": 5.303901437371663,
+    "hypothetical_extra_rows": 0,
+    "independent_high_exposure_replay": true,
+    "paired_contrasts_and_gates_unchanged": true,
+    "scenario_not_true_earthquake_rate_bound": true
+  },
+  "forecast_ledger_sha256": "e520be716be2e9bf63ea2b54b0bb8ea87cb9b902c1f7a06ff4f1859b199e48ac",
+  "independent_identity_diagnostic": {
+    "earthquake_reports": 5,
+    "full_field_representation_differences": {
+      "depth_km": 3,
+      "latitude": 5,
+      "longitude": 5,
+      "magnitude": 5,
+      "magnitude_type": 0,
+      "origin_time": 5
+    },
+    "non_earthquake_physically_eligible_FDSN_excluded": 0,
+    "non_earthquake_physically_eligible_WFS_excluded": 0,
+    "selected_identity_day_native_bin_concordance": true,
+    "target_records_emitted": false
+  },
+  "independent_score_arithmetic": true,
+  "prior_target_ledger_sha256": "f107d1f093bb1d3b9d2e00a394d1c5b77d2ad54133fae683f93b123e0f5721ba",
+  "stage": "integrated_score",
+  "status": "complete",
+  "target_identity_and_native_bin_concordance": true,
+  "target_ledger_sha256": "8e12671aa08eca945612ac658eb6f56be70e260e336e61d0901800b481f910bf",
+  "target_values_read": true
+}

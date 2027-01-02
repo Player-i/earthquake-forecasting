@@ -1,0 +1,761 @@
+{
+  "actual_calibration_score": null,
+  "blocks": [
+    {
+      "after_noon_commits": 2,
+      "all_same_day_slots_covered": false,
+      "block": "development",
+      "clock_semantics": "Git committer UTC proxy only",
+      "commit_metadata_sha256": "6d343fd2398fb71075c483ab589504037e63eb4f075a807a221f99287481c496",
+      "covered_slots": 55,
+      "exact_noon_ties": 0,
+      "gap_days": [
+        "2024-08-11"
+      ],
+      "multiple_preissue_days": [],
+      "public_availability_proven": false,
+      "required_daily_slots": 56,
+      "returned_commit_count": 59,
+      "selected": [
+        {
+          "clock": "2024-07-01T08:00:13Z",
+          "commit": "43c397798bc226160e5eb4c1115b079756c0c9be",
+          "day": "2024-07-01",
+          "tree": "4b3746316791396cda679067c620765956b4002b"
+        },
+        {
+          "clock": "2024-07-02T08:00:12Z",
+          "commit": "4a45750d681e168cbaa45275980ef38e663ca316",
+          "day": "2024-07-02",
+          "tree": "886126afc2a9d8e0a717b66885422eca33070a70"
+        },
+        {
+          "clock": "2024-07-03T08:00:16Z",
+          "commit": "1600d1c3fba88d0d8f1f0dfb0b712a74808e178c",
+          "day": "2024-07-03",
+          "tree": "c5632c4caaabf6fee9bf98202a45440a100c289f"
+        },
+        {
+          "clock": "2024-07-04T08:00:13Z",
+          "commit": "c77dba9b40b0cd392d4a4601d7e5bea0d71b88c3",
+          "day": "2024-07-04",
+          "tree": "8a74d373abcef598932ad6b2ac9571999108e829"
+        },
+        {
+          "clock": "2024-07-05T08:00:13Z",
+          "commit": "7d99ff5f2b21b2610a5c2f5138308866c5f30812",
+          "day": "2024-07-05",
+          "tree": "6ba87e0c1f7892fee3757e2bde30243df40016bf"
+        },
+        {
+          "clock": "2024-07-06T08:00:13Z",
+          "commit": "3741dac4426f3571218c559eb8e3853bc59a1b7f",
+          "day": "2024-07-06",
+          "tree": "33daebe90a12e4f8a58d57e152ad8d0ff9a54157"
+        },
+        {
+          "clock": "2024-07-07T08:00:13Z",
+          "commit": "91e2ca7270ce2ac03a9666c619ed118c39da0713",
+          "day": "2024-07-07",
+          "tree": "69ce1fba0bccd880c45cfe80312119019dbad206"
+        },
+        {
+          "clock": "2024-07-08T08:00:37Z",
+          "commit": "301a206832937f235b69317a77e4aea16d1af7d2",
+          "day": "2024-07-08",
+          "tree": "efd842f141d992016871af488c0c06b76ea98b1d"
+        },
+        {
+          "clock": "2024-07-09T08:00:45Z",
+          "commit": "822c1c41802e493b0e77b214b2af5bedc418da98",
+          "day": "2024-07-09",
+          "tree": "3e18928bd6e27cf6c39b74b38e9eba0c4801eb4a"
+        },
+        {
+          "clock": "2024-07-10T08:00:13Z",
+          "commit": "509b24424f61bd6c7e9f3bfcd3a847124dd4dbe5",
+          "day": "2024-07-10",
+          "tree": "a80190d9a1ff674da763867b84b994943721098b"
+        },
+        {
+          "clock": "2024-07-11T08:00:13Z",
+          "commit": "fb0cebbe4ed385eae5036a92aaada1e5644b7bd0",
+          "day": "2024-07-11",
+          "tree": "32333f25adf6b7422ab690eb7f8929e279f5894a"
+        },
+        {
+          "clock": "2024-07-12T08:00:13Z",
+          "commit": "edf1146e27fb1a11b9aa1ef726a377f4ca31b589",
+          "day": "2024-07-12",
+          "tree": "eaa794c3a09ba0ea92cf7b7051eb3b10131835f2"
+        },
+        {
+          "clock": "2024-07-13T08:00:13Z",
+          "commit": "e15d3bd3c2f811b4945d4d51890cf69af8721764",
+          "day": "2024-07-13",
+          "tree": "a84c20757fa5faed72825fb41770f1efbc236686"
+        },
+        {
+          "clock": "2024-07-14T08:00:13Z",
+          "commit": "77b10dbb23453fa3efd5e79a71ab2d5e384ae7a2",
+          "day": "2024-07-14",
+          "tree": "bbc0e6841327c84f82d1d6c28a974b0e7919887a"
+        },
+        {
+          "clock": "2024-07-15T08:00:13Z",
+          "commit": "3e3f4141dd58a69ab3db4259fc413cfaab3d62b7",
+          "day": "2024-07-15",
+          "tree": "80779c5de51a1b3285de3dc1d6ebe554c5dd4baa"
+        },
+        {
+          "clock": "2024-07-16T08:00:12Z",
+          "commit": "e8acc7291e7d8787c0b87745982d109fa591f390",
+          "day": "2024-07-16",
+          "tree": "a68c94d83a6f15407ea0fdb803d9d8be07638872"
+        },
+        {
+          "clock": "2024-07-17T08:00:13Z",
+          "commit": "66e662aa1b2327a3454d84d74b5721464f23240a",
+          "day": "2024-07-17",
+          "tree": "da7e7771ff9cfc9913d9eb7f8b7c3ce5a563965d"
+        },
+        {
+          "clock": "2024-07-18T08:00:14Z",
+          "commit": "b7768aab0bec8ad03cb39a63acf1d46532fa3097",
+          "day": "2024-07-18",
+          "tree": "ecedbddc02034d793437c4035cafed2967074ab3"
+        },
+        {
+          "clock": "2024-07-19T08:00:13Z",
+          "commit": "91a0279e593d5b4eaf135f8fd3975a5b87c7e893",
+          "day": "2024-07-19",
+          "tree": "f26f6179fd2204964e0529630c0284b3935c5096"
+        },
+        {
+          "clock": "2024-07-20T08:00:13Z",
+          "commit": "51f2b4cc9645013e5448527db5274c9419599658",
+          "day": "2024-07-20",
+          "tree": "cf49bb70c9400cac847b9b3a8f757cea5f70111e"
+        },
+        {
+          "clock": "2024-07-21T08:00:20Z",
+          "commit": "8603b6ce467752076b63a9be45342a55ab8b065a",
+          "day": "2024-07-21",
+          "tree": "ba20c3abe1624cf1aeac2531fff70b60488a5553"
+        },
+        {
+          "clock": "2024-07-22T08:00:14Z",
+          "commit": "007fd065c54d9ea71764f06df6af321774aa9042",
+          "day": "2024-07-22",
+          "tree": "07e3038897d6b5318827b352dad7ddd8963d0d45"
+        },
+        {
+          "clock": "2024-07-23T08:00:13Z",
+          "commit": "b688dd5a492be1adcf1336412c79715ecf4f5129",
+          "day": "2024-07-23",
+          "tree": "a61adc1ebbdb94bb500ecc12e2a33c8f899c3764"
+        },
+        {
+          "clock": "2024-07-24T08:00:13Z",
+          "commit": "c4bd0eae5e08d9e19cb993a020572d144746a8f8",
+          "day": "2024-07-24",
+          "tree": "dd9fa303b81d9bad0a0a1a883d5ccb76cd3bb62b"
+        },
+        {
+          "clock": "2024-07-25T08:00:47Z",
+          "commit": "dc4d39fde8fa0e843aad2f2aecfbe13510f53f88",
+          "day": "2024-07-25",
+          "tree": "d49e187e1f9fb4a4fa0f7c2fb90e33d29bee0a5f"
+        },
+        {
+          "clock": "2024-07-26T08:00:13Z",
+          "commit": "a9f86481c8dee43a754c06bade9fedfbf20337c9",
+          "day": "2024-07-26",
+          "tree": "189815873f7c8b3224e2872df31d33a312416e54"
+        },
+        {
+          "clock": "2024-07-27T08:00:16Z",
+          "commit": "167774bef9d5cc6d55a2c4978c2faf29b7d943b5",
+          "day": "2024-07-27",
+          "tree": "bee84cd9fb72bfba6ceb5d4f000824ffcc97357d"
+        },
+        {
+          "clock": "2024-07-28T08:00:14Z",
+          "commit": "fcf0271da8e896d9560fced058d71231c2f39f36",
+          "day": "2024-07-28",
+          "tree": "3a0491050d0a428d8293f89bdd05cba8c0cf216a"
+        },
+        {
+          "clock": "2024-07-29T08:00:12Z",
+          "commit": "6b91224d68972df1cb8a9cfe868bb89296509689",
+          "day": "2024-07-29",
+          "tree": "19991afa069263516dfc5861648d15b1b6b96660"
+        },
+        {
+          "clock": "2024-07-30T08:00:13Z",
+          "commit": "9c0f9a08a9ce5d628bf2b05212ac334ee1e2d039",
+          "day": "2024-07-30",
+          "tree": "6d58459794293fa0975fb7c3224520fe03617865"
+        },
+        {
+          "clock": "2024-07-31T08:00:15Z",
+          "commit": "ed50f8057fb240a1d7c159e840dbbb96b4af9c98",
+          "day": "2024-07-31",
+          "tree": "8a68e4470b57cf82e0800edbd7d45f972960f8f2"
+        },
+        {
+          "clock": "2024-08-01T08:00:14Z",
+          "commit": "719c06a188fbc54d42afa3073a3c62eb0a81f587",
+          "day": "2024-08-01",
+          "tree": "36acc3381e691fcd4e6e9f56be2cd63be6f720c8"
+        },
+        {
+          "clock": "2024-08-02T08:00:13Z",
+          "commit": "d1fc4f7e1bac475d38398a7c15f13d591f4b6a7d",
+          "day": "2024-08-02",
+          "tree": "7df165ecf0dd2e8764543343a32753cdca6e6160"
+        },
+        {
+          "clock": "2024-08-03T08:00:13Z",
+          "commit": "fc3f513a289476e90a3eae268ed994d3e258de4f",
+          "day": "2024-08-03",
+          "tree": "69f42147d209ee1012611064b8220dc9b4a12b74"
+        },
+        {
+          "clock": "2024-08-04T08:00:13Z",
+          "commit": "4e9bf890878a13dc374020b8671ce41857e81257",
+          "day": "2024-08-04",
+          "tree": "67007f432bdfac7f242ac03a81b0dd25dc044a0c"
+        },
+        {
+          "clock": "2024-08-05T08:00:13Z",
+          "commit": "d6094fcf3f10892f6b5a4e7dbea1f473bae13870",
+          "day": "2024-08-05",
+          "tree": "7f0653f79080d51fca017a58029329026c3bc30e"
+        },
+        {
+          "clock": "2024-08-06T08:01:05Z",
+          "commit": "b7aeea8da67a9c05c300a615de1e3581d0ddbda6",
+          "day": "2024-08-06",
+          "tree": "487079759e56aa31ddc644dbdef0f06335175732"
+        },
+        {
+          "clock": "2024-08-07T08:01:06Z",
+          "commit": "ebff2d7c2d208079f292f50a4f276f98e820d71b",
+          "day": "2024-08-07",
+          "tree": "961df86459d27588a8f6a1339ee8af0dadf7753b"
+        },
+        {
+          "clock": "2024-08-08T08:01:06Z",
+          "commit": "48b716675032250da9537123db9e3ae642a0e221",
+          "day": "2024-08-08",
+          "tree": "a4a07e20ba2385b8e96629369b38f51910116726"
+        },
+        {
+          "clock": "2024-08-09T08:01:04Z",
+          "commit": "d3dea2ac16664580422b4f1b4bff7a95766a5a62",
+          "day": "2024-08-09",
+          "tree": "c57dcaa515d01b929e5c131c0197955689ab4cf7"
+        },
+        {
+          "clock": "2024-08-10T08:01:05Z",
+          "commit": "3fd5143d27046638bda88e6272647e71ddd17592",
+          "day": "2024-08-10",
+          "tree": "0ca6e6cec1817c75a8530a15a294f72e9a484ad0"
+        },
+        {
+          "clock": null,
+          "commit": null,
+          "day": "2024-08-11",
+          "tree": null
+        },
+        {
+          "clock": "2024-08-12T08:01:07Z",
+          "commit": "553a1295b447030018a926c157d6eba190d22045",
+          "day": "2024-08-12",
+          "tree": "170e99cd337e65cc6f661bd0c3e908f321927075"
+        },
+        {
+          "clock": "2024-08-13T08:00:56Z",
+          "commit": "6a4051858738ec1a114f95291e242504ec3ab036",
+          "day": "2024-08-13",
+          "tree": "8ea96fd1fa1c22a4dfa050a9b4bd3ee72fa2f687"
+        },
+        {
+          "clock": "2024-08-14T08:01:04Z",
+          "commit": "72b794c1ddacab5db8f0c6f741e8d2cbe930de87",
+          "day": "2024-08-14",
+          "tree": "62a0e994edbeffd20f9e85e47853283b85d5d0af"
+        },
+        {
+          "clock": "2024-08-15T08:01:03Z",
+          "commit": "970e434e8aeb01fc9c3fb63fba9780fe55f74f39",
+          "day": "2024-08-15",
+          "tree": "dd925cc0f77ca49d128adb7b0de4c81e49494c60"
+        },
+        {
+          "clock": "2024-08-16T08:01:03Z",
+          "commit": "3735c1427f6bd25572d0da6ba6039dc658fb6f76",
+          "day": "2024-08-16",
+          "tree": "bbe52e8bfa76770297f4cf8e3097356be6bc0ce7"
+        },
+        {
+          "clock": "2024-08-17T08:01:05Z",
+          "commit": "57d3d29aecd1ba7c6a3d8558e2e200d92440baca",
+          "day": "2024-08-17",
+          "tree": "03e2e66056da201e90b8dd57cf7f174986c91f9b"
+        },
+        {
+          "clock": "2024-08-18T08:01:05Z",
+          "commit": "24a766167e03cee816b1e382184cafc53a6ee084",
+          "day": "2024-08-18",
+          "tree": "eb4b2cc59999776d48d04c2204bb800e8e510a6f"
+        },
+        {
+          "clock": "2024-08-19T08:00:58Z",
+          "commit": "c70d0ae0b43186ee2915302f23b44262e026442e",
+          "day": "2024-08-19",
+          "tree": "d6739b5bcf506ad8d5e20c87cc892dcf7f5c90ad"
+        },
+        {
+          "clock": "2024-08-20T08:02:15Z",
+          "commit": "92421f46640338bdedbf82387f31fcf3163c23a0",
+          "day": "2024-08-20",
+          "tree": "9ec4e4b6e020c998323a6dc59bbad67fd77db97c"
+        },
+        {
+          "clock": "2024-08-21T08:02:15Z",
+          "commit": "0e49ba0f3f6a1d26c8fb9f21d1f3433c03e768b5",
+          "day": "2024-08-21",
+          "tree": "1f3c484223d60b2788a14b47d2605bf6f315f675"
+        },
+        {
+          "clock": "2024-08-22T08:00:59Z",
+          "commit": "3f072c7b9b9ec0e3b3a86956309a76ad8d9c6415",
+          "day": "2024-08-22",
+          "tree": "ec731db2860932565c594a33fc0ed89de6f3051d"
+        },
+        {
+          "clock": "2024-08-23T08:00:56Z",
+          "commit": "ce8c347503c3b7348fcc7e146603b7a6f59e9660",
+          "day": "2024-08-23",
+          "tree": "d809eeb86dcc4ae977bc1abb525e9626184813fc"
+        },
+        {
+          "clock": "2024-08-24T08:00:57Z",
+          "commit": "00979adf0084d5a21a084a91144cdba0806ee1da",
+          "day": "2024-08-24",
+          "tree": "9e667a661bfaf15cc5915679a24600accd2dffb8"
+        },
+        {
+          "clock": "2024-08-25T08:01:02Z",
+          "commit": "cfcaad13062b2358d037e37b957c7b4f32253b4a",
+          "day": "2024-08-25",
+          "tree": "ea25f73c9be484b1f9739c7165bb013fb5c28df4"
+        }
+      ],
+      "signature_verified_count": 0,
+      "url": "https://api.github.com/repos/NCEDC/NCSS-catalogs/commits?sha=514b3bde75fadad773bbb38c880a3a25fa0671c2&since=2024-06-30T00:00:00Z&until=2024-08-26T23:59:59Z&per_page=100&page=1"
+    },
+    {
+      "after_noon_commits": 0,
+      "all_same_day_slots_covered": true,
+      "block": "validation",
+      "clock_semantics": "Git committer UTC proxy only",
+      "commit_metadata_sha256": "5e755e22681ab22473c68d3b8509199b5f6ada88ffbdaf7ebc85a0ef95209fa7",
+      "covered_slots": 56,
+      "exact_noon_ties": 0,
+      "gap_days": [],
+      "multiple_preissue_days": [],
+      "public_availability_proven": false,
+      "required_daily_slots": 56,
+      "returned_commit_count": 58,
+      "selected": [
+        {
+          "clock": "2025-01-01T09:01:18Z",
+          "commit": "b90b4fc64f10651c9956f0527a47a9001e527923",
+          "day": "2025-01-01",
+          "tree": "accafdb209bf68fadec8a1d5230debc46018a2d3"
+        },
+        {
+          "clock": "2025-01-02T09:01:20Z",
+          "commit": "6028318c827494f57ef0af6f049e6a7e593f202a",
+          "day": "2025-01-02",
+          "tree": "f2816d9a9a58530b899d537e8c81351a1bb7c794"
+        },
+        {
+          "clock": "2025-01-03T09:01:18Z",
+          "commit": "6bac66f8bb1c195a7535f969520a07f2f8f8ae4e",
+          "day": "2025-01-03",
+          "tree": "5da7be0a68f3e08af176884b4f4c26bd800baaa1"
+        },
+        {
+          "clock": "2025-01-04T09:01:23Z",
+          "commit": "ea97a1dde074f3fc58570bbf22392f0bdc07b584",
+          "day": "2025-01-04",
+          "tree": "56c3b943d2bcd06e35d875d27d25a836d909618d"
+        },
+        {
+          "clock": "2025-01-05T09:01:15Z",
+          "commit": "c2070c9f574f524812d0c8ae256d46f2bd8cdcdc",
+          "day": "2025-01-05",
+          "tree": "4af57c7083d8b1de7b9a0e172e4b3cdb55b495ad"
+        },
+        {
+          "clock": "2025-01-06T09:01:17Z",
+          "commit": "fe65d856e4fa24a0aa45e50f2f2a1bdb4208beb4",
+          "day": "2025-01-06",
+          "tree": "ff1cb23cdace4b3a88dbad56be6c407fd5c2239d"
+        },
+        {
+          "clock": "2025-01-07T09:01:21Z",
+          "commit": "267f1432a462d1a5a4b97b8e473bb3cff74a8059",
+          "day": "2025-01-07",
+          "tree": "5b333e8517302f51df9d35eadf7897967d9c034d"
+        },
+        {
+          "clock": "2025-01-08T09:01:21Z",
+          "commit": "ffa15d8498bd67d3943eed9b53a84a74947f72bd",
+          "day": "2025-01-08",
+          "tree": "97c2db7b9f12b41b581e50dea50aee4753f7483f"
+        },
+        {
+          "clock": "2025-01-09T09:01:22Z",
+          "commit": "b411cdffce5f29b7a38db09f09a940f64bb49ede",
+          "day": "2025-01-09",
+          "tree": "5cc314cc328b7a46b23bc6bf713ed3591bf38208"
+        },
+        {
+          "clock": "2025-01-10T09:01:23Z",
+          "commit": "41f0f18ffaed6f881ede252ce3a3fd702ebd3abd",
+          "day": "2025-01-10",
+          "tree": "c74e052703c13a7674a33a631993867768bb1230"
+        },
+        {
+          "clock": "2025-01-11T09:01:24Z",
+          "commit": "b224e1e1a05881cb4ef0ff2a366178341f7c47d4",
+          "day": "2025-01-11",
+          "tree": "4b8a2214844548b00b76ee392fd35df3db564bab"
+        },
+        {
+          "clock": "2025-01-12T09:01:15Z",
+          "commit": "996eebd0c80ee4f9b72bfd9590dca96a6864b3d6",
+          "day": "2025-01-12",
+          "tree": "78ae14423f252702e818143921646c0a0221ae2d"
+        },
+        {
+          "clock": "2025-01-13T09:01:19Z",
+          "commit": "0d3878ddfc40c23730a79dbee6378b8219101d6f",
+          "day": "2025-01-13",
+          "tree": "fcbb30d45cc7bb80d22e0014a13332d9aae3680e"
+        },
+        {
+          "clock": "2025-01-14T09:00:11Z",
+          "commit": "2396617062288c784289a62289fd4457cb51a185",
+          "day": "2025-01-14",
+          "tree": "bd135b607d9b8bcba6a1b5460af52fcc7f6d7ff9"
+        },
+        {
+          "clock": "2025-01-15T09:00:12Z",
+          "commit": "26d43a1fcf77f53df667683117fedb0960b3067d",
+          "day": "2025-01-15",
+          "tree": "8c176477d3392629a21ca26a3b2f73798fbe0f52"
+        },
+        {
+          "clock": "2025-01-16T09:00:13Z",
+          "commit": "d86b72c796181b346c7b64e2b680f7c1ac60d7b0",
+          "day": "2025-01-16",
+          "tree": "1df21e328835b9bab017f938e125fccb1fd439a4"
+        },
+        {
+          "clock": "2025-01-17T09:00:12Z",
+          "commit": "cdfbd737765dee2a3843626f20713c5ddab7f705",
+          "day": "2025-01-17",
+          "tree": "cc645f8911c5f4444d4c80010c9bcb5fd68a7f24"
+        },
+        {
+          "clock": "2025-01-18T09:00:12Z",
+          "commit": "9c01bea1f1ce778bfb10e9194d05594b4431b239",
+          "day": "2025-01-18",
+          "tree": "f0467d4c989f47d29d585f29a0cfa917406eb320"
+        },
+        {
+          "clock": "2025-01-19T09:00:12Z",
+          "commit": "de241ccbef6dfa49e481502072ba4666a70742d9",
+          "day": "2025-01-19",
+          "tree": "9f70a399d52d7f9737cf511289e97aa870f0ff44"
+        },
+        {
+          "clock": "2025-01-20T09:00:13Z",
+          "commit": "c4483860a3ce99877c44e7806650eb98e563bb75",
+          "day": "2025-01-20",
+          "tree": "bad08d2b51db372b154692faaf7e687bd825940c"
+        },
+        {
+          "clock": "2025-01-21T09:00:14Z",
+          "commit": "f6cd01bf4e2540d093a1e06bdcbaf49fc8a9ea6d",
+          "day": "2025-01-21",
+          "tree": "f738694c1bc669da811c6feb6e7cf58a487d8358"
+        },
+        {
+          "clock": "2025-01-22T09:00:13Z",
+          "commit": "0ba35cd1f7c5136a7e44bea7a89013865bae16e8",
+          "day": "2025-01-22",
+          "tree": "f78660993b6d85a19c044fb2cd7f5d6c364223ed"
+        },
+        {
+          "clock": "2025-01-23T09:00:13Z",
+          "commit": "8463f6097d75e9df72b1790b20b9dc4d53f118ef",
+          "day": "2025-01-23",
+          "tree": "e1e4ca4c9c72359d2003c57d9ee1d89845682b26"
+        },
+        {
+          "clock": "2025-01-24T09:00:15Z",
+          "commit": "5180de3d82c2d583fff9ae59b921df20d4eb5854",
+          "day": "2025-01-24",
+          "tree": "4e9bd21eab88b827f14dee5cd748951c344af530"
+        },
+        {
+          "clock": "2025-01-25T09:00:14Z",
+          "commit": "3d04a7179e0355108426d63e683823056b1a35bd",
+          "day": "2025-01-25",
+          "tree": "e8594fdd1f53a6365823e0023fc0279296fb6252"
+        },
+        {
+          "clock": "2025-01-26T09:00:14Z",
+          "commit": "3c19866da3d78261a039f32fffe2d385abcf8045",
+          "day": "2025-01-26",
+          "tree": "5f2dd0a7a26afd7cbbf2e6c649e264bfc3194ea0"
+        },
+        {
+          "clock": "2025-01-27T09:00:13Z",
+          "commit": "8b1ce3836b9dfac2b4b7e8005ff62094cc497910",
+          "day": "2025-01-27",
+          "tree": "38e6bbef05a31d824062cf2e78cc686eb18654f2"
+        },
+        {
+          "clock": "2025-01-28T09:00:15Z",
+          "commit": "a9594143d228b2bc66fa1e27affc3acf8c2260e3",
+          "day": "2025-01-28",
+          "tree": "572bd34a5c4cf15eac998f9a479cfb256b89267c"
+        },
+        {
+          "clock": "2025-01-29T09:00:15Z",
+          "commit": "dde5eebc3dd4fe5e22597b28ce3b85881559a46b",
+          "day": "2025-01-29",
+          "tree": "1d88a037f3378d7e9a89e1bd59c2a5c088c690f6"
+        },
+        {
+          "clock": "2025-01-30T09:00:16Z",
+          "commit": "d7b9d6f37915c70fa2cc938bf623ac34bf7446c6",
+          "day": "2025-01-30",
+          "tree": "cbe620824d9dbf9c7a0dcf1ce2694b5e3757bdcf"
+        },
+        {
+          "clock": "2025-01-31T09:00:16Z",
+          "commit": "131fa15385ceb9c3e96dbb2df7559f665c1fe13d",
+          "day": "2025-01-31",
+          "tree": "259fc77a9afebf630395fe74a154f43ba6cf5876"
+        },
+        {
+          "clock": "2025-02-01T09:00:15Z",
+          "commit": "f0023ab0235418859b84623dfeb3cb43a1dc39c6",
+          "day": "2025-02-01",
+          "tree": "168ea80c7e7f818ec24dbc8025bd4514a6b62b77"
+        },
+        {
+          "clock": "2025-02-02T09:00:15Z",
+          "commit": "5bd6386c464a59156801617cb085e24740aedb34",
+          "day": "2025-02-02",
+          "tree": "577a56452cea6d4d6df022674cf59bc42e1eeaa6"
+        },
+        {
+          "clock": "2025-02-03T09:01:23Z",
+          "commit": "3cb080dc90b003a970b741960a84e6eaf3fc4475",
+          "day": "2025-02-03",
+          "tree": "b5e4c77e9f25255910a25e238a500a24229dab9c"
+        },
+        {
+          "clock": "2025-02-04T09:01:27Z",
+          "commit": "c74e1e17339758a306905687f67978583c11da6c",
+          "day": "2025-02-04",
+          "tree": "3c4b6cd7be290cec06f7a01b4a3c139b3ff7c56e"
+        },
+        {
+          "clock": "2025-02-05T09:01:24Z",
+          "commit": "3d55c26fa4387b43614312ea80fe6e71f42f1814",
+          "day": "2025-02-05",
+          "tree": "6c3194c1a27b5cbbd01e94da9ff1a6e24da144f4"
+        },
+        {
+          "clock": "2025-02-06T09:01:20Z",
+          "commit": "93746345592b3c1ea58ca253b3e50b007413811a",
+          "day": "2025-02-06",
+          "tree": "c4edc8f0a62a8c99f5464ffda02ee3360b5bc74a"
+        },
+        {
+          "clock": "2025-02-07T09:01:27Z",
+          "commit": "73ea46c68684acca362ea169579a77eb76ccad83",
+          "day": "2025-02-07",
+          "tree": "e4e0b8b768a9f5849e10a7c6256228f1e69ccdd2"
+        },
+        {
+          "clock": "2025-02-08T09:01:27Z",
+          "commit": "c7b51b835960f92aab3e1e6cd2d50f1be80905e7",
+          "day": "2025-02-08",
+          "tree": "98cf74a929a2db0875e30169e78d6ccd5b5109a2"
+        },
+        {
+          "clock": "2025-02-09T09:00:17Z",
+          "commit": "c38884b65b52de64359acd89015c0acb07b68d5c",
+          "day": "2025-02-09",
+          "tree": "6c6b913d4cee24b966bbcb72b2b96a31a98f7117"
+        },
+        {
+          "clock": "2025-02-10T09:00:17Z",
+          "commit": "18c2b507cb844966a635205ec10407796470fe4c",
+          "day": "2025-02-10",
+          "tree": "588c1d81cfb7aa9b8db68bd28db7f6e947f72b69"
+        },
+        {
+          "clock": "2025-02-11T09:00:18Z",
+          "commit": "a5b40e96781dc719824e0ecddff8238e8863ffdc",
+          "day": "2025-02-11",
+          "tree": "7a93623ecaff694e2f574da229abe6d94d9d3231"
+        },
+        {
+          "clock": "2025-02-12T09:00:20Z",
+          "commit": "61c5dc62edbada309a0c6c5dd3617e7d6c5a2c9a",
+          "day": "2025-02-12",
+          "tree": "67db270f15c20e340237252c3b20a91a8cb5cc0a"
+        },
+        {
+          "clock": "2025-02-13T09:00:18Z",
+          "commit": "866e10f11529e3221a253dd716fa758be8b46196",
+          "day": "2025-02-13",
+          "tree": "12508280309857ddd9df7cfc739ad47cc5ed4bb6"
+        },
+        {
+          "clock": "2025-02-14T09:00:19Z",
+          "commit": "0c38abaca6d2288890af1b283506265b4b6836bf",
+          "day": "2025-02-14",
+          "tree": "b31e9228129ae01c89ab4b660453b3fbe7cac438"
+        },
+        {
+          "clock": "2025-02-15T09:00:17Z",
+          "commit": "197e3534a9734a57228fa6d2e37d7695b7ab575c",
+          "day": "2025-02-15",
+          "tree": "e8f56849a5baf71d2c6856e84687e75633ac0654"
+        },
+        {
+          "clock": "2025-02-16T09:00:20Z",
+          "commit": "399b7f536b699a7fd35f7d83b1afd72fb5f6d6b7",
+          "day": "2025-02-16",
+          "tree": "2b1077f5774a5176725cfe9d4bdad1cffa9486ba"
+        },
+        {
+          "clock": "2025-02-17T09:00:19Z",
+          "commit": "20d7ba6c42697673837bfc65622ecf880d6c67ba",
+          "day": "2025-02-17",
+          "tree": "2876cfe9d68ea25fbf1f2e543f87969dd575f858"
+        },
+        {
+          "clock": "2025-02-18T09:00:21Z",
+          "commit": "45123fa0417aa9f465360bb7f73c5ab9ec1882c3",
+          "day": "2025-02-18",
+          "tree": "ff82573306e34be4af194bd7200a737e466d5daa"
+        },
+        {
+          "clock": "2025-02-19T09:00:21Z",
+          "commit": "3acfca9498951fc17c0020444073105ffcb56ee2",
+          "day": "2025-02-19",
+          "tree": "8619a2f9125a731ebd65cda4093f043db9e8482d"
+        },
+        {
+          "clock": "2025-02-20T09:00:20Z",
+          "commit": "ebd3bdcf5f94be49a3b9a47649d5bafce2995f14",
+          "day": "2025-02-20",
+          "tree": "61288ac53b54f3d96a3dab9c6c28d17af3a6e37d"
+        },
+        {
+          "clock": "2025-02-21T09:00:19Z",
+          "commit": "5718110a2abee39818ea994f9993899f2d9a191c",
+          "day": "2025-02-21",
+          "tree": "d0a8193e1e8007155dcdd009f3c3985f5c30360b"
+        },
+        {
+          "clock": "2025-02-22T09:00:19Z",
+          "commit": "864368b3199912a26d3145c4b7f7886b8d3bb37c",
+          "day": "2025-02-22",
+          "tree": "6ddbb0507ac9ea35b749671d5c5d6ea001eb3417"
+        },
+        {
+          "clock": "2025-02-23T09:00:22Z",
+          "commit": "5401fb0653a4fb985c8b7b26a9aad2afa8607be5",
+          "day": "2025-02-23",
+          "tree": "70ad47b689e5142e5fa19a49b057b5c9c533febb"
+        },
+        {
+          "clock": "2025-02-24T09:00:21Z",
+          "commit": "2ea5d0b68b14d89d8f9983cf63673b36a88e8ce1",
+          "day": "2025-02-24",
+          "tree": "171dcb706ddf297dad67dc1540fbd28e9846387f"
+        },
+        {
+          "clock": "2025-02-25T09:00:19Z",
+          "commit": "679002002157841290328a82706f8e1e59b9db50",
+          "day": "2025-02-25",
+          "tree": "54da66d12db213d2baea22063f8cbac1ab4b1d4d"
+        }
+      ],
+      "signature_verified_count": 0,
+      "url": "https://api.github.com/repos/NCEDC/NCSS-catalogs/commits?sha=514b3bde75fadad773bbb38c880a3a25fa0671c2&since=2024-12-31T00:00:00Z&until=2025-02-26T23:59:59Z&per_page=100&page=1"
+    }
+  ],
+  "boundary_blob_metadata": [
+    {
+      "basename": "2024.ehpcsv",
+      "blob": "55a7b93eeaa7ebce611640802b6250afea6d3f9c",
+      "blob_content_accessed": false,
+      "bytes": 2432498,
+      "commit": "43c397798bc226160e5eb4c1115b079756c0c9be",
+      "day": "2024-07-01",
+      "directory": "453bf711b23d9493f5757efd8bd6751fadb5cc4e",
+      "tree": "4b3746316791396cda679067c620765956b4002b"
+    },
+    {
+      "basename": "2024.ehpcsv",
+      "blob": "832d8399c5082d2a84514bed6e80f1048613f3dd",
+      "blob_content_accessed": false,
+      "bytes": 3099668,
+      "commit": "cfcaad13062b2358d037e37b957c7b4f32253b4a",
+      "day": "2024-08-25",
+      "directory": "6c0d4b7a271162213f2f9db5a67b76f76f0b02cc",
+      "tree": "ea25f73c9be484b1f9739c7165bb013fb5c28df4"
+    },
+    {
+      "basename": "2025.ehpcsv",
+      "blob": "41f821cd2c67c02e999d239badd3143d65567bc9",
+      "blob_content_accessed": false,
+      "bytes": 5765,
+      "commit": "b90b4fc64f10651c9956f0527a47a9001e527923",
+      "day": "2025-01-01",
+      "directory": "8fe72c5a87eeed94b124e0881e6917ba30ec6736",
+      "tree": "accafdb209bf68fadec8a1d5230debc46018a2d3"
+    },
+    {
+      "basename": "2025.ehpcsv",
+      "blob": "45d3cea1f0c560d7972df917c8778bde71757db7",
+      "blob_content_accessed": false,
+      "bytes": 792809,
+      "commit": "679002002157841290328a82706f8e1e59b9db50",
+      "day": "2025-02-25",
+      "directory": "bf5d1d5f4337aa0219405a62523a19362b118f51",
+      "tree": "54da66d12db213d2baea22063f8cbac1ab4b1d4d"
+    }
+  ],
+  "catalog_values_accessed": false,
+  "pinned_head": "514b3bde75fadad773bbb38c880a3a25fa0671c2",
+  "real_report_calibration_score": null,
+  "status": "metadata_proxy_gap_and_public_receipt_unproven"
+}

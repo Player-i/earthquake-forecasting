@@ -1,0 +1,39 @@
+{
+  "assessment_score": null,
+  "calibration_counts_by_year": {
+    "2016": 31,
+    "2017": 36,
+    "2018": 38,
+    "2019": 31,
+    "2020": 28
+  },
+  "calibration_days": 1827,
+  "calibration_reports": 164,
+  "expected_count_all_arms": 2.692939244663383,
+  "geometry": {
+    "depth_km": [
+      0,
+      30
+    ],
+    "eligible_active_cells": 12677,
+    "eligible_mask_sha256": "e4c44f569e0d9e2f1e3079fd09ddd40b3071651f0c1cf8f0aa88ec005f05be3d",
+    "eligible_space_magnitude_bins": 392987,
+    "excluded_rectangles": 31,
+    "magnitude_lower": 5.95,
+    "native_width_degrees": 2.0,
+    "source_active_cells": 16200,
+    "source_cells": 16200,
+    "terminal_lower": 8.95,
+    "terminal_numeric_upper": 9.05
+  },
+  "geometry_diagnostic_sha256": "abce944a1acaa524d5c787829844caf3ebce0eb987d3f37fad3901e9238c1982",
+  "normalized_map_fingerprints": {
+    "baseline": "a34d210092ec3cd27baf3646dafedee47da6a19cae274f28c21e4ac5492aafd9",
+    "candidate": "c274e1653646099570abdc92f954d55a92a6fc6f25bde9de216ffb4c63aec169",
+    "quarter": "1dca48800dbb4e58eef36759cf375558e85008a822ab37473bd215d001380c4d"
+  },
+  "reference_clock_same_day_carry_records": 7,
+  "source_ledger_sha256": "5d0030a611f513c78edb57ca27fd936e97ca8e6addcdbdf2242e1eea9a2c792c",
+  "status": "forecast_gate_passed",
+  "target_values_read": false
+}

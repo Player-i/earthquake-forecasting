@@ -1,0 +1,42 @@
+{
+  "assessment_score": null,
+  "calibration_values_read": false,
+  "gcmt_provenance_limit": "2021 HTTP validators and fixed byte length do not authenticate original publication bytes cryptographically; frozen current SHA256 only.",
+  "model_commit": "fa789f0a32041532b89a8c2005befd90153cc6ca",
+  "model_release": "v0.4.0",
+  "model_release_utc": "2021-03-24T22:04:12Z",
+  "rate_values_read": false,
+  "records": [
+    {
+      "bytes": 33438150,
+      "content_encoding": null,
+      "content_length": "33438150",
+      "etag": "\"bbe8f80d697ac42225dc04e6b438a9412bac9ea9f26065161631de45dd2c7c80\"",
+      "file": "GEAR1_downsampled.dat",
+      "final_url": "https://raw.githubusercontent.com/cseptesting/pycsep/fa789f0a32041532b89a8c2005befd90153cc6ca/csep/artifacts/ExampleForecasts/GriddedForecasts/GEAR1_downsampled.dat",
+      "git_blob_sha1": "3bd977f036bf44bcea90fc86fa162aa019cd366f",
+      "http_status": 200,
+      "last_modified": null,
+      "sha256": "6d900344af3ad78c424eaacc8bc552abb9ff92a0959f56e14fe21e0387e9e744",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/cseptesting/pycsep/fa789f0a32041532b89a8c2005befd90153cc6ca/csep/artifacts/ExampleForecasts/GriddedForecasts/GEAR1_downsampled.dat"
+    },
+    {
+      "bytes": 23016960,
+      "content_encoding": null,
+      "content_length": "23016960",
+      "etag": "\"15f3600-5c857a95ccb24\"",
+      "file": "jan76_dec20.ndk",
+      "final_url": "https://www.ldeo.columbia.edu/~gcmt/projects/CMT/catalog/jan76_dec20.ndk",
+      "git_blob_sha1": "3eddec3401e0f60d46e940aa9a2be46acbff27cc",
+      "http_status": 200,
+      "last_modified": "Fri, 30 Jul 2021 14:01:52 GMT",
+      "sha256": "baed5ad29a69b57344c6025b27769b1012858aa6b5c807f984696d573c0f0eb4",
+      "status": "ok",
+      "url": "https://www.ldeo.columbia.edu/~gcmt/projects/CMT/catalog/jan76_dec20.ndk"
+    }
+  ],
+  "stage": "await_source_ledger_commit",
+  "status": "acquisition_complete",
+  "target_values_read": false
+}

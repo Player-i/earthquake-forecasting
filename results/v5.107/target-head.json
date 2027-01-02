@@ -1,0 +1,21 @@
+{
+  "assessment_score": null,
+  "records": [
+    {
+      "content_encoding": null,
+      "content_length": "74115",
+      "etag": "\"12183-62fc3251b82ac\"",
+      "file": "nov24.ndk",
+      "final_url": "https://www.ldeo.columbia.edu/~gcmt/projects/CMT/catalog/NEW_MONTHLY/2024/nov24.ndk",
+      "http_status": 200,
+      "last_modified": "Fri, 07 Mar 2025 16:30:47 GMT",
+      "status": "ok",
+      "url": "https://www.ldeo.columbia.edu/~gcmt/projects/CMT/catalog/NEW_MONTHLY/2024/nov24.ndk"
+    }
+  ],
+  "stage": "await_target_metadata_ledger_commit",
+  "status": "metadata_complete",
+  "target_payload_fetched": false,
+  "target_values_parsed": false,
+  "target_values_read": false
+}

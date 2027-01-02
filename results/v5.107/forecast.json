@@ -1,0 +1,9 @@
+{
+  "assessment_score": null,
+  "error": "NDK record: invalid reference UTC time (including seconds=60)",
+  "error_type": "ValueError",
+  "individual_record_locator_redacted": true,
+  "stage": "geometry_calibration",
+  "status": "blocked",
+  "target_values_read": false
+}

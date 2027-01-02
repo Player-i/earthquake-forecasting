@@ -1,0 +1,140 @@
+{
+  "assessment_score": null,
+  "calibration_days": 2922,
+  "calibration_reports": 126,
+  "expected_count_all_arms": 5.303901437371663,
+  "normalized_bin_probability_fingerprints": {
+    "PPE": "55d690d481f04cfbc6fac5e2903f9fcd1db2f182e87e3a829e2054e5f3fccec7",
+    "SUP": "a6f54e06a7e3884b7dc97c00ce32a401b4913d61e87c6b266cdd1c820210173e",
+    "mixture": "ec32444a9d6299950b17dd4eed22d7f9ed75199e857f5462973e13fda53fb0e0"
+  },
+  "source_geometry": {
+    "PPE_rate_fingerprint_sha256": "fa03273f01ada4356d98f8405575d31594ce74a9e1a54cfc6a21f037bab4c6d0",
+    "SUP_rate_fingerprint_sha256": "28599903c4f2bc80a13ffef1c6498ba6c2f67367c6ad64c855c2aeebc06d731c",
+    "V597_geometry_ledger_sha256": "263cf5a5502b3d6a485b6412081d9270a804f6d0d4c66cc3823329f2b4dcbabf",
+    "active_space_magnitude_bins": 260104,
+    "calibration_all_confirmed_earthquakes_by_year": {
+      "2014": 4384,
+      "2015": 6438,
+      "2016": 12242,
+      "2017": 11035,
+      "2018": 6413,
+      "2019": 21354,
+      "2020": 20108,
+      "2021": 22266
+    },
+    "calibration_count": 126,
+    "calibration_days": 2922,
+    "calibration_eligible_counts_by_year": {
+      "2014": 7,
+      "2015": 8,
+      "2016": 77,
+      "2017": 10,
+      "2018": 3,
+      "2019": 9,
+      "2020": 9,
+      "2021": 3
+    },
+    "calibration_end_exclusive": "2022-01-01",
+    "calibration_source_commit": "85ad7402a0efae01930cf9e495cec8a5117cc167",
+    "calibration_source_sha256": "d646180db4673cc2572729b2df99dccee0bd3c127d543dde7377606d6cc7b901",
+    "calibration_start": "2014-01-01",
+    "canonical_mask_sha256": "8b719ff43f08476d8ac6b693bd01887669a8252d3a2e7f39e6c263f7c379d779",
+    "geometry_convention": "source_author_PPE_native_exact_common_active",
+    "native_active_vs_canonical": {
+      "common": 6343,
+      "equal": false,
+      "first": 6344,
+      "first_only": 1,
+      "second": 6343,
+      "second_only": 0
+    },
+    "native_mask_sha256": "7a5e502650e0e761db6c93238ab9e514471d4db0df6a2910f7e8c41f49e423f2",
+    "spatial_cells": 6344,
+    "terminal_semantic": "M>=8.95",
+    "terminal_upper_edge": "10.05",
+    "unknown_type_diagnostic": {
+      "hypothetical_extra_rows": 0,
+      "primary_confirmed_count": 126,
+      "raw_events_or_identifiers_emitted": false,
+      "row_addition_sensitivity_count": 126,
+      "row_addition_sensitivity_is_true_earthquake_upper_bound": false,
+      "unknown_or_missing_type_by_year": {
+        "2014": {
+          "invalid_or_missing_calendar": 0,
+          "invalid_or_missing_identity": 0,
+          "invalid_or_missing_preferred": 0,
+          "physically_eligible_valid_preferred": 0,
+          "physically_ineligible_valid_preferred": 16596
+        },
+        "2015": {
+          "invalid_or_missing_calendar": 0,
+          "invalid_or_missing_identity": 0,
+          "invalid_or_missing_preferred": 0,
+          "physically_eligible_valid_preferred": 0,
+          "physically_ineligible_valid_preferred": 12923
+        },
+        "2016": {
+          "invalid_or_missing_calendar": 0,
+          "invalid_or_missing_identity": 0,
+          "invalid_or_missing_preferred": 0,
+          "physically_eligible_valid_preferred": 0,
+          "physically_ineligible_valid_preferred": 19993
+        },
+        "2017": {
+          "invalid_or_missing_calendar": 0,
+          "invalid_or_missing_identity": 0,
+          "invalid_or_missing_preferred": 0,
+          "physically_eligible_valid_preferred": 0,
+          "physically_ineligible_valid_preferred": 17240
+        },
+        "2018": {
+          "invalid_or_missing_calendar": 0,
+          "invalid_or_missing_identity": 0,
+          "invalid_or_missing_preferred": 0,
+          "physically_eligible_valid_preferred": 0,
+          "physically_ineligible_valid_preferred": 12827
+        },
+        "2019": {
+          "invalid_or_missing_calendar": 0,
+          "invalid_or_missing_identity": 0,
+          "invalid_or_missing_preferred": 0,
+          "physically_eligible_valid_preferred": 0,
+          "physically_ineligible_valid_preferred": 11
+        },
+        "2020": {
+          "invalid_or_missing_calendar": 0,
+          "invalid_or_missing_identity": 0,
+          "invalid_or_missing_preferred": 0,
+          "physically_eligible_valid_preferred": 0,
+          "physically_ineligible_valid_preferred": 2
+        },
+        "2021": {
+          "invalid_or_missing_calendar": 0,
+          "invalid_or_missing_identity": 0,
+          "invalid_or_missing_preferred": 0,
+          "physically_eligible_valid_preferred": 0,
+          "physically_ineligible_valid_preferred": 18
+        }
+      },
+      "unknown_or_missing_type_category_totals": {
+        "invalid_or_missing_calendar": 0,
+        "invalid_or_missing_identity": 0,
+        "invalid_or_missing_preferred": 0,
+        "physically_eligible_valid_preferred": 0,
+        "physically_ineligible_valid_preferred": 79610
+      },
+      "unknown_or_missing_type_invalid_year_rows_archive_scope": 0,
+      "unknown_or_missing_type_rows_in_calibration_years": 79610,
+      "unknown_or_missing_type_valid_year_outside_calibration_rows": 26733,
+      "unknown_physically_eligible_distinct_valid_ids": 0,
+      "unknown_physically_eligible_repeated_id_excess_rows": 0,
+      "unknown_physically_eligible_rows_shared_with_confirmed_eligible_id": 0,
+      "unknown_type_rows_added_to_primary": 0,
+      "valid_preferred_in_support_only_sensitivity_count": 126
+    }
+  },
+  "source_ledger_sha256": "07c9e57d8d9aed9ea2dd39eef056331d992da9aa5d4d72a00f2b145969bde1ea",
+  "status": "forecast_gate_passed",
+  "target_values_read": false
+}

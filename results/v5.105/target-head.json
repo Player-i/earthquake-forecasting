@@ -1,0 +1,20 @@
+{
+  "assessment_score": null,
+  "error": "HTTP Error 503: Service Unavailable",
+  "error_type": "HTTPError",
+  "records": [
+    {
+      "error": "HTTP Error 503: Service Unavailable",
+      "error_type": "HTTPError",
+      "file": "nov24.ndk",
+      "http_status": 503,
+      "status": "failed",
+      "url": "https://www.ldeo.columbia.edu/~gcmt/projects/CMT/catalog/NEW_MONTHLY/2024/nov24.ndk"
+    }
+  ],
+  "stage": "target_head_only",
+  "status": "blocked",
+  "target_payload_fetched": false,
+  "target_values_parsed": false,
+  "target_values_read": false
+}
